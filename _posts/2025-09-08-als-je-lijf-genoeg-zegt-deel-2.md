@@ -57,7 +57,7 @@ permalink: /blogs/blog/als-je-lijf-genoeg-zegt-deel-2/
 <h3><a href="/blogs/blog/als-je-lijf-genoeg-zegt">Naar deel 1</a></h3>
 <p>Bronnen: </p>
 <p><a href="https://voorwaartsinontwikkeling.nl/hooggevoelig/ontprikkelen/#:~:text=Hoe%20is%20de%20verwerking%20van,prikkels%20bij%20een%20hoogsensitief%20persoon">voorwaartsinontwikkeling.nl</a></p>
-<p><a href="https://leefjebesteleven.nl/hoog-sensitiviteit-hsp/#:~:text=De%20diepgaande%20verwerking%20kost%20namelijk,ook%20actief%20zorgt%20voor%20herstelmomenten">leefjebesteleven.nl</a></p>
+<p>leefjebesteleven.nl (artikel over hoogsensitiviteit, niet meer online)</p>
 <p><a href="https://liaroma.nl/uit-je-hoofd-en-terug-in-je-lijf/vermoeidheid/6-oorzaken-van-vermoeidheid-bij-hspers/#:~:text=Als%20je%20als%20hoogsensitief%20persoon,een%20stress%20reactie%20wordt%20gestimuleerd">liaroma.nl</a></p>
 <p><a href="https://acoach.nl/hsp-cortisol-klachten/#:~:text=Onderzoek%20laat%20zien%20dat%20HSP%E2%80%99s,die%20nauwelijks%20tot%20stilstand%20komt">acoach.nl</a></p>
 <p><a href="https://www.nevermindzz.nl/chronische-overprikkeling-hsp.php#:~:text=Veel%20HSP%20leven%20dagelijks%20met,herkenbare%20voorbeelden%20uit%20de%20praktijk">nevermindzz.nl</a></p>
