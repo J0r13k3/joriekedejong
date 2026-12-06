@@ -164,7 +164,7 @@ p { margin: 0 0 1.1em; }
 .logo { display: flex; flex-direction: column; flex: none; white-space: nowrap; text-decoration: none; color: var(--ink); line-height: 1; }
 .logo__name { font-family: var(--font-display); font-size: 1.75rem; font-weight: 600; margin: 0; color: var(--ink); }
 .logo__tag {
-  font-size: .66rem; letter-spacing: .3em; text-transform: uppercase; color: var(--terra);
+  font-size: .66rem; letter-spacing: .3em; text-transform: uppercase; color: var(--terra-dark);
   margin-top: .35rem; font-weight: 600;
 }
 .site-nav { display: flex; align-items: center; gap: 1.4rem; }
@@ -903,7 +903,7 @@ summary.woorden__label::after { content: ""; width: 8px; height: 8px; border-rig
 .cat img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 6px solid var(--white); box-shadow: var(--shadow-soft); margin-bottom: 1rem; }
 .cat:nth-child(even) img { border-color: var(--blush); }
 .cat h3 { font-size: 1.6rem; margin-bottom: .1rem; }
-.cat__age { font-family: var(--font-display); font-style: italic; color: var(--terra); font-size: 1.1rem; margin-bottom: .5rem; }
+.cat__age { font-family: var(--font-display); font-style: italic; color: var(--terra-dark); font-size: 1.1rem; margin-bottom: .5rem; }
 .cat p:last-child { font-size: .88rem; color: var(--ink-soft); margin: 0; }
 @media (max-width: 960px) { .personal__grid { grid-template-columns: 1fr; } .cats { grid-template-columns: 1fr 1fr; } }
 
@@ -1399,3 +1399,6 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
   .hero__sprig { left: 0; bottom: 18%; width: 54px; z-index: 2; }
 }
 .hero__place small + small { margin-top: .1rem; }
+
+/* Contrast: tekst op salie-kaart iets donkerder */
+.help-card--sage p, .help-card--mist p { color: #5a4b43; }
