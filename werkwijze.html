@@ -1,0 +1,94 @@
+---
+layout: default
+title: "Werkwijze: creatieve HSP-coaching"
+description: "Zo werk ik als creatief HSP-coach: nuchter, in jouw tempo en met gesprekken én creatieve werkvormen. Je hoeft echt niet creatief te zijn."
+permalink: /werkwijze/
+---
+{% include page-hero.html kicker="Creatieve HSP-coaching" title="Mijn werkwijze" intro="Geen standaard praatje, wel een plek waar je mag zijn wie je bent. Met gesprekken, kleur, papier en af en toe een kat op tafel." foto="/assets/img/sfeer/bos-stronk.jpg" foto_positie="35% 60%" %}
+
+<!-- Intro -->
+<section class="section">
+  <div class="split container">
+    <div class="split__text">
+      <p class="lead">Als je hoogsensitief of neurodivergent bent, staat het volume van de wereld net iets harder.</p>
+      <p>Het tikken van een klok, een collega die zucht, de sfeer als je een kamer binnenloopt: jij merkt het allemaal op. Vaak is dat prachtig. Je ziet schoonheid in kleine dingen en voelt haarfijn aan wat een ander nodig heeft.</p>
+      <p>Maar soms wordt het gewoon te veel. Je hoofd zit vol, je lijf is moe, en je weet even niet meer wat jíj eigenlijk voelt of wilt.</p>
+      <p><strong>Herken je dat? Dan help ik je om weer bij jezelf uit te komen.</strong></p>
+    </div>
+    <div class="split__text">
+      <p class="lead">Geen vast stappenplan, wel jouw tempo.</p>
+      <p>We beginnen bij waar jij nu staat. De ene keer praten we vooral, de andere keer pak je een kleur, een schaar of een potlood. Juist als je handen bezig zijn, komt er vaak iets naar boven dat je met praten alleen niet had gevonden.</p>
+      <p>Zo ontdek je stap voor stap wat jou rust geeft, waar je grenzen liggen en hoe je je gevoeligheid kunt inzetten als kracht, in plaats van als last.</p>
+      <p><strong>En nee, je hoeft echt niet creatief te zijn. Kun je een pen vasthouden? Dan kun je dit ook.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- Pijlers -->
+<section class="section section--blush">
+  <div class="container">
+    <div class="narrow center pillars__intro">
+      <p class="eyebrow">Zo werk ik</p>
+      <h2>Nuchter <em>en</em> gegrond</h2>
+      <p class="lead">Geen zweverige verhalen, wel dingen waar je morgen iets aan hebt.</p>
+      <p>Ik zie hoogsensitiviteit niet als iets dat gerepareerd moet worden, maar als een manier van waarnemen die je kunt leren gebruiken. Mijn aanpak is gebaseerd op bekende methodes uit de psychologie. Na een sessie ga je naar huis met iets concreets: een inzicht, een oefening of een kleine stap voor die week.</p>
+    </div>
+    <div class="cards">
+      {% for p in site.data.werkwijze %}
+        <article class="card">
+          <span class="card__num">0{{ forloop.index }}</span>
+          <h3>{{ p.titel }}</h3>
+          <p class="card__lead">{{ p.tekst }}</p>
+          {% if p.praktijk %}<p class="card__practice"><span>In de praktijk</span>{{ p.praktijk }}</p>{% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Voorbeelden van werkvormen -->
+<section class="section" id="werkvormen">
+  <div class="container">{% include werkvormen.html %}</div>
+</section>
+
+<!-- Voordelen: de drie Z's (inhoud in _data/voordelen.yml) -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Waarom creatief?</p>
+      <h2>De drie Z's van <em>creatief</em> coachen</h2>
+      <p>Iets maken doet wat praten alleen niet doet. Het helpt je op drie manieren.</p>
+    </div>
+    <div class="benefits">
+      {% for g in site.data.voordelen %}
+        <div class="benefits__group">
+          <span class="benefits__z" aria-hidden="true">Z</span>
+          <h3 class="benefits__title">{{ g.groep | slice: 0, 4 }}<em>{{ g.groep | slice: 4, 30 }}</em></h3>
+          {% if g.intro %}<p class="benefits__intro">{{ g.intro }}</p>{% endif %}
+          <ul class="benefits__list">
+            {% for punt in g.punten %}
+              <li>
+                {% include icon.html name="check" %}
+                <div><strong>{{ punt.titel }}</strong><span>{{ punt.tekst }}</span></div>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Locaties -->
+<section class="section section--sage" id="waar">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:0">
+      <p class="eyebrow">Atelier, thuis, natuur of online</p>
+      <h2>Waar we samen werken</h2>
+    </div>
+    {% include locations.html %}
+    <p class="center"><a class="button" href="{{ '/traject/' | relative_url }}">Bekijk het coachtraject</a></p>
+  </div>
+</section>
+
+{% include invite.html %}

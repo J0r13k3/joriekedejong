@@ -1,0 +1,61 @@
+---
+layout: default
+title: "Coachtraject voor hoogsensitieve mensen"
+description: "Zo ziet een creatief coachtraject voor hoogsensitieve mensen eruit: vier fases en negen stappen, van gratis kennismaking tot afronding."
+permalink: /traject/
+---
+{% include page-hero.html kicker="Stap voor stap" title="Overzicht van een coachtraject" intro="Zo ziet een traject eruit, van de eerste kennismaking tot de afronding. Geen verrassingen, wel ruimte voor jouw tempo." foto="/assets/img/sfeer/meer.jpg" foto_positie="50% 60%" %}
+
+<!-- In het kort -->
+<section class="section">
+  <div class="container">
+    <ul class="facts facts--traject">
+      <li><span class="round-icon">{% include icon.html name="chat" %}</span><strong>Gratis</strong><span>kennismaking vooraf</span></li>
+      <li><span class="round-icon round-icon--sage">{% include icon.html name="klok" %}</span><strong>50 min</strong><span>per sessie</span></li>
+      <li><span class="round-icon">{% include icon.html name="hart" %}</span><strong>5 of 8</strong><span>sessies, of losse sessies</span></li>
+      <li><span class="round-icon round-icon--sage">{% include icon.html name="blad" %}</span><strong>Thuis</strong><span>kleine opdracht tussendoor</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- De fases en stappen (inhoud in _data/traject.yml) -->
+<section class="section traject">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Vier fases, negen stappen</p>
+      <h2>Zo verloopt <em>je traject</em></h2>
+      <p>Niet elke stap is een aparte sessie, en niet iedereen doorloopt alle stappen. We kijken samen wat bij jou past.</p>
+    </div>
+    {% assign nr = 0 %}
+    <ol class="phases">
+      {% for f in site.data.traject %}
+        <li class="phase">
+          <div class="phase__head">
+            <span class="phase__label">Fase {{ forloop.index }}</span>
+            <h3 class="phase__title">{{ f.fase }}</h3>
+            <p>{{ f.uitleg }}</p>
+          </div>
+          <ol class="tsteps">
+            {% for stap in f.stappen %}
+              {% assign nr = nr | plus: 1 %}
+              <li class="tstep">
+                <span class="tstep__num">{{ nr }}</span>
+                <div>
+                  <h4>{{ stap.titel }}</h4>
+                  <p>{{ stap.tekst }}</p>
+                  <p class="tstep__example"><span>Bijvoorbeeld</span>{{ stap.voorbeeld }}</p>
+                </div>
+              </li>
+            {% endfor %}
+          </ol>
+        </li>
+      {% endfor %}
+    </ol>
+    <div class="button-row traject__links">
+      <a class="button" href="{{ '/tarieven/#pakketten' | relative_url }}">Bekijk de trajectpakketten {% include icon.html name="pijl" %}</a>
+      <a class="button button--ghost" href="{{ '/werkwijze/#werkvormen' | relative_url }}">Voorbeelden van werkvormen</a>
+    </div>
+  </div>
+</section>
+
+{% include invite.html %}

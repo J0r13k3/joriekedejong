@@ -1,0 +1,116 @@
+title: Jorieke de Jong
+tagline: Creatieve HSP-coaching in Groningen, Friesland, Drenthe en online
+description: >-
+  Creatieve HSP-coach in Groningen, Friesland en Drenthe: in mijn atelier in De Wilp, bij jou thuis, in de natuur en online.
+  Herstel van overprikkeling, leer grenzen stellen en maak van je hoogsensitiviteit een kracht.
+url: "https://joriekedejong.nl"
+baseurl: ""
+lang: nl
+locale: nl_NL
+# Voor zoekmachines en sociale media
+social:
+  name: Jorieke de Jong
+  links:
+    - https://www.artbyjorieke.nl/
+# Google Search Console: plak hier de code uit de verificatie-meta-tag (alleen het deel tussen content="...")
+webmaster_verifications:
+  google: ""
+author: Jorieke de Jong
+email: mail@joriekedejong.nl
+phone: "+31 6 81 90 74 24"
+location: De Wilp (Groningen)
+# Link naar Google Maps (vervang gerust door de link naar je precieze adres)
+maps_url: "https://www.google.com/maps/search/?api=1&query=De+Wilp+Groningen"
+# WhatsApp: je nummer in internationale vorm, zonder + en spaties (laat leeg om de knop te verbergen)
+whatsapp: "31681907424"
+whatsapp_tekst: "Hoi Jorieke, ik wil graag kennismaken."
+# Belofte over je reactietijd (staat bij contact en onder de uitnodiging)
+reactietijd: Je hoort binnen 2 werkdagen van me.
+art_url: https://www.artbyjorieke.nl/
+
+# Contactformulier (Formspree, gratis tot 50 berichten per maand)
+# Maak een formulier aan op formspree.io en plak hier de code uit het adres (bijv. "xyzabcd").
+# Zolang dit leeg is, opent het formulier het mailprogramma van de bezoeker met het bericht al ingevuld.
+formspree_id: ""
+
+# Zonder Formspree: berichten gaan via FormSubmit (gratis, geen account nodig) naar het adres bij 'email' hierboven.
+# De eerste keer krijg je een mail van FormSubmit met een activatielink: klik die één keer aan.
+# Zet op false om in plaats daarvan het mailprogramma van de bezoeker te openen.
+formsubmit: true
+
+# Nieuwsbrief (beehiiv)
+# 1. Ga in beehiiv naar Grow → Subscribe Forms en maak een formulier.
+# 2. Kopieer uit de embedcode het stukje na "embeds.beehiiv.com/" (een lange code met streepjes)
+#    en plak het hieronder bij beehiiv_form_id.
+# 3. Vul bij beehiiv_url het adres van je beehiiv-publicatie in (bijv. https://jorieke.beehiiv.com).
+beehiiv_form_id: ""
+beehiiv_url: ""
+
+# Menu
+navigation:
+  - title: Home
+    url: /
+  - title: Werkwijze
+    url: /werkwijze/
+  - title: Traject
+    url: /traject/
+  - title: Tarieven
+    url: /tarieven/
+  - title: Over mij
+    url: /over-mij/
+  - title: Blog
+    url: /blog/
+  - title: Veelgestelde vragen
+    url: /veelgestelde-vragen/
+  - title: Contact
+    url: /contact/
+
+footer_navigation:
+  - title: Werkwijze
+    url: /werkwijze/
+  - title: Traject
+    url: /traject/
+  - title: Tarieven
+    url: /tarieven/
+  - title: Over mij
+    url: /over-mij/
+  - title: Blog
+    url: /blog/
+  - title: Veelgestelde vragen
+    url: /veelgestelde-vragen/
+  - title: Nieuwsbrief
+    url: /nieuwsbrief/
+  - title: Contact
+    url: /contact/
+
+# Standaard deelafbeelding, en blogposts krijgen automatisch de blog-opmaak
+defaults:
+  - scope: { path: "" }
+    values:
+      image: /assets/img/deelafbeelding.jpg   # plaatje bij delen via WhatsApp, Facebook e.d.
+  - scope: { type: posts }
+    values: { layout: post }
+
+# Blog
+permalink: /blog/:title/
+timezone: Europe/Amsterdam
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap   # maakt /sitemap.xml voor Google
+
+feed:
+  path: blog/feed.xml
+
+exclude:
+  - README.md
+  - flyer
+  - schermafbeeldingen
+  - joriekedejong
+  - Gemfile
+  - Gemfile.lock
+  - vendor

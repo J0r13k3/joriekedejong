@@ -1,0 +1,128 @@
+---
+layout: default
+title: "Over mij, creatief HSP-coach"
+description: "Ik ben Jorieke, creatief HSP-coach en illustrator uit De Wilp. Hoogsensitief, hoogbegaafd en ADD, met ruim tien jaar ervaring in begeleiden."
+permalink: /over-mij/
+---
+{% include page-hero.html kicker="Over mij" title="Hoi! Ik ben Jorieke" intro="Creatief HSP-coach en illustrator uit De Wilp. Ik voel alles, denk alles drie keer en zie overal een tekening in. Zelfs in de rij bij de kassa. Fijn dat je er bent!" %}
+
+<section class="section page-body">
+  <div class="story__grid container">
+    <div class="story__text">
+      <p class="lead">Ik woon in De Wilp met Arjen, onze dochter Lara en drie katten die vinden dat het huis eigenlijk van hen is.</p>
+      <p>Ik ben hoogsensitief, hoogbegaafd en heb ADD. In de praktijk betekent dat: ik merk alles op, denk overal drie keer over na en heb ondertussen al vier nieuwe ideeën. Heel handig als illustrator. Iets minder handig op een verjaardag met veertig mensen.</p>
+      <h2>Mijn <em>verhaal</em></h2>
+      <p>Lang dacht ik dat ik me gewoon wat minder moest aanstellen. Dus werkte ik door, zorgde ik voor iedereen en duwde ik weg wat ik voelde. Tot mijn hoofd en lijf op een gegeven moment zeiden: tot hier.</p>
+      <p>Er zijn periodes geweest van angst en depressie, en momenten waarop mijn gezin moest bijspringen zodat ik kon herstellen. Dat was zwaar, en daar ben ik eerlijk over.</p>
+      <p>Stap voor stap leerde ik mijn gevoeligheid te begrijpen in plaats van te bevechten. Met hulp, met geduld, en met heel veel verf. <strong>Juist omdat ik die weg zelf ben gegaan, weet ik hoe het voelt. En kan ik nu anderen begeleiden, met begrip en een flinke dosis creativiteit.</strong></p>
+    </div>
+    <div class="about__media">
+      <div class="about__blob" aria-hidden="true"></div>
+      <img class="about__photo" src="{{ '/assets/img/portret.jpg' | relative_url }}" alt="Portret van Jorieke" width="1200" height="1108">
+      {% include sprig.html class="about__sprig" %}
+      {% include sparkle.html class="about__spark" %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow mission">
+    <p class="eyebrow">Mijn missie</p>
+    <h2>Sensitiviteit <em>als</em> kracht</h2>
+    <p class="lead">Toen Lara in 2019 werd geboren, draaide mijn wereld een tijd vooral om luiers, liedjes en heel weinig slaap. Nu ze groter is, is het mijn moment om weer voluit voor mijn missie te gaan.</p>
+    <p>En die missie is eigenlijk simpel: anderen laten ervaren wat ik zelf heb geleerd. Dat gevoeligheid geen last hoeft te zijn, maar een kracht die je mag leren gebruiken. Samen zoeken we uit hoe jij meer rust, balans en vertrouwen vindt. Op jouw manier, in jouw tempo.</p>
+    <a class="button button--ghost" href="{{ '/werkwijze/' | relative_url }}">Bekijk mijn werkwijze</a>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="duo container">
+    <div class="duo__card">
+      <p class="eyebrow">Coach</p>
+      <h2>Zorg en creativiteit</h2>
+      <p>Ik heb ruim tien jaar ervaring in begeleiden, als social worker en creatief begeleider. Onder andere met mensen die herstelden van een depressie, en met mensen met autisme of een verstandelijke beperking.</p>
+      <p>Steeds kwam dezelfde vraag terug: <em>hoe kan creativiteit iemand helpen om zichzelf terug te vinden?</em> Die vraag liet me nooit meer los.</p>
+    </div>
+    <div class="duo__card">
+      <p class="eyebrow">Maker</p>
+      <h2>Aquarel en boswezens</h2>
+      <p>Sinds 2017 ben ik ook illustrator. Coach en maker: die twee kanten van mij hebben elkaar altijd nodig gehad. Wat ik in de coaching zie, komt terug in mijn tekeningen, en andersom.</p>
+      <p>Je herkent mijn werk aan zachte aquarel, botanische lijntjes en boswezens. De vos en de kat zijn mijn symbolen geworden. Ze duiken overal op, ook als ik dat helemaal niet van plan was. Benieuwd? Kijk op <a href="{{ site.art_url }}">artbyjorieke.nl</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Opleiding en ervaring (inhoud in _data/cv.yml) -->
+<section class="section cv">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Opleiding &amp; ervaring</p>
+      <h2>Ruim tien jaar <em>begeleiden</em></h2>
+    </div>
+    <div class="cv__grid">
+      <div class="cv__side">
+        {% for o in site.data.cv.opleiding %}
+        <div class="cv-card">
+          <span class="round-icon round-icon--solid">{% include icon.html name="diploma" %}</span>
+          <p class="cv-card__jaren">{{ o.jaren }}</p>
+          <h3>{{ o.titel }}</h3>
+          {% if o.extra %}<p>{{ o.extra }}</p>{% endif %}
+        </div>
+        {% endfor %}
+        <div class="cv-card cv-card--sage">
+          <p class="panel__title">Waar ik in thuis ben</p>
+          <ul class="cv__skills">{% for v in site.data.cv.vaardigheden %}<li>{{ v }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+      <ol class="timeline">
+        {% for e in site.data.cv.ervaring %}
+        <li>
+          <p class="timeline__jaren">{{ e.jaren }}</p>
+          <h3>{{ e.titel }}</h3>
+          <p class="timeline__waar">{{ e.waar }}</p>
+          <p>{{ e.tekst }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 5 dingen over mij en de katten (inhoud in _data/over-mij.yml) -->
+<section class="section personal">
+  <div class="container">
+    <div class="personal__grid">
+      <div>
+        <p class="eyebrow">Buiten de coaching</p>
+        <h2><em>5 dingen</em> over mij</h2>
+        <p class="personal__intro">Want een coach is ook gewoon een mens. Meestal met een kop koffie die allang koud is.</p>
+      </div>
+      <ol class="things">
+        {% for d in site.data.over-mij.dingen %}
+          <li>
+            <span class="things__num">{{ forloop.index }}</span>
+            <div><h3>{{ d.titel }}</h3><p>{{ d.tekst }}</p></div>
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+
+    <div class="cats-head">
+      <p class="eyebrow">De katteneditie</p>
+      <h2>Even <em>voorstellen</em></h2>
+      <p>Ze zorgen ervoor dat het hier nooit té stil wordt.</p>
+    </div>
+    <div class="cats">
+      {% for k in site.data.over-mij.katten %}
+        <article class="cat">
+          <img src="{{ k.foto | relative_url }}" alt="{{ k.alt }}" loading="lazy" width="525" height="700">
+          <h3>{{ k.naam }}</h3>
+          <p class="cat__age">{{ k.leeftijd }}</p>
+          <p>{{ k.tekst }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include invite.html %}

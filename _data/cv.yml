@@ -1,0 +1,30 @@
+# Opleiding en ervaring (pagina Over mij). Nieuwste bovenaan.
+opleiding:
+  - titel: Bachelor of Social Work
+    jaren: 2008 – 2013
+    extra: "Minors: Outreachend werken en Gezinsbehandeling"
+
+ervaring:
+  - titel: Freelance creatief HSP-coach
+    waar: Atelier Inner Spark
+    jaren: 2023 – heden
+    tekst: Hoogsensitieve mensen begeleiden bij het begrijpen en benutten van hun sensitiviteit, met creatieve sessies en een eigen werkplan.
+  - titel: Freelance creatief therapeut
+    waar: Zorgboerderij De Mare
+    jaren: 2023 – 2024
+    tekst: Creatieve sessies, individueel en in groepen, gericht op emoties uiten, vaardigheden ontwikkelen en zelfvertrouwen.
+  - titel: Social worker en creatief therapeut
+    waar: Dagbesteding Atelier de Kunst
+    jaren: 2017 – 2019
+    tekst: Cliënten begeleiden in hun creatieve proces, één-op-één en in groepen.
+  - titel: Social worker en illustrator
+    waar: Dagbesteding Sanjessafari
+    jaren: 2015 – 2017
+    tekst: Cliënten ondersteunen bij dagelijkse en creatieve activiteiten.
+  - titel: Medisch maatschappelijk werker (inval)
+    waar: Noorderbreedte, locatie Bornia Herne
+    jaren: "2014"
+    tekst: Cliënten en hun naasten begeleiden tijdens revalidatie, en bij verlies en rouw.
+
+# Waar ik in thuis ben
+vaardigheden: [Cliëntbegeleiding, Creatieve therapie, Oplossingsgericht werken, Groepsdynamica, Illustratie en kunst]

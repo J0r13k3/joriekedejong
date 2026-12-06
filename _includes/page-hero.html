@@ -1,0 +1,20 @@
+{% comment %}
+  Kop bovenaan een pagina. Gebruik: {% include page-hero.html kicker="..." title="..." intro="..." %}
+  Met foto ernaast: voeg foto="/assets/img/sfeer/naam.jpg" toe (en eventueel foto_positie="50% 30%").
+{% endcomment %}
+<section class="page-hero{% if include.foto %} page-hero--photo{% endif %}">
+  {% if include.foto %}
+    <div class="page-hero__photo" aria-hidden="true">
+      <img src="{{ include.foto | relative_url }}" alt="" style="object-position: {{ include.foto_positie | default: '50% 50%' }}">
+    </div>
+  {% else %}
+    <div class="page-hero__blob" aria-hidden="true"></div>
+  {% endif %}
+  {% include sprig.html class="page-hero__sprig" %}
+  {% include sparkle.html class="page-hero__spark" %}
+  <div class="container page-hero__inner">
+    {% if include.kicker %}<p class="eyebrow">{{ include.kicker }}</p>{% endif %}
+    <h1>{{ include.title }}</h1>
+    {% if include.intro %}<p class="page-hero__intro">{{ include.intro }}</p>{% endif %}
+  </div>
+</section>

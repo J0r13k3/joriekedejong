@@ -1,0 +1,19 @@
+{% comment %}Uitnodiging voor een gratis kennismakingsgesprek (salie band onderaan pagina's).{% endcomment %}
+<section class="invite">
+  <div class="container">
+    <div class="invite__card">
+      {% include sprig.html class="invite__sprig" %}
+      {% include sparkle.html class="invite__spark invite__spark--1" %}
+      {% include sparkle.html class="invite__spark invite__spark--2" %}
+      <h2 class="invite__title">Laten we kennismaken <span class="script">in alle rust</span></h2>
+      <div class="invite__body">
+        <p>Klaar voor een eerste stap? Plan een gratis kennismakingsgesprek, of stuur me eerst een appje met je vraag. Wat voor jou het fijnst voelt.</p>
+        <div class="button-row">
+          <a class="button button--olive" href="{{ '/contact/' | relative_url }}">Plan een kennismaking {% include icon.html name="pijl" %}</a>
+          {% if site.whatsapp != "" %}<a class="button button--ghost" href="{% include whatsapp-url.html %}">{% include icon.html name="chat" %} Stuur een appje</a>{% endif %}
+        </div>
+        <p class="promise">{% include icon.html name="klok" %}<span>{{ site.reactietijd }}</span></p>
+      </div>
+    </div>
+  </div>
+</section>

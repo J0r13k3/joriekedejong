@@ -1,0 +1,22 @@
+# Gratis startpakket bij elk trajectpakket (pagina Tarieven).
+# Pas de inhoud aan naar wat je echt meegeeft. 'icoon' kan zijn: boek, potlood, blad, kaart, palet, hart, cadeau.
+titel: Het startpakket
+# Losse prijs (voor wie losse sessies doet of het pakket gewoon wil hebben)
+los_prijs: "€ 25"
+los_tekst: Doe je losse sessies, of wil je het startpakket gewoon voor jezelf? Dan kun je het ook los aanschaffen.
+intro: >-
+  Kies je voor een trajectpakket, dan krijg je bij de eerste sessie gratis een startpakket van mij.
+  Zo kun je ook thuis verder met wat we in de sessies ontdekken.
+items:
+  - titel: Art journal
+    icoon: boek
+    tekst: Een eigen schetsboek om in te tekenen, plakken en schrijven. Voor tijdens de sessies en thuis.
+  - titel: Aquarelpotloden
+    icoon: potlood
+    tekst: Een klein setje, zodat je meteen kunt beginnen. Ook als je denkt dat je niet kunt tekenen.
+  - titel: Opdrachtkaartjes
+    icoon: blad
+    tekst: Korte creatieve opdrachten voor momenten waarop je even wilt landen.
+  - titel: Kaart met mijn illustratie
+    icoon: kaart
+    tekst: Een ansichtkaart met een van mijn eigen aquarellen. Zet hem op een plek waar je hem vaak ziet, als klein rustpunt.

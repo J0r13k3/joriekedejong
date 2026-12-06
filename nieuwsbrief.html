@@ -1,0 +1,24 @@
+---
+layout: default
+title: "Nieuwsbrief HSP & creativiteit"
+description: "Eén keer per maand een brief over hoogsensitiviteit en creativiteit, met inzichten, een kleine creatieve opdracht en af en toe een verrassing."
+permalink: /nieuwsbrief/
+---
+{% include page-hero.html kicker="Blijf geïnspireerd" title="Nieuwsbrief HSP &amp; creativiteit" intro="Ontvang maandelijks creatieve HSP-inzichten, tips en verrassingen, rechtstreeks in je inbox." %}
+
+<section class="section page-body">
+  <div class="container narrow">
+    <h2 class="center">Wat kun je <em>verwachten?</em></h2>
+    <ul class="checklist checklist--plain">
+      <li>{% include icon.html name="check" %}<span>Eén brief per maand, niet vaker.</span></li>
+      <li>{% include icon.html name="check" %}<span>Inzichten uit mijn praktijk en mijn eigen leven als HSP.</span></li>
+      <li>{% include icon.html name="check" %}<span>Een kleine creatieve opdracht om thuis te doen.</span></li>
+      <li>{% include icon.html name="check" %}<span>Af en toe een verrassing uit het atelier.</span></li>
+    </ul>
+    {% if site.beehiiv_url != "" %}<p class="center">Eerdere nieuwsbrieven lezen? Kijk in het <a href="{{ site.beehiiv_url }}">archief</a>.</p>{% endif %}
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">{% include newsletter.html id="nieuwsbrief" alleen_formulier=true %}</div>
+</section>

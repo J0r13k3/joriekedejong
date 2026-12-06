@@ -1,0 +1,34 @@
+# "5 dingen over mij" en de katten (pagina Over mij)
+dingen:
+  - titel: Mijn brein staat nooit stil
+    tekst: Twintig tabbladen open en precies weten wat erin staat, maar geen idee waarom ik de keuken binnenkwam.
+  - titel: Ik begin graag aan nieuwe hobby's
+    tekst: Miniaturen, sieraden, potjes beschilderen, epoxy. Daarna staat het materiaal netjes achter in de kast. Maar de intentie was er.
+  - titel: Mijn koffie wordt altijd koud
+    tekst: Omdat ik halverwege alweer aan het tekenen ben. Mijn atelier is de plek waar ik volledig mezelf kan zijn.
+  - titel: Ik game en kijk graag series
+    tekst: Mijn manier om na een volle dag even helemaal uit te schakelen.
+  - titel: De vos en de kat zijn mijn symbool
+    tekst: In mijn illustraties duiken ze steeds weer op. De vos zacht en slim, de kat eigenwijs en altijd op de beste plek. Net als thuis.
+
+katten:
+  - naam: Dexter
+    foto: /assets/img/katten/dexter.jpg
+    alt: Dexter, een witte kat met blauwe ogen
+    leeftijd: 15 jaar
+    tekst: Half Perzisch, prachtige blauwe ogen en al jaren de baas in huis. Chillt graag op je schouders en voert altijd een gesprek.
+  - naam: Indy
+    foto: /assets/img/katten/indy.jpg
+    alt: Indy, een rode kat
+    leeftijd: 11 jaar
+    tekst: Rood, superlief en dol op lange dutjes. Hij heeft ook iets... eigens. Neurodivergent, zou je kunnen zeggen. We omarmen het.
+  - naam: Sansa
+    foto: /assets/img/katten/sansa.jpg
+    alt: Sansa, een rood-witte kat
+    leeftijd: 11 jaar
+    tekst: Kijkt altijd alsof je iets verkeerd hebt gedaan, maar is superlief. Als ze je accepteert, kruipt ze bijna in je. En ze likt neuzen af.
+  - naam: Lucca
+    foto: /assets/img/katten/lucca.jpg
+    alt: Lucca, een witte Perzische kat
+    leeftijd: voor altijd in ons hart
+    tekst: Broertje van Dexter, helaas niet meer bij ons. Rustig, zacht en altijd goed. We missen hem nog elke dag.

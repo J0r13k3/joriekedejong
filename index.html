@@ -1,0 +1,201 @@
+---
+layout: default
+title: "HSP-coach in Groningen, Friesland en Drenthe"
+description: "Creatieve coaching voor hoogsensitieve en neurodivergente mensen in De Wilp (Groningen) en online. Rust vinden, grenzen stellen en jezelf leren kennen."
+body_class: home
+---
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <h1 class="eyebrow hero__kicker">Creatieve HSP-coach in Groningen, Friesland en Drenthe</h1>
+      <p class="hero__title">Je voelt veel.<br><em>Dat is je kracht.</em></p>
+      <p class="hero__intro">Overprikkeld, moe, en het gevoel dat alles bij jou net iets harder binnenkomt? Ik help je om weer rust te vinden, grenzen te stellen en jezelf echt te leren kennen. Met gesprekken én creatieve werkvormen.</p>
+      <div class="button-row">
+        <a class="button" href="{{ '/contact/' | relative_url }}">Plan een gratis kennismaking {% include icon.html name="pijl" %}</a>
+        <a class="button button--ghost" href="{{ '/werkwijze/' | relative_url }}">Zo werk ik</a>
+      </div>
+      <p class="hero__note">{% include sparkle.html %} Je hoeft echt niet creatief te zijn.</p>
+    </div>
+
+    <div class="hero__media">
+      <div class="hero__blob" aria-hidden="true"></div>
+      <!-- Vervang assets/img/portret.jpg door een andere foto als je wilt -->
+      <img class="hero__photo" src="{{ '/assets/img/portret.jpg' | relative_url }}" alt="Jorieke de Jong, creatief HSP-coach in De Wilp" width="1200" height="1108" fetchpriority="high">
+      {% include sprig.html class="hero__sprig" %}
+      {% include sparkle.html class="hero__spark hero__spark--1" %}
+      {% include sparkle.html class="hero__spark hero__spark--2" %}
+      {% include sparkle.html class="hero__spark hero__spark--3" %}
+      <a class="hero__place" href="{{ site.maps_url }}" target="_blank" rel="noopener" aria-label="Atelier in De Wilp op Google Maps"><span>Atelier in</span> De Wilp {% include icon.html name="pin" %}<small>Groningen · Friesland · Drenthe</small><small class="hero__place-online">en online</small></a>
+    </div>
+  </div>
+
+  <div class="container">
+    <ul class="facts">
+      <li><span class="round-icon">{% include icon.html name="chat" %}</span><strong>Gratis</strong><span>kennismaking</span></li>
+      <li><span class="round-icon round-icon--sage">{% include icon.html name="klok" %}</span><strong>50 min</strong><span>per sessie · € 90</span></li>
+      <li><span class="round-icon">{% include icon.html name="pin" %}</span><strong>4 plekken</strong><span>atelier, thuis, natuur, online</span></li>
+      <li><span class="round-icon round-icon--sage">{% include icon.html name="hart" %}</span><strong>Zelf HSP</strong><span>ik weet hoe het voelt</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Herken je dit? -->
+<section class="section recognise">
+  <div class="container recognise__grid">
+    <div class="recognise__text">
+      <p class="eyebrow">Herken je dit?</p>
+      <h2>Alles komt net iets <em>harder</em> binnen</h2>
+      <p>Jarenlang dacht ik dat er iets mis met me was. Overprikkeld na een drukke (werk)dag. Uitgeput door één gesprek. Ik snapte niet waarom dingen die anderen makkelijk afgingen, mij zoveel energie kostten.</p>
+      <p>Totdat ik ontdekte dat ik hoogsensitief ben, hoogbegaafd én ADD heb. Mijn sensitiviteit bleek geen fout, maar een kracht die ik nog niet goed gebruikte.</p>
+    </div>
+    <div class="recognise__card">
+      {% include sparkle.html class="recognise__spark" %}
+      <ul class="checklist">
+        {% for regel in site.data.herkenning %}
+          <li>{% include icon.html name="check" %}<span>{{ regel }}</span></li>
+        {% endfor %}
+      </ul>
+      <p class="script recognise__end">Herken je jezelf in een paar van deze punten, of in allemaal? Dan ben je hier op de goede plek.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Waar ik je mee help -->
+<section class="section help">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Waar ik je mee help</p>
+      <h2>Van overprikkeld <em>naar</em> overeind</h2>
+    </div>
+    <div class="help__grid">
+      {% for h in site.data.hulp %}
+        <a class="help-card help-card--{% cycle 'blush', 'sage', 'peach', 'mist' %}" href="{{ '/werkwijze/' | relative_url }}">
+          <span class="help-card__illu">{% include illu.html name=h.icoon %}</span>
+          <h3>{{ h.titel }}</h3>
+          <p>{{ h.tekst }}</p>
+          {% if h.voorbeeld %}<p class="help-card__example"><span>Bijvoorbeeld</span> {{ h.voorbeeld }}</p>{% endif %}
+          <span class="help-card__more">Lees hoe ik werk <span class="help-card__arrow" aria-hidden="true">{% include icon.html name="pijl" %}</span></span>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Voor wie wel en niet -->
+<section class="section section--flush">
+  <div class="container">{% include voor-wie.html %}</div>
+</section>
+
+<!-- Citaat -->
+<section class="quote quote--photo" style="--quote-photo: url('{{ '/assets/img/sfeer/bos-varen.jpg' | relative_url }}')">
+  <div class="container quote__inner">
+    <figure class="quote__card">
+      {% include sprig.html class="quote__sprig" %}
+      <blockquote>Sensitiviteit hoeft geen last te zijn. Het is een kracht die je mag leren inzetten.</blockquote>
+      <figcaption>Jorieke</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Waar en hoe -->
+<section class="section how">
+  <div class="container how__grid">
+    <div class="panel">
+      <p class="panel__title">Waar we samen werken</p>
+      <ul class="place-list">
+        {% for loc in site.data.locaties %}
+          <li>
+            <span class="round-icon">{% include icon.html name=loc.icoon %}</span>
+            <div>
+              <h3>{{ loc.titel }}</h3>
+              <p>{{ loc.kort | default: loc.tekst }}</p>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+      <a class="link-more" href="{{ '/tarieven/' | relative_url }}">Aanbod en tarieven {% include icon.html name="pijl" %}</a>
+    </div>
+    <div class="panel">
+      <p class="panel__title">Zo verloopt het</p>
+      <ol class="process">
+        {% for s in site.data.stappen %}
+          <li>
+            <span class="process__num">0{{ forloop.index }}</span>
+            <div>
+              <h3>{{ s.titel }}</h3>
+              <p>{{ s.tekst }}</p>
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+      <a class="link-more" href="{{ '/traject/' | relative_url }}">Bekijk het hele traject {% include icon.html name="pijl" %}</a>
+    </div>
+  </div>
+</section>
+
+<!-- Kijkje in het atelier -->
+<section class="section section--flush">
+  <div class="container">{% include atelier.html %}</div>
+</section>
+
+<!-- Kennismakingsgesprek -->
+<section class="section section--flush">
+  <div class="container">{% include kennismaking.html %}</div>
+</section>
+
+<!-- Over mij -->
+<section class="section about">
+  <div class="container about__grid">
+    <div class="about__media">
+      <div class="about__blob" aria-hidden="true"></div>
+      <img class="about__photo" src="{{ '/assets/img/portret-atelier.jpg' | relative_url }}" alt="Jorieke tussen haar eigen schilderijen" width="750" height="1000" loading="lazy" style="object-position: 50% 42%">
+      {% include sprig.html class="about__sprig" %}
+      {% include sparkle.html class="about__spark" %}
+    </div>
+    <div class="about__text">
+      <p class="eyebrow">Over mij</p>
+      <h2>Hoi! Ik ben <em>Jorieke</em></h2>
+      <p class="lead">Ik weet hoe het voelt als alles net iets harder binnenkomt.</p>
+      <p>Creatief HSP-coach en illustrator uit De Wilp. Zelf hoogsensitief, hoogbegaafd en met ADD. Ik heb ruim tien jaar ervaring in begeleiden, als social worker en creatief begeleider. Thuis wonen Arjen, onze dochter Lara en drie katten die vinden dat het huis van hen is.</p>
+      <p><strong>Juist omdat ik die weg zelf ben gegaan, kan ik nu anderen begeleiden.</strong></p>
+      <ul class="about__creds">
+        <li>{% include icon.html name="diploma" %}Bachelor of Social Work</li>
+        <li>{% include icon.html name="palet" %}Creatief therapeut</li>
+        <li>{% include icon.html name="hart" %}Ruim 10 jaar begeleiding</li>
+      </ul>
+      <a class="button button--ghost" href="{{ '/over-mij/' | relative_url }}">Lees mijn verhaal</a>
+    </div>
+  </div>
+</section>
+
+<!-- Blog (verschijnt zodra er minstens 3 blogs zijn) -->
+{% if site.posts.size >= 3 %}
+<section class="section journal">
+  <div class="container">
+    <div class="section-head section-head--row">
+      <div>
+        <p class="eyebrow">Verhalen &amp; inspiratie</p>
+        <h2>Van de blog</h2>
+      </div>
+      <div class="button-row">
+        <a class="link-more" href="{{ '/blog/begin-hier/' | relative_url }}">Begin hier {% include icon.html name="pijl" %}</a>
+        <a class="link-more" href="{{ '/blog/' | relative_url }}">Alle blogs {% include icon.html name="pijl" %}</a>
+      </div>
+    </div>
+    <div class="post-grid">
+      {% for post in site.posts limit:3 %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- Nieuwsbrief -->
+<section class="section section--tight">
+  <div class="container">{% include newsletter.html id="home" %}</div>
+</section>
+
+{% include invite.html %}

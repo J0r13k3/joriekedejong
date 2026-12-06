@@ -1,0 +1,41 @@
+# Contactformulier (pagina Contact).
+# 'wie': de keuzes bovenaan. 'onderwerp' kiest vast een onderwerp, 'organisatie: true' toont het veld organisatie,
+# 'tekst' is de grijze voorbeeldtekst in het berichtveld.
+wie:
+  - id: coaching
+    label: Ik zoek coaching
+    icoon: hart
+    onderwerp: Gratis kennismakingsgesprek
+    tekst: Vertel kort waar je tegenaan loopt. Je hoeft niet alles uit te leggen, daar is het kennismakingsgesprek voor.
+  - id: client
+    label: Ik ben (oud-)cliënt
+    icoon: chat
+    onderwerp: Vraag als cliënt
+    tekst: Een vraag, een afspraak verzetten of iets wat je kwijt wilt.
+  - id: collega
+    label: Collega of zorgprofessional
+    icoon: blad
+    onderwerp: Samenwerking
+    organisatie: true
+    tekst: Waar wil je samen aan werken, wil je doorverwijzen of zullen we eens sparren?
+  - id: organisatie
+    label: Instantie of organisatie
+    icoon: huis
+    onderwerp: Workshop of presentatie
+    organisatie: true
+    tekst: Vertel iets over je organisatie en waar je aan denkt, bijvoorbeeld een workshop over hoogsensitiviteit op de werkvloer.
+  - id: anders
+    label: Iets anders
+    icoon: palet
+    onderwerp: Iets anders
+    tekst: Waar kan ik je mee helpen?
+
+onderwerpen:
+  - Gratis kennismakingsgesprek
+  - Vraag over coaching of een traject
+  - Startpakket bestellen
+  - Vraag als cliënt
+  - Samenwerking
+  - Workshop of presentatie
+  - Doorverwijzing
+  - Iets anders

@@ -1,0 +1,29 @@
+{% comment %}
+  Inschrijfblok voor de nieuwsbrief via beehiiv.
+  Vul beehiiv_form_id (en beehiiv_url) in _config.yml in, dan verschijnt hier het echte formulier.
+{% endcomment %}
+<div class="newsletter{% if include.alleen_formulier %} newsletter--form-only{% endif %}">
+  <div class="newsletter__text">
+    {% if include.alleen_formulier %}
+    <h2 class="newsletter__title">Schrijf je <em>in</em></h2>
+    {% else %}
+    <p class="eyebrow">Blijf geïnspireerd</p>
+    <h2 class="newsletter__title">Nieuwsbrief HSP <em>&amp;</em> creativiteit</h2>
+    <p>Eén keer per maand creatieve HSP-inzichten, kleine opdrachten om thuis te doen en af en toe een verrassing uit het atelier.</p>
+    {% endif %}
+  </div>
+  <div class="newsletter__action">
+  {% if site.beehiiv_form_id != "" %}
+    <iframe class="newsletter__embed" src="https://embeds.beehiiv.com/{{ site.beehiiv_form_id }}?slim=true" data-test-id="beehiiv-embed" height="52" frameborder="0" scrolling="no" title="Inschrijven voor de nieuwsbrief"></iframe>
+  {% elsif site.beehiiv_url != "" %}
+    <a class="button" href="{{ site.beehiiv_url }}/subscribe">Schrijf je in</a>
+  {% else %}
+    <form class="newsletter__form" onsubmit="event.preventDefault(); alert('Het beehiiv-formulier is nog niet gekoppeld. Vul beehiiv_form_id in _config.yml in.');">
+      <label class="visually-hidden" for="nl-email-{{ include.id | default: 'x' }}">E-mailadres</label>
+      <input id="nl-email-{{ include.id | default: 'x' }}" type="email" placeholder="Jouw e-mailadres" required>
+      <button class="button" type="submit">Schrijf je in</button>
+    </form>
+  {% endif %}
+    <p class="newsletter__small">Uitschrijven kan altijd, met één klik. Lees de <a href="{{ '/privacybeleid/' | relative_url }}">privacyverklaring</a>.</p>
+  </div>
+</div>

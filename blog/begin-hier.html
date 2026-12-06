@@ -1,0 +1,36 @@
+---
+layout: default
+title: "Begin hier: de fijnste blogs over HSP"
+description: "Nieuw op de blog? Per thema drie blogs om mee te beginnen: over hoogsensitiviteit, creativiteit en mijn eigen verhaal als HSP."
+permalink: /blog/begin-hier/
+---
+{% include page-hero.html kicker="Nieuw op de blog?" title="Begin hier" intro="Er staan al heel wat blogs. Om je op weg te helpen: per thema de drie blogs waar ik zelf mee zou beginnen." foto="/assets/img/sfeer/schrijven-raam.jpg" foto_positie="50% 55%" %}
+
+<section class="section page-body start">
+  <div class="container">
+    {% for t in site.data.begin-hier %}
+      <div class="start__theme" id="{{ t.thema | slugify }}">
+        <div class="start__head">
+          <span class="start__num">0{{ forloop.index }}</span>
+          <div>
+            <h2>{{ t.thema }}</h2>
+            <p>{{ t.tekst }}</p>
+          </div>
+          <a class="link-more" href="{{ '/blog/' | relative_url }}?onderwerp={{ t.thema | slugify }}">Alle blogs over {{ t.thema | downcase }} {% include icon.html name="pijl" %}</a>
+        </div>
+        <div class="post-grid">
+          {% for url in t.blogs %}
+            {% assign post = site.posts | where: "url", url | first %}
+            {% if post %}{% include post-card.html post=post %}{% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">{% include newsletter.html id="begin-hier" %}</div>
+</section>
+
+{% include invite.html %}

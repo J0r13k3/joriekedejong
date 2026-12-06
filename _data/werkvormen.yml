@@ -1,0 +1,25 @@
+# Voorbeelden van creatieve werkvormen (pagina Werkwijze).
+# Foto toevoegen: zet een foto van jouw eigen voorbeeld in assets/img/werkvormen/
+# en vul bij 'foto' de naam in, bijvoorbeeld: foto: /assets/img/werkvormen/moodboard.jpg
+# Zolang 'foto' leeg is, staat er een getekend plaatje.
+# 'icoon' kan zijn: kaart, grens, boek, potlood, blad, kompas, palet, hart.
+- titel: Mindset-moodboard
+  icoon: kaart
+  foto: /assets/img/werkvormen/mindset-moodboard.jpg
+  tekst: Je kiest woorden, beelden en kleuren die laten zien hoe het nu met je gaat. Een mooi begin, omdat je niet hoeft uit te leggen wat je voelt.
+- titel: Art journal
+  icoon: boek
+  foto: /assets/img/werkvormen/art-journal.jpg
+  tekst: Tekenen, plakken en schrijven door elkaar. Je journal groeit mee tijdens het traject en laat later zien hoe ver je bent gekomen.
+- titel: Mindful tekenen
+  icoon: potlood
+  foto: /assets/img/werkvormen/mindful-tekenen.jpg
+  tekst: Langzaam lijnen, vormen of patronen tekenen. Je aandacht komt tot rust en je hoofd wordt stiller, zonder dat het mooi hoeft te worden.
+- titel: Schetsen in de natuur
+  icoon: blad
+  foto: /assets/img/werkvormen/natuurschetsen.jpg
+  tekst: Buiten kijken, verzamelen en schetsen wat je ziet, van een veer tot een nachtvlinder. Een fijne manier om te aarden en weer contact te maken met je omgeving.
+- titel: Foto's maken in de natuur
+  icoon: blad
+  foto: /assets/img/werkvormen/fotograferen-natuur.jpg
+  tekst: "Met je telefoon op pad en fotograferen wat je raakt: een kleur, een schaduw, licht op het water. Zo leer je weer kijken, en vertraag je vanzelf."

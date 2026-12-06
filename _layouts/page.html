@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% include page-hero.html kicker=page.kicker title=page.title intro=page.intro %}
+
+<section class="section page-body">
+  <div class="prose">
+    {{ content }}
+  </div>
+</section>
+
+{% unless page.hide_newsletter %}
+<section class="section section--tight">
+  <div class="container">{% include newsletter.html id="page" %}</div>
+</section>
+{% endunless %}

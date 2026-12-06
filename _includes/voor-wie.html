@@ -1,0 +1,21 @@
+{% comment %}Voor wie is coaching wel en niet geschikt (inhoud in _data/voor-wie.yml).{% endcomment %}
+{% assign v = site.data.voor-wie %}
+<div class="section-head">
+  <p class="eyebrow">Voor wie</p>
+  <h2>Past deze coaching <em>bij jou?</em></h2>
+</div>
+<div class="fit">
+  <div class="fit__card fit__card--wel">
+    <h3>{{ v.wel.titel }}</h3>
+    <ul>
+      {% for p in v.wel.punten %}<li>{% include icon.html name="check" %}<span>{{ p }}</span></li>{% endfor %}
+    </ul>
+  </div>
+  <div class="fit__card fit__card--niet">
+    <h3>{{ v.niet.titel }}</h3>
+    <ul>
+      {% for p in v.niet.punten %}<li><span class="fit__dot" aria-hidden="true">{% include icon.html name="blad" %}</span><span>{{ p }}</span></li>{% endfor %}
+    </ul>
+    <p class="fit__intro">{{ v.niet.intro }}</p>
+  </div>
+</div>

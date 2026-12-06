@@ -1,0 +1,26 @@
+{% comment %}Uitleg over het gratis kennismakingsgesprek (inhoud in _data/kennismaking.yml).{% endcomment %}
+{% assign k = site.data.kennismaking %}
+<div class="meet">
+  {% include sparkle.html class="meet__spark" %}
+  <div class="meet__text">
+    <p class="eyebrow">Gratis kennismaking</p>
+    <h2 class="meet__title">{{ k.titel }}</h2>
+    <p>{{ k.intro }}</p>
+    <div class="button-row">
+      {% unless include.geen_knop %}<a class="button" href="{{ '/contact/' | relative_url }}">Plan een kennismaking {% include icon.html name="pijl" %}</a>{% endunless %}
+      {% if site.whatsapp != "" and include.geen_knop != true %}<a class="link-more" href="{% include whatsapp-url.html %}">Of stuur een appje {% include icon.html name="pijl" %}</a>{% endif %}
+      {% unless page.url == '/veelgestelde-vragen/' %}<a class="link-more" href="{{ '/veelgestelde-vragen/' | relative_url }}">Veelgestelde vragen {% include icon.html name="pijl" %}</a>{% endunless %}
+    </div>
+  </div>
+  <ul class="meet__list">
+    {% for p in k.punten %}
+      <li>
+        <span class="round-icon{% cycle '', ' round-icon--sage' %}">{% include icon.html name=p.icoon %}</span>
+        <div>
+          <h3>{{ p.titel }}</h3>
+          <p>{{ p.tekst }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</div>

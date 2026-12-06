@@ -1,0 +1,131 @@
+---
+layout: default
+title: "Tarieven HSP-coaching en trajectpakketten"
+description: "Losse sessie € 90 (50 min), pakketten van 5 of 8 sessies en een gratis kennismaking. In De Wilp, bij jou thuis, op locatie of online."
+permalink: /tarieven/
+---
+{% include page-hero.html kicker="Mijn aanbod" title="Aanbod en tarieven" intro="Alle prijzen op één plek, zonder kleine lettertjes. Kies losse sessies of een pakket, en begin altijd met een gratis kennismaking." foto="/assets/img/atelier/atelier-raam.jpg" foto_positie="45% 60%" %}
+
+<!-- In één oogopslag -->
+<section class="section page-body">
+  <div class="container narrow-wide">
+    <div class="section-head">
+      <p class="eyebrow">In één oogopslag</p>
+      <h2>Wat kost <em>wat?</em></h2>
+      <p>Klik op een regel voor meer uitleg.</p>
+    </div>
+    <div class="pricetable">
+      <div class="pricetable__row pricetable__row--head" aria-hidden="true"><span>Wat</span><span>Prijs</span><span>Wat je krijgt</span><span></span></div>
+      <a class="pricetable__row" href="#kennismaking"><span><strong>Kennismakingsgesprek</strong></span><span class="pricetable__price">Gratis</span><span>Ongeveer 30 minuten, telefonisch of online. Je zit nergens aan vast.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
+      <a class="pricetable__row" href="#losse-sessies"><span><strong>Losse sessie</strong></span><span class="pricetable__price">€ 90</span><span>50 minuten, alle materialen inbegrepen.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
+      {% for pk in site.data.pakketten %}
+      <a class="pricetable__row{% if pk.label %} pricetable__row--featured{% endif %}" href="#pakket-{{ pk.naam | slugify }}"><span><strong>Pakket {{ pk.naam }}</strong></span><span class="pricetable__price">{{ pk.prijs }}</span><span>{{ pk.sessies }} ({{ pk.per_sessie }}), inclusief gratis startpakket.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
+      {% endfor %}
+      <a class="pricetable__row" href="#startpakket"><span><strong>Startpakket los</strong></span><span class="pricetable__price">{{ site.data.startpakket.los_prijs }}</span><span>Art journal, aquarelpotloden, opdrachtkaartjes en een ansichtkaart met een van mijn illustraties.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
+      <a class="pricetable__row" href="#losse-sessies"><span><strong>Reiskosten</strong></span><span class="pricetable__price">€ 0,35 / km</span><span>Alleen als ik naar je toe kom, vanaf 5 km van De Wilp. Maximaal 20 km.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
+    </div>
+  </div>
+</section>
+
+<!-- Trajectpakketten (inhoud in _data/pakketten.yml) -->
+<section class="section" id="pakketten">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Trajectpakketten</p>
+      <h2>Weten waar je <em>aan begint</em></h2>
+      <p>Een vast aantal sessies geeft rust: je hoeft niet elke keer opnieuw te beslissen, en we kunnen echt stappen zetten. Je koopt een pakket niet online: in het gratis kennismakingsgesprek kijken we samen of een pakket bij je past, en welk.</p>
+    </div>
+    <div class="packages">
+      {% for pk in site.data.pakketten %}
+        <article class="package{% if pk.label %} package--featured{% endif %}" id="pakket-{{ pk.naam | slugify }}">
+          {% if pk.label %}<p class="package__label">{% include sparkle.html %} {{ pk.label }}</p>{% endif %}
+          <p class="package__sessions">{{ pk.sessies }}</p>
+          <h3 class="package__name">{{ pk.naam }}</h3>
+          <p class="package__for">{{ pk.voor }}</p>
+          <p class="package__price">{{ pk.prijs }} <s>{{ pk.normaal }}</s></p>
+          <p class="package__save">{{ pk.besparing }}{% if pk.per_sessie %} · {{ pk.per_sessie }}{% endif %}</p>
+          <ul class="package__list">
+            {% for i in pk.inhoud %}<li>{% include icon.html name="check" %}<span>{{ i }}</span></li>{% endfor %}
+          </ul>
+          <p class="package__valid">{% include icon.html name="chat" %}Aan te vragen in het gratis kennismakingsgesprek</p>
+          <a class="button{% unless pk.label %} button--ghost{% endunless %}" href="{{ '/contact/' | relative_url }}">Plan een kennismaking {% include icon.html name="pijl" %}</a>
+        </article>
+      {% endfor %}
+    </div>
+    {% assign sp = site.data.startpakket %}
+    <div class="starter" id="startpakket">
+      {% include sparkle.html class="starter__spark" %}
+      <div class="starter__text">
+        <span class="round-icon round-icon--solid">{% include icon.html name="cadeau" %}</span>
+        <p class="eyebrow">Gratis bij elk trajectpakket</p>
+        <h3 class="starter__title">{{ sp.titel }}</h3>
+        <p>{{ sp.intro }}</p>
+        <div class="starter__los">
+          <p><strong>Los te koop voor {{ sp.los_prijs }}</strong><br>{{ sp.los_tekst }}</p>
+          <a class="button button--olive button--small" href="{{ '/contact/' | relative_url }}?onderwerp=startpakket">Startpakket bestellen {% include icon.html name="pijl" %}</a>
+        </div>
+      </div>
+      <ul class="starter__items">
+        {% for i in sp.items %}
+          <li>
+            <span class="round-icon{% cycle '', ' round-icon--sage' %}">{% include icon.html name=i.icoon %}</span>
+            <div><h4>{{ i.titel }}</h4><p>{{ i.tekst }}</p></div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+      </div>
+</section>
+
+<!-- Losse sessies (inhoud in _data/tarieven.yml) -->
+<section class="section" id="losse-sessies">
+  <div class="container">
+    <div class="single">
+      <div class="single__price">
+        <p class="eyebrow">Losse sessies</p>
+        <h2>Liever <em>per keer?</em></h2>
+        <p class="single__amount">€ 90</p>
+        <p class="single__per">per sessie van 50 minuten</p>
+        <p>Overal hetzelfde tarief. Meer tijd nodig? Je kunt ook twee sessies achter elkaar boeken (maximaal 100 minuten).</p>
+      </div>
+      <ul class="single__places">
+        {% for t in site.data.tarieven %}
+          <li{% if t.reiskosten %} class="has-travel"{% endif %}>
+            <span class="round-icon{% cycle '', ' round-icon--sage' %}">{% include icon.html name=t.icoon %}</span>
+            <div>
+              <h3>{{ t.titel }}</h3>
+              <p>{{ t.tekst }}</p>
+            </div>
+          </li>
+        {% endfor %}
+        <li class="single__travel">{% include icon.html name="pin" %}<p><strong>Reiskosten bij jou thuis of op locatie:</strong> tot 5 km gratis, daarna € 0,35 per km. Maximaal 20 km vanaf De Wilp.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Kennismakingsgesprek -->
+<section class="section" id="kennismaking">
+  <div class="container">{% include kennismaking.html %}</div>
+</section>
+
+<!-- Goed om te weten -->
+<section class="section section--blush" id="goed-om-te-weten">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Goed om te weten</p>
+      <h2>Helder <em>vooraf</em></h2>
+    </div>
+    <ul class="facts-list">
+      <li>{% include icon.html name="check" %}<span><strong>Altijd eerst gratis kennismaken.</strong> Pas daarna beslis je of je verder wilt, en in welke vorm.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Materialen zijn altijd inbegrepen.</strong> Je hoeft niets mee te nemen of te kopen.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Hetzelfde tarief op elke plek.</strong> Alleen als ik naar je toe kom en het verder is dan 5 km, betaal je reiskosten.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Een pakket vraag je persoonlijk aan.</strong> Je koopt niets online. In het kennismakingsgesprek bespreken we samen wat bij je past.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Geen vergoeding via je zorgverzekering.</strong> Soms betaalt een werkgever mee. Dat kun je het beste zelf even navragen.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Vragen over geld?</strong> Stel ze gerust in het kennismakingsgesprek. Dan zoeken we samen wat haalbaar is.</span></li>
+    </ul>
+    <p class="center"><a class="link-more" href="{{ '/veelgestelde-vragen/' | relative_url }}">Meer antwoorden bij de veelgestelde vragen {% include icon.html name="pijl" %}</a></p>
+  </div>
+</section>
+
+{% include invite.html %}

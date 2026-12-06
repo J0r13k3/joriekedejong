@@ -1,0 +1,24 @@
+# Waar we werken. 'icoon' kan zijn: huis, boom, scherm, blad, hart, palet, chat, pin.
+# 'foto' is optioneel: zonder foto staat er alleen het icoon.
+# 'kort' staat op de homepage, 'tekst' op de pagina Werkwijze.
+- titel: In mijn atelier
+  kort: Een lichte, rustige plek in De Wilp waar alle materialen klaarliggen.
+  icoon: huis
+  foto: /assets/img/atelier/atelier-tafel.jpg
+  tekst: Een lichte ruimte met een grote houten tafel en alles binnen handbereik, van verf tot tijdschriften om uit te knippen. Je hoeft niets mee te nemen, alleen jezelf. Thee staat klaar, en meestal ligt er een kat te slapen.
+- titel: Bij jou thuis
+  kort: Ik kom naar je toe, binnen 20 km van De Wilp. Fijn als de stap naar buiten even te groot is.
+  icoon: pin
+  foto: /assets/img/plekken/thuis-kat.jpg
+  tekst: Is de stap naar buiten soms te groot, of voel je je thuis het meest op je gemak? Dan kom ik naar jou toe, binnen 20 km van De Wilp. Ik neem alle materialen mee. Jij zorgt alleen voor een rustig plekje aan tafel.
+- titel: In de natuur
+  kort: Buiten tot rust komen, verzamelen en schetsen met wat de natuur je geeft.
+  icoon: boom
+  foto: /assets/img/plekken/natuur-weiland.jpg
+  tekst: Buiten komt je hoofd vaak sneller tot rust. We lopen een stukje, verzamelen blaadjes of takjes, maken foto's of schetsen wat we zien. Geen wandeltocht, maar ruimte en lucht om los te laten.
+- titel: Online
+  kort: Vanuit je eigen vertrouwde plek, via videobellen of telefoon.
+  icoon: scherm
+  foto: /assets/img/plekken/online-schrijven.jpg
+  foto_positie: 60% 72%
+  tekst: Gewoon vanuit huis, via videobellen of telefoon. Je hoeft de deur niet uit, en we zetten toch dezelfde stappen. Vaak krijg je een kleine creatieve opdracht mee om tussendoor te doen.

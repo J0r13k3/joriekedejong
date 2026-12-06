@@ -1,0 +1,25 @@
+<footer class="site-footer">
+  <div class="container site-footer__card">
+    <div class="site-footer__brand">
+      <p class="logo__name">Jorieke de Jong</p>
+      <p class="site-footer__tag">{{ site.tagline }}</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="site-footer__nav">
+        {% for item in site.footer_navigation %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <ul class="site-footer__contact">
+      <li>{% include icon.html name="mail" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li>{% include icon.html name="telefoon" %}<a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a></li>
+      {% if site.whatsapp != "" %}<li>{% include icon.html name="chat" %}<a href="{% include whatsapp-url.html %}">Stuur een appje</a></li>{% endif %}
+      <li>{% include icon.html name="pin" %}<a href="{{ site.maps_url }}" target="_blank" rel="noopener">Atelier in {{ site.location }}</a></li>
+    </ul>
+  </div>
+  <div class="container site-footer__bottom">
+    <p>&copy; {{ 'now' | date: '%Y' }} Jorieke de Jong · <a href="{{ '/privacybeleid/' | relative_url }}">Privacyverklaring</a></p>
+    <p>Illustraties en kunstprints: <a href="{{ site.art_url }}">artbyjorieke.nl</a></p>
+  </div>
+</footer>

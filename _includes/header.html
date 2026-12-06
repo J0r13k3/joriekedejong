@@ -1,0 +1,26 @@
+<header class="site-header">
+  <div class="site-header__inner container">
+    <a class="logo" href="{{ '/' | relative_url }}">
+      <span class="logo__name">Jorieke de Jong</span>
+      <span class="logo__tag">creatieve coaching</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Hoofdmenu">
+      <ul>
+        {% for item in site.navigation %}
+          {% assign active = false %}
+          {% if item.url == "/" %}
+            {% if page.url == "/" %}{% assign active = true %}{% endif %}
+          {% elsif page.url contains item.url %}
+            {% assign active = true %}
+          {% endif %}
+          <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+      <a class="button button--small site-nav__cta" href="{{ '/contact/' | relative_url }}">Gratis kennismaking {% include icon.html name="pijl" %}</a>
+    </nav>
+  </div>
+</header>

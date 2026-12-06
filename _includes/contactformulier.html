@@ -1,0 +1,83 @@
+{% comment %}
+  Contactformulier voor iedereen (inhoud in _data/contactformulier.yml).
+  Met formspree_id in _config.yml gaat het bericht via Formspree naar je mailbox.
+  Zonder formspree_id opent het formulier het mailprogramma van de bezoeker, met alles al ingevuld.
+{% endcomment %}
+{% assign cf = site.data.contactformulier %}
+<form class="contact-form" id="contactformulier" method="POST" novalidate
+  {% if site.formspree_id != "" %}action="https://formspree.io/f/{{ site.formspree_id }}" data-ajax{% elsif site.formsubmit %}action="https://formsubmit.co/ajax/{{ site.email }}" data-ajax data-formsubmit{% else %}action="mailto:{{ site.email }}" enctype="text/plain" data-mailto="{{ site.email }}"{% endif %}
+  data-email="{{ site.email }}"
+  data-bedankt="{{ '/contact/bedankt/' | relative_url }}">
+
+  <fieldset class="cf-who">
+    <legend>Wie ben je?</legend>
+    <div class="cf-who__options">
+      {% for w in cf.wie %}
+        <label class="cf-who__option">
+          <input type="radio" name="wie" value="{{ w.label }}" data-id="{{ w.id }}" data-onderwerp="{{ w.onderwerp }}" data-tekst="{{ w.tekst | escape }}"{% if w.organisatie %} data-organisatie{% endif %}{% if forloop.first %} checked{% endif %}>
+          <span>{% include icon.html name=w.icoon %}{{ w.label }}</span>
+        </label>
+      {% endfor %}
+    </div>
+  </fieldset>
+
+  <div class="cf-row">
+    <div class="cf-field">
+      <label for="cf-name">Naam</label>
+      <input id="cf-name" name="naam" type="text" autocomplete="name" required>
+    </div>
+    <div class="cf-field">
+      <label for="cf-email">E-mailadres</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" required>
+    </div>
+  </div>
+
+  <div class="cf-row">
+    <div class="cf-field">
+      <label for="cf-phone">Telefoon <span class="cf-optional">(optioneel)</span></label>
+      <input id="cf-phone" name="telefoon" type="tel" autocomplete="tel">
+    </div>
+    <div class="cf-field cf-field--org" hidden>
+      <label for="cf-org">Organisatie of praktijk</label>
+      <input id="cf-org" name="organisatie" type="text" autocomplete="organization">
+    </div>
+  </div>
+
+  <div class="cf-field">
+    <label for="cf-topic">Waar gaat het over?</label>
+    <select id="cf-topic" name="onderwerp">
+      {% for o in cf.onderwerpen %}<option{% if o == "Startpakket bestellen" %} data-onderwerp="startpakket"{% endif %}>{{ o }}</option>{% endfor %}
+    </select>
+  </div>
+
+  <div class="cf-field">
+    <label for="cf-msg">Je bericht</label>
+    <textarea id="cf-msg" name="bericht" rows="6" required placeholder="{{ cf.wie[0].tekst | escape }}"></textarea>
+    <p class="cf-hint">Deel hier liever geen gevoelige details over je gezondheid. Die bespreken we in het gesprek.</p>
+  </div>
+
+  <fieldset class="cf-field cf-pref">
+    <legend>Hoe wil je dat ik contact opneem?</legend>
+    <div class="cf-pref__options">
+      <label><input type="radio" name="voorkeur" value="E-mail" checked><span>E-mail</span></label>
+      <label><input type="radio" name="voorkeur" value="Bellen"><span>Bellen</span></label>
+      {% if site.whatsapp != "" %}<label><input type="radio" name="voorkeur" value="WhatsApp"><span>WhatsApp</span></label>{% endif %}
+    </div>
+  </fieldset>
+
+  <label class="cf-consent">
+    <input type="checkbox" name="toestemming" value="ja" required>
+    <span>Ik ga akkoord dat Jorieke mijn gegevens gebruikt om op mijn bericht te reageren. Lees de <a href="{{ '/privacybeleid/' | relative_url }}">privacyverklaring</a>.</span>
+  </label>
+
+  {% comment %} Onzichtbaar veld tegen spam {% endcomment %}
+  {% assign via_formsubmit = false %}{% if site.formspree_id == "" and site.formsubmit %}{% assign via_formsubmit = true %}{% endif %}
+  <input type="text" name="{% if via_formsubmit %}_honey{% else %}_gotcha{% endif %}" class="cf-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="_subject" value="Nieuw bericht via joriekedejong.nl">
+  {% if via_formsubmit %}<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">{% endif %}
+
+  <p class="cf-error" role="alert" hidden></p>
+  <button class="button cf-submit" type="submit">Verstuur je bericht {% include icon.html name="pijl" %}</button>
+  <p class="promise">{% include icon.html name="klok" %}<span>{{ site.reactietijd }}</span></p>
+  <p class="cf-mailnote" hidden>Je mailprogramma opent nu met je bericht erin. Druk daar op versturen. Gaat dat niet? Mail dan naar <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</form>

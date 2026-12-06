@@ -1,0 +1,21 @@
+---
+layout: default
+title: Dank je wel voor je bericht
+description: Je bericht is verstuurd.
+permalink: /contact/bedankt/
+sitemap: false
+---
+{% include page-hero.html kicker="Bericht verstuurd" title="Dank je wel!" intro="Je bericht is goed aangekomen. Fijn dat je de stap hebt gezet." %}
+
+<section class="section page-body">
+  <div class="container narrow thanks">
+    <p class="promise promise--big">{% include icon.html name="klok" %}<span>{{ site.reactietijd }}</span></p>
+    <p>Ik lees je bericht met aandacht en neem contact met je op op de manier die je hebt gekozen. Hoor je niets? Kijk dan even in je map met ongewenste e-mail, of stuur me een appje.</p>
+    <p class="lead">Even wachten? Misschien vind je dit fijn om te lezen:</p>
+    <div class="button-row thanks__links">
+      <a class="button button--ghost" href="{{ '/blog/begin-hier/' | relative_url }}">Begin hier op de blog</a>
+      <a class="button button--ghost" href="{{ '/veelgestelde-vragen/' | relative_url }}">Veelgestelde vragen</a>
+      <a class="button button--ghost" href="{{ '/' | relative_url }}">Terug naar home</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+# "Begin hier" (pagina /blog/begin-hier/): per thema drie blogs om mee te starten.
+# Gebruik het adres van de blog (zoals bij 'permalink' in het blogbestand).
+- thema: Hoogsensitiviteit
+  tekst: Herken je jezelf in veel voelen, snel overprikkeld raken of andermans emoties overnemen? Lees dan eerst deze drie.
+  blogs:
+    - /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/
+    - /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
+    - /blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/
+- thema: Creativiteit
+  tekst: Waarom creatief bezig zijn zo goed werkt als je veel voelt. Je hoeft er niet goed in te zijn.
+  blogs:
+    - /blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/
+    - /blogs/blog/de-kracht-van-creativiteit-uitlaatklep/
+    - /blogs/blog/eis06m82a3jf0jdqc6ff1pcl13iemb/
+- thema: Mijn verhaal
+  tekst: Eerlijke, persoonlijke blogs over vastlopen, herstellen en weer overeind komen.
+  blogs:
+    - /blogs/blog/opgebrand-als-hsp-eerlijk-over-overprikkeling-en-herstel/
+    - /blogs/blog/overprikkeld-en-toch-overeind-mijn-eerlijke-verhaal-over-hsp-zelfcompassie-en-de-stap-naar-traumatherapie/
+    - /blogs/blog/als-je-lijf-genoeg-zegt/

@@ -1,0 +1,93 @@
+---
+layout: default
+title: "Blog over hoogsensitiviteit en creativiteit"
+description: "Eerlijke verhalen en praktische tips over hoogsensitiviteit, ADD, overprikkeling, grenzen, rust en creativiteit. Van een creatief HSP-coach."
+---
+{% include page-hero.html kicker="Verhalen &amp; inspiratie" title="Blog over hoogsensitiviteit" intro="Eerlijke verhalen en praktische tips over leven met een gevoelig systeem. Over hoogsensitiviteit, rust, creativiteit en gewoon leven met een groot gevoel." foto="/assets/img/sfeer/schrijven-raam.jpg" foto_positie="50% 55%" %}
+
+{% comment %} Alle trefwoorden verzamelen, met hoe vaak ze voorkomen {% endcomment %}
+{% assign alle_woorden = "" | split: "" %}
+{% for post in site.posts %}{% for w in post.woorden %}{% assign alle_woorden = alle_woorden | push: w %}{% endfor %}{% endfor %}
+{% assign unieke_woorden = alle_woorden | uniq | sort_natural %}
+
+<section class="section page-body blog-index" data-blog data-zoekindex="{{ '/blog/zoek.json' | relative_url }}">
+  <div class="container">
+    <div class="blog-intro">
+      <div>
+        <h2>Welkom op <em>mijn blog</em></h2>
+        <p>Hier schrijf ik over wat ik zelf tegenkom als hoogsensitieve vrouw met ADD en hoogbegaafdheid, en over wat ik zie in mijn werk als coach. Soms heel persoonlijk, soms met tips die je meteen kunt uitproberen.</p>
+      </div>
+      <div>
+        <p>Je leest over overprikkeling en herstel, grenzen en people-pleasing, emoties die je van anderen overneemt, creativiteit als uitlaatklep, en over de momenten waarop het even niet gaat.</p>
+        <p>Neem gerust je tijd. Je hoeft niet alles te lezen: kies wat nu bij je past.</p>
+      </div>
+    </div>
+    <ul class="blog-how">
+      <li class="blog-how__link"><a href="{{ '/blog/begin-hier/' | relative_url }}">{% include icon.html name="blad" %}<span><strong>Nieuw hier? Begin hier</strong> De drie fijnste blogs per thema om mee te starten.</span>{% include icon.html name="pijl" class="blog-how__arrow" %}</a></li>
+      <li>{% include icon.html name="chat" %}<span><strong>Op zoek naar iets?</strong> Typ een woord in het zoekveld, zoals "slapen" of "grenzen".</span></li>
+      <li>{% include icon.html name="hart" %}<span><strong>Per onderwerp</strong> Kies een thema of een woord om de blogs te filteren.</span></li>
+    </ul>
+    <form class="blog-zoek" role="search" action="" data-blog-zoek>
+      <label class="visually-hidden" for="blog-zoekveld">Zoek in de blogs</label>
+      <span class="blog-zoek__icoon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></span>
+      <input id="blog-zoekveld" type="search" name="zoek" placeholder="Zoek in de blogs, bijvoorbeeld ‘slapen’ of ‘grenzen’" autocomplete="off" enterkeyhint="search">
+    </form>
+
+    <div class="filters" role="group" aria-label="Kies een onderwerp">
+      <button type="button" class="filter is-active" data-blog-cat="">Alle blogs <span class="filter__n">{{ site.posts.size }}</span></button>
+      {% for c in site.data.blog-categorieen %}
+        {% assign n = site.posts | where: "categorie", c.naam | size %}
+        {% if n > 0 %}<button type="button" class="filter" data-blog-cat="{{ c.naam | slugify }}" title="{{ c.tekst }}">{{ c.naam }} <span class="filter__n">{{ n }}</span></button>{% endif %}
+      {% endfor %}
+    </div>
+
+    <details class="woorden" data-woorden-box>
+      <summary class="woorden__label">{% include sparkle.html %} Of zoek op woord</summary>
+      <div class="woorden__groepen">
+        {% assign gebruikt = "" | split: "" %}
+        {% for g in site.data.blog-woorden %}
+          {% assign in_groep = "" | split: "" %}
+          {% for w in g.woorden %}{% if unieke_woorden contains w %}{% assign in_groep = in_groep | push: w %}{% endif %}{% endfor %}
+          {% if in_groep.size > 0 %}
+          <div class="woorden__groep">
+            <p class="woorden__kop">{{ g.groep }}</p>
+            <ul>
+              {% for w in in_groep %}
+                {% assign gebruikt = gebruikt | push: w %}
+                {% assign n = 0 %}{% for x in alle_woorden %}{% if x == w %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+                <li><button type="button" class="woord" data-blog-woord="{{ w | slugify }}" aria-pressed="false">{{ w }} <span>{{ n }}</span></button></li>
+              {% endfor %}
+            </ul>
+          </div>
+          {% endif %}
+        {% endfor %}
+        {% assign overig = "" | split: "" %}
+        {% for w in unieke_woorden %}{% unless gebruikt contains w %}{% assign overig = overig | push: w %}{% endunless %}{% endfor %}
+        {% if overig.size > 0 %}
+          <div class="woorden__groep">
+            <p class="woorden__kop">Meer</p>
+            <ul>
+              {% for w in overig %}
+                {% assign n = 0 %}{% for x in alle_woorden %}{% if x == w %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+                <li><button type="button" class="woord" data-blog-woord="{{ w | slugify }}" aria-pressed="false">{{ w }} <span>{{ n }}</span></button></li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+      </div>
+    </details>
+
+    <p class="blog-status" data-blog-status aria-live="polite" hidden></p>
+
+    <div class="post-grid">
+      {% for post in site.posts %}{% include post-card.html post=post woorden=true %}{% endfor %}
+    </div>
+    <p class="blog-leeg" data-blog-leeg hidden>Geen blogs gevonden. <button type="button" class="link-more" data-blog-reset>Toon alle blogs</button></p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">{% include newsletter.html id="blog" %}</div>
+</section>
+
+{% include invite.html %}

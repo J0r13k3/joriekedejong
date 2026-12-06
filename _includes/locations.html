@@ -1,0 +1,15 @@
+{% comment %}Plekken waar we werken: atelier, thuis, natuur, online (inhoud in _data/locaties.yml).{% endcomment %}
+<div class="locations">
+  {% for loc in site.data.locaties %}
+    <article class="location location--{{ forloop.index }} location--photo">
+      {% if loc.foto %}<img class="location__photo" src="{{ loc.foto | relative_url }}" alt="{{ loc.titel }}" loading="lazy"{% if loc.foto_positie %} style="object-position: {{ loc.foto_positie }}"{% endif %}>
+      {% else %}<div class="location__art" aria-hidden="true">{% include sprig.html class="location__sprig" %}<span>{% include icon.html name=loc.icoon %}</span>{% include sparkle.html class="location__spark" %}</div>{% endif %}
+      <div class="location__body">
+        <span class="round-icon">{% include icon.html name=loc.icoon %}</span>
+        <h3>{{ loc.titel }}</h3>
+        <p>{{ loc.tekst }}</p>
+        {% if loc.icoon == "huis" and site.maps_url %}<a class="link-more location__map" href="{{ site.maps_url }}" target="_blank" rel="noopener">{% include icon.html name="pin" %} Bekijk op Google Maps</a>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+</div>

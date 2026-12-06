@@ -1,0 +1,25 @@
+{% comment %}Voorbeelden van creatieve werkvormen (inhoud in _data/werkvormen.yml).{% endcomment %}
+<div class="section-head">
+  <p class="eyebrow">Zo ziet het eruit</p>
+  <h2>Voorbeelden van <em>werkvormen</em></h2>
+  <p>Creatieve coaching klinkt misschien vaag. Daarom een paar voorbeelden van wat we samen kunnen doen. Het gaat om wat er gebeurt terwijl je bezig bent, niet om een mooi resultaat.</p>
+</div>
+<div class="methods">
+  {% for w in site.data.werkvormen %}
+    <article class="method method--{% cycle 'blush', 'sage', 'peach' %}">
+      <div class="method__img">
+        {% if w.foto != "" %}
+          <img src="{{ w.foto | relative_url }}" alt="Voorbeeld van een {{ w.titel | downcase }}" loading="lazy">
+        {% else %}
+          {% include sprig.html class="method__sprig" %}
+          <span class="method__icon">{% include icon.html name=w.icoon %}</span>
+          {% include sparkle.html class="method__spark" %}
+        {% endif %}
+      </div>
+      <div class="method__body">
+        <h3>{{ w.titel }}</h3>
+        <p>{{ w.tekst }}</p>
+      </div>
+    </article>
+  {% endfor %}
+</div>

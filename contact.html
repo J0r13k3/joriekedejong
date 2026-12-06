@@ -1,0 +1,41 @@
+---
+layout: default
+title: "Contact en gratis kennismaking"
+description: "Neem contact op voor een gratis kennismakingsgesprek over creatieve HSP-coaching, een samenwerking of een workshop voor je organisatie."
+permalink: /contact/
+---
+{% include page-hero.html kicker="Contact" title="Neem contact op" intro="Fijn dat je contact zoekt. Of je nu coaching zoekt, collega bent of namens een organisatie schrijft: ik hoor graag van je." %}
+
+<section class="section">
+  <div class="split container">
+    <div class="split__text">
+      <p>Vul het formulier in, mail of bel me, of stuur een appje. Wat voor jou het fijnst voelt.</p>
+      <ul class="contact-list">
+        <li><span class="round-icon">{% include icon.html name="mail" %}</span><div><span class="contact-list__label">E-mail</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>
+        <li><span class="round-icon round-icon--sage">{% include icon.html name="telefoon" %}</span><div><span class="contact-list__label">Telefoon</span><a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a></div></li>
+        {% if site.whatsapp != "" %}<li><span class="round-icon">{% include icon.html name="chat" %}</span><div><span class="contact-list__label">WhatsApp</span><a href="{% include whatsapp-url.html %}">Stuur me een appje</a></div></li>{% endif %}
+        <li><span class="round-icon round-icon--sage">{% include icon.html name="pin" %}</span><div><span class="contact-list__label">Atelier</span><a href="{{ site.maps_url }}" target="_blank" rel="noopener">{{ site.location }} <span class="small">(Google Maps)</span></a></div></li>
+      </ul>
+
+      <h2 class="contact__sub">Samenwerken?</h2>
+      <p>Naast individuele coaching en illustratief werk sta ik open voor samenwerkingen op deze vakgebieden. Of je nu een collega, zorginstelling, creatieve organisatie of een ander soort professional bent: ik geloof in de kracht van samenwerken.</p>
+      <p class="lead">Laten we samen projecten en initiatieven ontwikkelen die de wereld van hoogsensitiviteit en creativiteit verrijken!</p>
+    </div>
+
+    <div class="split__text">
+      <div class="contact-card">
+        <h2 class="contact-card__title">Stuur me een bericht</h2>
+        <p class="contact-card__intro">Kies eerst wie je bent, dan past het formulier zich daarop aan.</p>
+        {% include contactformulier.html %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush">
+  <div class="container">{% include kennismaking.html geen_knop=true %}</div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">{% include newsletter.html id="contact" %}</div>
+</section>

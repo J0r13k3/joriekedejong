@@ -1,0 +1,38 @@
+---
+layout: default
+title: "Veelgestelde vragen over HSP-coaching"
+description: "Hoeveel sessies heb ik nodig? Wordt het vergoed? Moet ik creatief zijn? Antwoorden op veelgestelde vragen over creatieve HSP-coaching."
+permalink: /veelgestelde-vragen/
+---
+{% include page-hero.html kicker="Hulp nodig?" title="Veelgestelde vragen" intro="Staat je vraag er niet tussen? Stuur me gerust een bericht, of stel hem in het gratis kennismakingsgesprek." %}
+
+<section class="section page-body faq">
+  <div class="container faq__grid">
+    <nav class="faq__nav" aria-label="Onderwerpen">
+      <p class="panel__title">Onderwerpen</p>
+      <ul>
+        {% for g in site.data.faq %}<li><a href="#{{ g.groep | slugify }}">{{ g.groep }}</a></li>{% endfor %}
+      </ul>
+    </nav>
+    <div class="faq__list">
+      {% for g in site.data.faq %}
+        <div class="faq-group" id="{{ g.groep | slugify }}">
+          <h2>{{ g.groep }}</h2>
+          {% for q in g.vragen %}
+            <details class="faq-item">
+              <summary><span>{{ q.vraag }}</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p>{{ q.antwoord }}</p>
+            </details>
+          {% endfor %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include invite.html %}
+
+{% comment %} Zodat Google de vragen en antwoorden herkent {% endcomment %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for g in site.data.faq %}{% for q in g.vragen %}{"@type":"Question","name":{{ q.vraag | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ q.antwoord | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

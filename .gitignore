@@ -1,0 +1,14 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+Gemfile.lock
+.DS_Store
+.claude/
+
+# Drukwerk (flyer): alleen lokaal bewaren, niet online
+flyer/
+
+# Lege kloon van de repo, niet meenemen
+/joriekedejong/

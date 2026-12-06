@@ -1,0 +1,20 @@
+# Het gratis kennismakingsgesprek (blok op homepage, tarieven en contact).
+# Pas de duur en de manier aan als die anders is.
+titel: Wat gebeurt er in het kennismakingsgesprek?
+intro: >-
+  Je vertelt in je eigen woorden waar je tegenaan loopt, en ik vertel hoe ik werk.
+  Samen kijken we of het klikt en of mijn manier van coachen bij jou past.
+  Daarna hoor je van mij wat een traject voor jou kan betekenen.
+punten:
+  - icoon: klok
+    titel: Ongeveer 30 minuten
+    tekst: Genoeg tijd om elkaar te leren kennen, zonder dat het te veel wordt.
+  - icoon: scherm
+    titel: Telefonisch of online
+    tekst: Gewoon vanuit huis, via de telefoon of videobellen. Kies wat voor jou het prettigst voelt.
+  - icoon: blad
+    titel: Je hoeft niets voor te bereiden
+    tekst: Je hoeft je verhaal niet op een rij te hebben. Daar is het gesprek juist voor.
+  - icoon: hart
+    titel: Gratis, en je zit nergens aan vast
+    tekst: Na het gesprek beslis je in alle rust of je verder wilt. Ik zet je niet onder druk.

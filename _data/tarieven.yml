@@ -1,0 +1,16 @@
+# Losse sessies (pagina Tarieven). Elke sessie: € 90 per 50 minuten.
+# 'reiskosten: true' = ik kom naar je toe (reiskosten vanaf 5 km, maximaal 20 km).
+- titel: In mijn atelier
+  icoon: huis
+  tekst: In De Wilp. Alle materialen liggen klaar.
+- titel: Bij jou thuis
+  icoon: pin
+  tekst: Ik kom naar je toe en neem alles mee.
+  reiskosten: true
+- titel: Op een plek naar keuze
+  icoon: boom
+  tekst: Buiten in de natuur, in een park of op een andere plek.
+  reiskosten: true
+- titel: Online of telefonisch
+  icoon: scherm
+  tekst: Via videobellen of telefoon, gewoon vanuit huis.

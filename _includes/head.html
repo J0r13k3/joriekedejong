@@ -1,0 +1,34 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.sitemap == false %}<meta name="robots" content="noindex">{% endif %}
+  {% seo %}
+  {% feed_meta %}
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {% comment %} Dezelfde lettertypes als artbyjorieke.nl, zodat de twee sites familie van elkaar zijn {% endcomment %}
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap"></noscript>
+  {% comment %} Gestructureerde gegevens voor Google {% endcomment %}
+  {% if page.url == "/" or page.url == "/tarieven/" %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","@id":"{{ site.url }}/#praktijk","name":"Jorieke de Jong, creatieve HSP-coaching","description":{{ site.description | jsonify }},"url":"{{ site.url }}/","email":"{{ site.email }}","telephone":"{{ site.phone | remove: ' ' }}","image":"{{ site.url }}/assets/img/portret.jpg","priceRange":"€€","hasMap":{{ site.maps_url | jsonify }},
+   "address":{"@type":"PostalAddress","addressLocality":"De Wilp","addressRegion":"Groningen","addressCountry":"NL"},
+   "areaServed":[{"@type":"AdministrativeArea","name":"Groningen"},{"@type":"AdministrativeArea","name":"Friesland"},{"@type":"AdministrativeArea","name":"Drenthe"},{"@type":"Country","name":"Nederland"}],
+   "founder":{"@type":"Person","@id":"{{ site.url }}/over-mij/#jorieke","name":"Jorieke de Jong"},
+   "sameAs":["{{ site.art_url }}"],
+   "hasOfferCatalog":{"@type":"OfferCatalog","name":"Creatieve HSP-coaching","itemListElement":[
+     {"@type":"Offer","name":"Gratis kennismakingsgesprek","price":"0","priceCurrency":"EUR"},
+     {"@type":"Offer","name":"Losse coachsessie van 50 minuten","price":"90","priceCurrency":"EUR"}{% for pk in site.data.pakketten %},
+     {"@type":"Offer","name":"Trajectpakket {{ pk.naam }} ({{ pk.sessies }})","price":"{{ pk.prijs | remove: '€' | strip }}","priceCurrency":"EUR"}{% endfor %}
+   ]}}
+  </script>
+  {% endif %}
+  {% if page.url == "/over-mij/" %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","@id":"{{ site.url }}/over-mij/#jorieke","name":"Jorieke de Jong","jobTitle":"Creatief HSP-coach en illustrator","url":"{{ site.url }}/over-mij/","image":"{{ site.url }}/assets/img/portret.jpg","address":{"@type":"PostalAddress","addressLocality":"De Wilp","addressRegion":"Groningen","addressCountry":"NL"},"knowsAbout":["Hoogsensitiviteit","Creatieve coaching","ADD","Hoogbegaafdheid","Overprikkeling","Illustratie"],"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Bachelor of Social Work"},"sameAs":["{{ site.art_url }}"],"worksFor":{"@id":"{{ site.url }}/#praktijk"}}
+  </script>
+  {% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
