@@ -190,13 +190,21 @@ if (toggle) {
       if ('formsubmit' in form.dataset) data.set('_replyto', data.get('email'));
       const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
       const antwoord = await res.json().catch(() => ({}));
-      if (!res.ok || ('formsubmit' in form.dataset && String(antwoord.success) !== 'true')) throw new Error(antwoord.message || 'verzenden mislukt');
+      if (!res.ok || ('formsubmit' in form.dataset && String(antwoord.success) !== 'true')) {
+        const reden = (antwoord.errors && antwoord.errors.map((e) => e.message).join(', ')) || antwoord.error || antwoord.message || `status ${res.status}`;
+        throw new Error(reden);
+      }
       location.href = form.dataset.bedankt;
     } catch (err) {
       const adres = form.dataset.email;
       error.textContent = 'Het versturen lukte niet. Probeer het nog eens, of mail me direct via ';
       const link = document.createElement('a'); link.href = 'mailto:' + adres; link.textContent = adres;
       error.append(link, '.');
+      // Technische reden klein erbij, handig om problemen op te sporen
+      const detail = document.createElement('small');
+      detail.textContent = ` (${err.message})`;
+      error.append(detail);
+      console.error('Contactformulier:', err.message);
       error.hidden = false;
       submit.disabled = false;
       submit.classList.remove('is-busy');
