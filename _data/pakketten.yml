@@ -1,11 +1,11 @@
-# Trajectpakketten (pagina Tarieven). Losse sessie = € 90.
+# Trajectpakketten (pagina Tarieven). Losse sessie = € 90. Startpakket los = € 25.
 # Pas namen, prijzen en inhoud gerust aan.
 # Pakketten zijn niet online te koop: je biedt ze aan in het kennismakingsgesprek.
 - naam: Even landen
   sessies: 5 sessies
   prijs: "€ 425"
   normaal: "€ 450"
-  besparing: Je bespaart € 25
+  besparing: Je bespaart € 50 (incl. gratis startpakket)
   per_sessie: "€ 85 per sessie"
   voor: Voor als je weer wat rust wilt vinden en een paar concrete handvatten zoekt.
   inhoud:
@@ -20,7 +20,7 @@
   sessies: 8 sessies
   prijs: "€ 650"
   normaal: "€ 720"
-  besparing: Je bespaart € 70
+  besparing: Je bespaart € 95 (incl. gratis startpakket)
   per_sessie: "€ 81,25 per sessie"
   voor: Voor als je echt dieper wilt gaan en de stappen van het coachtraject wilt doorlopen.
   inhoud:

@@ -22,7 +22,7 @@ permalink: /tarieven/
       <a class="pricetable__row{% if pk.label %} pricetable__row--featured{% endif %}" href="#pakket-{{ pk.naam | slugify }}"><span><strong>Pakket {{ pk.naam }}</strong></span><span class="pricetable__price">{{ pk.prijs }}</span><span>{{ pk.sessies }} ({{ pk.per_sessie }}), inclusief gratis startpakket.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
       {% endfor %}
       <a class="pricetable__row" href="#startpakket"><span><strong>Startpakket los</strong></span><span class="pricetable__price">{{ site.data.startpakket.los_prijs }}</span><span>Art journal, aquarelpotloden, opdrachtkaartjes en een ansichtkaart met een van mijn illustraties.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
-      <a class="pricetable__row" href="#losse-sessies"><span><strong>Reiskosten</strong></span><span class="pricetable__price">€ 0,35 / km</span><span>Alleen als ik naar je toe kom, vanaf 5 km van De Wilp. Maximaal 20 km.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
+      <a class="pricetable__row" href="#losse-sessies"><span><strong>Reiskosten</strong></span><span class="pricetable__price">€ 0,35 / km</span><span>Aan huis of op locatie (binnen 20 km van De Wilp): eerste 5 km gratis, daarna € 0,35 per km, heen en terug.</span>{% include icon.html name="pijl" class="pricetable__go" %}</a>
     </div>
   </div>
 </section>
@@ -98,7 +98,7 @@ permalink: /tarieven/
             </div>
           </li>
         {% endfor %}
-        <li class="single__travel">{% include icon.html name="pin" %}<p><strong>Reiskosten bij jou thuis of op locatie:</strong> tot 5 km gratis, daarna € 0,35 per km. Maximaal 20 km vanaf De Wilp.</p></li>
+        <li class="single__travel">{% include icon.html name="pin" %}<p><strong>Reiskosten bij jou thuis of op locatie</strong> (binnen 20 km van De Wilp): de eerste 5 km zijn gratis, daarna € 0,35 per km, heen en terug.</p></li>
       </ul>
     </div>
   </div>
@@ -119,7 +119,9 @@ permalink: /tarieven/
     <ul class="facts-list">
       <li>{% include icon.html name="check" %}<span><strong>Altijd eerst gratis kennismaken.</strong> Pas daarna beslis je of je verder wilt, en in welke vorm.</span></li>
       <li>{% include icon.html name="check" %}<span><strong>Materialen zijn altijd inbegrepen.</strong> Je hoeft niets mee te nemen of te kopen.</span></li>
-      <li>{% include icon.html name="check" %}<span><strong>Hetzelfde tarief op elke plek.</strong> Alleen als ik naar je toe kom en het verder is dan 5 km, betaal je reiskosten.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Alle prijzen zijn inclusief btw.</strong> Je betaalt niets extra.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Hetzelfde tarief op elke plek.</strong> Alleen als ik naar je toe kom en het verder is dan 5 km, betaal je reiskosten: € 0,35 per km, heen en terug.</span></li>
+      <li>{% include icon.html name="check" %}<span><strong>Kosteloos verzetten tot 24 uur van tevoren.</strong> Laat het me gewoon even weten.</span></li>
       <li>{% include icon.html name="check" %}<span><strong>Een pakket vraag je persoonlijk aan.</strong> Je koopt niets online. In het kennismakingsgesprek bespreken we samen wat bij je past.</span></li>
       <li>{% include icon.html name="check" %}<span><strong>Geen vergoeding via je zorgverzekering.</strong> Soms betaalt een werkgever mee. Dat kun je het beste zelf even navragen.</span></li>
       <li>{% include icon.html name="check" %}<span><strong>Vragen over geld?</strong> Stel ze gerust in het kennismakingsgesprek. Dan zoeken we samen wat haalbaar is.</span></li>
