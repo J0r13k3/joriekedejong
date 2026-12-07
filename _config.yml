@@ -31,7 +31,7 @@ art_url: https://www.artbyjorieke.nl/
 # Contactformulier (Formspree, gratis tot 50 berichten per maand)
 # Maak een formulier aan op formspree.io en plak hier de code uit het adres (bijv. "xyzabcd").
 # Zolang dit leeg is, opent het formulier het mailprogramma van de bezoeker met het bericht al ingevuld.
-formspree_id: ""
+formspree_id: "meakqylo"
 
 # Zonder Formspree: berichten gaan via FormSubmit (gratis, geen account nodig) naar het adres bij 'email' hierboven.
 # De eerste keer krijg je een mail van FormSubmit met een activatielink: klik die één keer aan.

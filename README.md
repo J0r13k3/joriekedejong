@@ -58,11 +58,9 @@ Vul in `_config.yml` `beehiiv_form_id` en `beehiiv_url` in. Daarna verschijnt ov
 
 Het formulier staat op de contactpagina. Bezoekers kiezen eerst wie ze zijn (coaching, cliënt, collega, organisatie of iets anders); de keuzes en onderwerpen staan in `_data/contactformulier.yml`.
 
-Berichten komen in je inbox op het adres bij `email` in `_config.yml`, via FormSubmit (gratis, geen account nodig):
+Berichten komen via Formspree (gratis tot 50 berichten per maand) in je inbox op mail@joriekedejong.nl. De formuliercode staat bij `formspree_id` in `_config.yml`.
 
-1. Zet de site online en verstuur zelf één testbericht via het formulier.
-2. Je krijgt een mail van FormSubmit met de vraag om het formulier te activeren. Klik op de knop in die mail.
-3. Vanaf dan komt elk bericht netjes als tabel in je inbox. Met "beantwoorden" mail je direct terug naar de afzender.
-
-Liever Formspree? Vul dan `formspree_id` in; dat gaat voor. Zet je `formsubmit: false` en laat je `formspree_id` leeg, dan opent het formulier het mailprogramma van de bezoeker.
+- Op formspree.io zie je alle berichten terug en kun je de spaminstellingen beheren.
+- Met "beantwoorden" in je mailprogramma mail je direct terug naar de afzender.
+- Laat je `formspree_id` leeg, dan gaat het formulier via FormSubmit (`formsubmit: true`). Zet je dat ook uit, dan opent het formulier het mailprogramma van de bezoeker.
 
