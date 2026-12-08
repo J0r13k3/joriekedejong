@@ -64,3 +64,10 @@ Berichten komen via Formspree (gratis tot 50 berichten per maand) in je inbox op
 - Met "beantwoorden" in je mailprogramma mail je direct terug naar de afzender.
 - Laat je `formspree_id` leeg, dan gaat het formulier via FormSubmit (`formsubmit: true`). Zet je dat ook uit, dan opent het formulier het mailprogramma van de bezoeker.
 
+
+## Vindbaarheid (SEO)
+
+- **Titel in Google:** de titel van een pagina of blog, met " | Jorieke de Jong" erachter als dat past. Is de titel te lang, zet dan bovenaan de blog `seo_titel: "Kortere titel"` (liefst onder de 60 tekens).
+- **Beschrijving in Google:** `description:` bovenaan elke pagina of blog, het liefst 120 tot 155 tekens.
+- **Blogs op twee sites:** de blogs staan ook op artbyjorieke.nl, maar daar verwijzen ze Google naar joriekedejong.nl (`canonical_url` in die blogs). Zet je een nieuwe blog op beide sites, geef de versie op artbyjorieke.nl dan ook `canonical_url: "https://joriekedejong.nl/..."` en `sitemap: false`.
+- **Google Search Console:** plak de verificatiecode bij `webmaster_verifications` in `_config.yml` en haal de # weg.

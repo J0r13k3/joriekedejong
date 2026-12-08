@@ -1,5 +1,6 @@
 ---
 title: "HSP en seizoensverandering: dit gebeurt er in jouw brein en lijf"
+seo_titel: "HSP en seizoensverandering: wat er in je lijf gebeurt"
 description: "Iedereen verwacht dat je opleeft als de lente aankomt. En ergens wil je dat ook. Maar als hoogsensitief persoon vraagt elke seizoenswissel veel van je…"
 categorie: "Hoogsensitiviteit"
 woorden: ["seizoenen", "natuur", "zenuwstelsel", "lichaam", "ademhaling", "tips"]

@@ -16,7 +16,7 @@ layout: default
   </header>
 
   <section class="section page-body">
-    {% if page.image %}<img class="post-image" src="{{ page.image | relative_url }}" alt="" width="1200" height="750">{% endif %}
+    {% if page.image %}<img class="post-image" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="750">{% endif %}
     <div class="prose">
       {{ content }}
       {% if page.woorden %}

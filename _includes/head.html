@@ -2,7 +2,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% if page.sitemap == false %}<meta name="robots" content="noindex">{% endif %}
-  {% seo %}
+  {% comment %}
+    Paginatitel: bij lange titels laat ik " | Jorieke de Jong" weg, zodat Google de titel niet afkapt.
+    Een eigen, kortere titel voor Google? Zet seo_titel: "..." in de front matter.
+  {% endcomment %}
+  {% assign titel = page.seo_titel | default: page.title %}
+  {% if titel %}{% assign met_naam = titel | append: " | " | append: site.title %}{% if met_naam.size <= 62 %}{% assign titel = met_naam %}{% endif %}{% else %}{% assign titel = site.title | append: " | " | append: site.tagline %}{% endif %}
+  <title>{{ titel | strip_html | normalize_whitespace | escape }}</title>
+  {% seo title=false %}
+  {% include schema.html %}
   {% feed_meta %}
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">

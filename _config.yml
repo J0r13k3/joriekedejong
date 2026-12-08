@@ -13,8 +13,9 @@ social:
   links:
     - https://www.artbyjorieke.nl/
 # Google Search Console: plak hier de code uit de verificatie-meta-tag (alleen het deel tussen content="...")
-webmaster_verifications:
-  google: ""
+# Zet de twee regels hieronder aan (haal de # weg) zodra je de code hebt. Leeg laten geeft een lege tag.
+# webmaster_verifications:
+#   google: ""
 author: Jorieke de Jong
 email: mail@joriekedejong.nl
 phone: "+31 6 81 90 74 24"
