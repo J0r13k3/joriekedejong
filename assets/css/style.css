@@ -1572,3 +1572,12 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 /* Homepage: kaarten zijn korter nu de voorbeelden op de subpagina staan */
 .help-card { min-height: 0; }
 .recognise__text .link-more { margin-top: .4rem; }
+
+/* Quote boven 'Herken je dit?' op de homepage */
+.mantra { display: flex; align-items: center; justify-content: center; gap: clamp(1rem, 4vw, 2.5rem); margin: 0 auto clamp(3rem, 6vw, 4.5rem); text-align: center; }
+.mantra blockquote { margin: 0; max-width: 44rem; font-family: var(--font-display); font-size: clamp(1.9rem, 3.6vw, 2.8rem); line-height: 1.2; font-weight: 500; color: var(--ink); }
+.mantra blockquote em { color: var(--terra); }
+.mantra__sprig { width: 46px; flex: none; color: var(--olive); opacity: .75; transform: rotate(-12deg); }
+.mantra__sprig .sprig__leaves path { fill: rgba(169, 174, 148, .35); }
+.mantra__sprig--flip { transform: scaleX(-1) rotate(-12deg); }
+@media (max-width: 560px) { .mantra__sprig { width: 30px; } }

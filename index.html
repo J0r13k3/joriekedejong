@@ -44,13 +44,18 @@ body_class: home
   </div>
 </section>
 
-<!-- Herken je dit? -->
+<!-- Herken je dit? (met de quote erboven) -->
 <section class="section recognise">
+  <figure class="container mantra">
+    {% include sprig.html class="mantra__sprig" %}
+    <blockquote>Je bent niet te veel.<br><em>De wereld is soms gewoon wat te&nbsp;hard.</em></blockquote>
+    {% include sprig.html class="mantra__sprig mantra__sprig--flip" %}
+  </figure>
   <div class="container recognise__grid">
     <div class="recognise__text">
       <p class="eyebrow">Herken je dit?</p>
       <h2>Alles komt net iets <em>harder</em> binnen</h2>
-      <p><strong>Je bent niet te veel. De wereld is soms gewoon wat te hard.</strong></p>
+      <p>Herken je jezelf in een paar van deze punten, of in allemaal? Dan ben je hier op de goede plek.</p>
       <a class="link-more" href="{{ '/voor-wie/' | relative_url }}">Past mijn coaching bij jou? {% include icon.html name="pijl" %}</a>
     </div>
     <div class="recognise__card">
