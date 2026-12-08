@@ -50,12 +50,18 @@ navigation:
     url: /
   - title: Werkwijze
     url: /werkwijze/
-  - title: Traject
-    url: /traject/
+    # Uitklapmenu: deze pagina's staan onder 'Werkwijze'
+    children:
+      - title: Zo werk ik
+        url: /werkwijze/
+      - title: Het coachtraject
+        url: /traject/
   - title: Tarieven
     url: /tarieven/
   - title: Over mij
     url: /over-mij/
+  - title: HSP-test
+    url: /hsp-test/
   - title: Blog
     url: /blog/
   - title: Veelgestelde vragen

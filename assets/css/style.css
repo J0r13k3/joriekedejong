@@ -1476,3 +1476,49 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .hsptest__next h3 { font-size: 1.8rem; }
 @media (max-width: 480px) { .hsptest__next .button { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .hsptest__bar span, .hsptest__scale-dot { transition: none; } }
+
+/* HSP-test: verwijzingen op de homepage */
+.hero__test {
+  display: inline-flex; align-items: center; gap: .8rem; margin-top: 1.4rem;
+  padding: .55rem 1.1rem .55rem .55rem; border-radius: 999px;
+  background: var(--white); box-shadow: var(--shadow-soft);
+  color: var(--ink); text-decoration: none; font-size: .9rem; line-height: 1.4;
+  transition: transform .2s, box-shadow .2s;
+}
+.hero__test strong { color: var(--terra-dark); font-weight: 600; }
+.hero__test .round-icon { flex: none; }
+.hero__test-pijl { width: 18px; height: 18px; flex: none; color: var(--terra); transition: transform .2s; }
+.hero__test:hover { color: var(--ink); transform: translateY(-1px); box-shadow: var(--shadow); }
+.hero__test:hover .hero__test-pijl { transform: translateX(3px); }
+.recognise__test { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; margin-top: 1.4rem; }
+.recognise__test span { font-size: .85rem; color: var(--ink-soft); }
+
+/* Menu op brede schermen iets compacter, zodat alle items (ook HSP-test) op één regel passen */
+@media (min-width: 1241px) {
+  .site-header__inner { gap: 1rem; }
+  .site-nav { gap: 1rem; }
+  .site-nav ul { gap: .65rem; }
+  .site-nav ul a { letter-spacing: .05em; }
+}
+
+/* Uitklapmenu (Werkwijze > Zo werk ik / Het coachtraject) */
+.site-nav .has-sub { position: relative; }
+.site-nav ul a.is-active { color: var(--terra-dark); background-size: 100% 1.5px; }
+.has-sub__pijl { display: inline-block; width: .42em; height: .42em; margin-left: .25em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-.2em) rotate(45deg); }
+@media (min-width: 1241px) {
+  .site-nav .sub-nav {
+    position: absolute; top: 100%; left: -1.1rem; z-index: 40; min-width: 13rem;
+    flex-direction: column; gap: 0; padding: .6rem 1.1rem; margin-top: .3rem;
+    background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow);
+    opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .2s, transform .2s, visibility .2s;
+  }
+  .site-nav .sub-nav::before { content: ""; position: absolute; left: 0; right: 0; top: -.6rem; height: .6rem; }
+  .site-nav .has-sub:hover .sub-nav, .site-nav .has-sub:focus-within .sub-nav { opacity: 1; visibility: visible; transform: none; }
+  .site-nav .sub-nav a { display: block; padding: .55rem 0; }
+}
+@media (max-width: 1240px) {
+  .site-nav .has-sub { display: flex; flex-direction: column; align-items: center; }
+  .has-sub__pijl { display: none; }
+  .site-nav .sub-nav { gap: 0; margin-bottom: .2rem; }
+  .site-nav .sub-nav a { font-family: var(--font-body); font-size: .95rem; min-height: 40px; color: var(--ink-soft); }
+}

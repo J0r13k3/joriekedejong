@@ -16,6 +16,11 @@ body_class: home
         <a class="button" href="{{ '/contact/' | relative_url }}">Plan een gratis kennismaking {% include icon.html name="pijl" %}</a>
         <a class="button button--ghost" href="{{ '/werkwijze/' | relative_url }}">Zo werk ik</a>
       </div>
+      <a class="hero__test" href="{{ '/hsp-test/' | relative_url }}">
+        <span class="round-icon">{% include icon.html name="potlood" %}</span>
+        <span><strong>Ben ik hoogsensitief?</strong> Doe de gratis HSP-test</span>
+        {% include icon.html name="pijl" class="hero__test-pijl" %}
+      </a>
       <p class="hero__note">{% include sparkle.html %} Je hoeft echt niet creatief te zijn.</p>
     </div>
 
@@ -59,6 +64,10 @@ body_class: home
         {% endfor %}
       </ul>
       <p class="script recognise__end">Herken je jezelf in een paar van deze punten, of in allemaal? Dan ben je hier op de goede plek.</p>
+      <div class="recognise__test">
+        <a class="button" href="{{ '/hsp-test/' | relative_url }}">Doe de gratis HSP-test {% include icon.html name="pijl" %}</a>
+        <span>23 stellingen · ongeveer 5 minuten</span>
+      </div>
     </div>
   </div>
 </section>
