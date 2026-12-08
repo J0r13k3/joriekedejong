@@ -55,6 +55,8 @@ navigation:
     children:
       - title: Voor wie
         url: /voor-wie/
+      - title: Waar ik je mee help
+        url: /waar-ik-je-mee-help/
       - title: Zo werk ik
         url: /werkwijze/
       - title: Het coachtraject

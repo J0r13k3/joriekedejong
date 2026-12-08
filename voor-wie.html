@@ -26,6 +26,25 @@ permalink: /voor-wie/
   </div>
 </section>
 
+<!-- Herken je dit? (volledige lijst uit _data/herkenning.yml; op de homepage staan de eerste vier) -->
+<section class="section section--flush recognise">
+  <div class="container recognise__grid">
+    <div class="recognise__text">
+      <p class="eyebrow">Herken je dit?</p>
+      <h2>Alles komt net iets <em>harder</em> binnen</h2>
+      <p>Herken je jezelf in een paar van deze punten, of in allemaal? Dan ben je bij mij op de goede plek.</p>
+      <p><strong>Je bent niet te veel. De wereld is soms gewoon wat te hard.</strong></p>
+    </div>
+    <div class="recognise__card">
+      <ul class="checklist">
+        {% for regel in site.data.herkenning %}
+          <li>{% include icon.html name="check" %}<span>{{ regel }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- Wel en niet (inhoud in _data/voor-wie.yml, ook gebruikt op de homepage) -->
 <section class="section section--blush">
   <div class="container">{% include voor-wie.html %}</div>

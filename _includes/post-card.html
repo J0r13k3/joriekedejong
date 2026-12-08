@@ -6,8 +6,10 @@
     <div class="post-card__body">
       <p class="post-meta">{% include date-nl.html date=p.date %}{% if p.categorie %} · {{ p.categorie }}{% endif %}</p>
       <h3>{{ p.title }}</h3>
+      {% unless include.kort %}
       {% assign heel = p.intro | default: p.description | default: p.excerpt | strip_html | strip %}{% assign kort = heel | truncatewords: 22, "" %}{% assign laatste = kort | slice: -1, 1 %}{% assign n = kort.size | minus: 1 %}
       <p>{% if kort.size < heel.size %}{% if laatste == "." or laatste == "," or laatste == ":" or laatste == ";" %}{{ kort | slice: 0, n }}{% else %}{{ kort }}{% endif %}…{% else %}{{ heel }}{% endif %}</p>
+      {% endunless %}
       {% if include.woorden and p.woorden %}<ul class="post-card__woorden" aria-label="Trefwoorden">{% for w in p.woorden limit:4 %}<li>{{ w }}</li>{% endfor %}{% if p.woorden.size > 4 %}<li>+{{ p.woorden.size | minus: 4 }}</li>{% endif %}</ul>{% endif %}
       <span class="link-more">Lees verder {% include icon.html name="pijl" %}</span>
     </div>

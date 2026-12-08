@@ -1,0 +1,33 @@
+---
+layout: default
+title: "Waar ik je mee help als HSP-coach"
+description: "Herstellen van overprikkeling, grenzen stellen, jezelf (her)kennen en emoties een plek geven: zo help ik je als creatief HSP-coach, met voorbeelden."
+permalink: /waar-ik-je-mee-help/
+---
+{% include page-hero.html kicker="Waar ik je mee help" title="Van overprikkeld naar overeind" intro="Vier thema's waar we in de coaching vaak mee aan de slag gaan. Je hoeft niet te kiezen: meestal lopen ze vanzelf in elkaar over." %}
+
+<section class="section page-body">
+  <div class="container hulp">
+    {% for h in site.data.hulp %}
+      <article class="hulp__thema hulp__thema--{% cycle 'blush', 'sage', 'peach', 'mist' %}" id="{{ h.titel | slugify }}">
+        <span class="hulp__illu">{% include illu.html name=h.icoon %}</span>
+        <div class="hulp__tekst">
+          <h2>{{ h.titel }}</h2>
+          <p>{{ h.tekst }}</p>
+          {% if h.voorbeeld %}<p class="hulp__voorbeeld"><span>Bijvoorbeeld</span>{{ h.voorbeeld | capitalize }}</p>{% endif %}
+          {% if h.woord %}<a class="link-more" href="{{ '/blog/' | relative_url }}?woord={{ h.woord | slugify }}">Lees blogs over {{ h.woord }} {% include icon.html name="pijl" %}</a>{% endif %}
+        </div>
+      </article>
+    {% endfor %}
+
+    <div class="narrow center hulp__verder">
+      <p class="lead">Benieuwd hoe zo'n sessie eruitziet?</p>
+      <div class="button-row">
+        <a class="button button--ghost" href="{{ '/werkwijze/' | relative_url }}">Zo werk ik</a>
+        <a class="button button--ghost" href="{{ '/traject/' | relative_url }}">Het coachtraject</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include invite.html %}
