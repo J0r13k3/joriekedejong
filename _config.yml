@@ -74,27 +74,11 @@ navigation:
   - title: Contact
     url: /contact/
 
-footer_navigation:
-  - title: Voor wie
-    url: /voor-wie/
-  - title: Werkwijze
-    url: /werkwijze/
-  - title: Traject
-    url: /traject/
-  - title: Tarieven
-    url: /tarieven/
-  - title: Over mij
-    url: /over-mij/
-  - title: Blog
-    url: /blog/
-  - title: Veelgestelde vragen
-    url: /veelgestelde-vragen/
-  - title: HSP-test
-    url: /hsp-test/
+# Footer: neemt automatisch de indeling van het menu hierboven over
+# (Werkwijze met zijn subpagina's als eigen kolom). Links die alleen in de footer staan:
+footer_extra:
   - title: Nieuwsbrief
     url: /nieuwsbrief/
-  - title: Contact
-    url: /contact/
 
 # Standaard deelafbeelding, en blogposts krijgen automatisch de blog-opmaak
 defaults:
