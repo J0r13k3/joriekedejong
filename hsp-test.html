@@ -1,0 +1,98 @@
+---
+layout: default
+title: "HSP-test: ben ik hoogsensitief?"
+description: "Doe de gratis HSP-test: 23 stellingen, ongeveer 5 minuten. Ontdek of je hoogsensitief bent en wat dat voor jou betekent. Je antwoorden blijven op je eigen apparaat."
+permalink: /hsp-test/
+---
+{% assign test = site.data['hsp-test'] %}
+{% assign aantal = test.stellingen | size %}
+{% include page-hero.html kicker="Gratis zelftest" title="Ben ik hoogsensitief?" intro="Herken je jezelf in deze stellingen? Doe de HSP-test en ontdek waar jij staat. Het kost je ongeveer vijf minuten." %}
+
+<section class="section page-body">
+  <div class="container hsptest" data-hsptest data-grens="{{ test.grens }}">
+
+    <!-- Start -->
+    <div class="hsptest__card hsptest__start" data-hsptest-start>
+      <p class="lead">Lees elke stelling en kies het antwoord dat het meest op jou van toepassing is.</p>
+      <p>Twijfel je? Ga dan uit van hoe je je meestal voelt, niet van één bijzondere dag. Er zijn geen goede of foute antwoorden.</p>
+      <ul class="hsptest__facts">
+        <li>{% include icon.html name="potlood" %}<span>{{ aantal }} stellingen, ja of nee</span></li>
+        <li>{% include icon.html name="klok" %}<span>Ongeveer 5 minuten</span></li>
+        <li>{% include icon.html name="hart" %}<span>Je antwoorden worden nergens opgeslagen of verstuurd</span></li>
+      </ul>
+      <button type="button" class="button" data-hsptest-begin hidden>Begin de test {% include icon.html name="pijl" %}</button>
+      <noscript><p class="hsptest__note">Tel hieronder hoe vaak je 'ja' antwoordt. Bij {{ test.grens }} keer 'ja' of meer wijst de uitslag sterk op hoogsensitiviteit.</p></noscript>
+    </div>
+
+    <!-- Stellingen -->
+    <form class="hsptest__card hsptest__form" data-hsptest-form novalidate>
+      <div class="hsptest__progress" data-hsptest-progress hidden>
+        <div class="hsptest__progress-top">
+          <span data-hsptest-teller>Stelling 1 van {{ aantal }}</span>
+          <button type="button" class="hsptest__back" data-hsptest-vorige>&larr; Vorige</button>
+        </div>
+        <div class="hsptest__bar" role="progressbar" aria-label="Voortgang" aria-valuemin="0" aria-valuemax="{{ aantal }}" aria-valuenow="0"><span data-hsptest-balk></span></div>
+      </div>
+
+      {% for s in test.stellingen %}
+        <fieldset class="hsptest__q" data-hsptest-vraag>
+          <legend><span class="hsptest__num">Stelling {{ forloop.index }} van {{ aantal }}</span><span class="hsptest__text">{{ s }}</span></legend>
+          <div class="hsptest__choices">
+            <label class="hsptest__choice"><input type="radio" name="s{{ forloop.index }}" value="ja"><span>Ja</span></label>
+            <label class="hsptest__choice"><input type="radio" name="s{{ forloop.index }}" value="nee"><span>Nee</span></label>
+          </div>
+        </fieldset>
+      {% endfor %}
+    </form>
+
+    <!-- Uitslag -->
+    <div class="hsptest__card hsptest__result" data-hsptest-uitslag hidden tabindex="-1">
+      <p class="eyebrow">Jouw uitslag</p>
+      <p class="hsptest__score"><strong data-hsptest-score>0</strong> <span>van de {{ aantal }} keer 'ja'</span></p>
+
+      <div class="hsptest__scale" aria-hidden="true">
+        <div class="hsptest__scale-track">
+          <span class="hsptest__scale-grens" style="left: {{ test.grens | times: 100.0 | divided_by: aantal }}%"><small>{{ test.grens }}</small></span>
+          <span class="hsptest__scale-dot" data-hsptest-dot></span>
+        </div>
+        <div class="hsptest__scale-labels"><span>minder sensitief</span><span>hoogsensitief</span></div>
+      </div>
+
+      <div data-hsptest-band="hoog" hidden>
+        <h2>Dit wijst sterk op <em>hoogsensitiviteit</em></h2>
+        <p>Je herkent jezelf in veel van de stellingen. Je neemt waarschijnlijk meer waar dan de mensen om je heen en verwerkt prikkels, sfeer en emoties diep. Dat is mooi, en soms ook gewoon veel.</p>
+      </div>
+      <div data-hsptest-band="midden" hidden>
+        <h2>Je herkent <em>een flink deel</em></h2>
+        <p>Je zit niet boven de grens van {{ test.grens }}, maar je herkent wel een behoorlijk aantal kenmerken. Misschien ben je op sommige vlakken heel gevoelig en op andere minder. Kijk vooral naar welke stellingen voor jou echt kloppen.</p>
+      </div>
+      <div data-hsptest-band="laag" hidden>
+        <h2>Je herkent <em>minder</em> kenmerken</h2>
+        <p>Op basis van deze test lijk je niet aan de hoogsensitieve kant van het spectrum te zitten. Maar: herken je één of twee stellingen heel sterk, dan kun je toch hoogsensitief zijn. Een getal zegt niet alles.</p>
+      </div>
+
+      <p>Hoogsensitiviteit is een spectrum, van zeer hoogsensitief tot heel weinig sensitief, met alles daartussenin. Hoe vaker je 'ja' antwoordt, hoe waarschijnlijker het is dat je aan de hoge kant zit. Het is een persoonlijkheidskenmerk, geen stoornis. Bij de één zit het vooral in zintuiglijke prikkels, bij de ander in emoties of in diep nadenken over wat je meemaakt.</p>
+
+      <details class="hsptest__herkend" data-hsptest-herkend-box>
+        <summary>Waar je 'ja' op zei (<span data-hsptest-herkend-aantal>0</span>)</summary>
+        <ul data-hsptest-herkend></ul>
+      </details>
+
+      <div class="hsptest__next">
+        <h3>En nu?</h3>
+        <p>Een uitslag is pas het begin. Het mooiste is ontdekken hoe jij met je gevoeligheid omgaat: wat je energie kost, wat je juist rust geeft en hoe je je grenzen bewaakt. Daar help ik je graag bij, in gesprek en met creatieve werkvormen.</p>
+        <div class="button-row">
+          <a class="button button--olive" href="{{ '/contact/' | relative_url }}">Plan een gratis kennismaking {% include icon.html name="pijl" %}</a>
+          <button type="button" class="button button--ghost" data-hsptest-opnieuw>Doe de test opnieuw</button>
+        </div>
+      </div>
+
+      <p class="hsptest__note">Dit is een zelftest en geen diagnose. Je uitslag geeft een indicatie en helpt je jezelf beter te begrijpen. Bron van de stellingen: Aron, 2018, p. 23.</p>
+    </div>
+
+  </div>
+</section>
+
+{% include invite.html %}
+
+<script src="{{ '/assets/js/hsp-test.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
