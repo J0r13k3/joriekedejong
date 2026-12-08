@@ -56,7 +56,7 @@ body_class: home
     <div class="recognise__card">
       {% include sparkle.html class="recognise__spark" %}
       <ul class="checklist">
-        {% for regel in site.data.herkenning limit:4 %}
+        {% for regel in site.data.herkenning limit:6 %}
           <li>{% include icon.html name="check" %}<span>{{ regel }}</span></li>
         {% endfor %}
       </ul>
