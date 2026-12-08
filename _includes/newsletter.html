@@ -1,7 +1,10 @@
 {% comment %}
-  Inschrijfblok voor de nieuwsbrief via beehiiv.
-  Vul beehiiv_form_id (en beehiiv_url) in _config.yml in, dan verschijnt hier het echte formulier.
+  Inschrijfblok voor de nieuwsbrief via MailerLite.
+  Het formulier zelf staat in _includes/mailerlite-embed.html.
 {% endcomment %}
+{% capture embed %}{% include mailerlite-embed.html %}{% endcapture %}
+{% assign heeft_embed = false %}
+{% if embed contains "ml-embedded" or embed contains "<form" or embed contains "<iframe" %}{% assign heeft_embed = true %}{% endif %}
 <div class="newsletter{% if include.alleen_formulier %} newsletter--form-only{% endif %}">
   <div class="newsletter__text">
     {% if include.alleen_formulier %}
@@ -13,17 +16,13 @@
     {% endif %}
   </div>
   <div class="newsletter__action">
-  {% if site.beehiiv_form_id != "" %}
-    <iframe class="newsletter__embed" src="https://embeds.beehiiv.com/{{ site.beehiiv_form_id }}?slim=true" data-test-id="beehiiv-embed" height="52" frameborder="0" scrolling="no" title="Inschrijven voor de nieuwsbrief"></iframe>
-  {% elsif site.beehiiv_url != "" %}
-    <a class="button" href="{{ site.beehiiv_url }}/subscribe">Schrijf je in</a>
-  {% else %}
-    <form class="newsletter__form" onsubmit="event.preventDefault(); alert('Het beehiiv-formulier is nog niet gekoppeld. Vul beehiiv_form_id in _config.yml in.');">
-      <label class="visually-hidden" for="nl-email-{{ include.id | default: 'x' }}">E-mailadres</label>
-      <input id="nl-email-{{ include.id | default: 'x' }}" type="email" placeholder="Jouw e-mailadres" required>
-      <button class="button" type="submit">Schrijf je in</button>
-    </form>
+  {% if heeft_embed %}
+    <div class="newsletter__ml">{{ embed }}</div>
+  {% elsif site.mailerlite_formulier_url != "" %}
+    <a class="button" href="{{ site.mailerlite_formulier_url }}">Schrijf je in</a>
   {% endif %}
+  {% unless heeft_embed %}
     <p class="newsletter__small">Uitschrijven kan altijd, met één klik. Lees de <a href="{{ '/privacybeleid/' | relative_url }}">privacyverklaring</a>.</p>
+  {% endunless %}
   </div>
 </div>

@@ -10,7 +10,7 @@ Coaching-website van Jorieke de Jong, gebouwd met Jekyll en gehost op GitHub Pag
 | Pagina's | `werkwijze.html`, `traject.html`, `tarieven.html`, `over-mij.html`, `contact.html`, `nieuwsbrief.html` |
 | Pijlers, trajectstappen, voordelen, locaties, tarieven, homepageblokken | `_data/*.yml` (gewone tekstlijstjes) |
 | Blogposts | `_posts/JJJJ-MM-DD-titel.md` |
-| Menu, e-mail, telefoon, beehiiv, contactformulier | `_config.yml` |
+| Menu, e-mail, telefoon, nieuwsbrief, contactformulier | `_config.yml` |
 | Kleuren en lettertypes | bovenaan `assets/css/style.css` |
 | Foto's | `assets/img/` |
 
@@ -50,9 +50,9 @@ De portretfoto staat in `assets/img/portret.jpg` (overgenomen van artbyjorieke.n
 
 3. Schrijf je tekst eronder en sla op (of klik op *Commit changes* op GitHub). Na een minuutje staat hij online.
 
-## Nieuwsbrief (beehiiv)
+## Nieuwsbrief (MailerLite)
 
-Vul in `_config.yml` `beehiiv_form_id` en `beehiiv_url` in. Daarna verschijnt overal het echte inschrijfformulier.
+Het inschrijfformulier komt uit MailerLite (dezelfde lijst als artbyjorieke.nl). De embedcode staat in `_includes/mailerlite-embed.html`; vervang die als je een ander formulier wilt tonen.
 
 ## Contactformulier
 

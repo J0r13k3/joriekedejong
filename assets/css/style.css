@@ -1402,3 +1402,9 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 
 /* Contrast: tekst op salie-kaart iets donkerder */
 .help-card--sage p, .help-card--mist p { color: #5a4b43; }
+
+/* MailerLite-inschrijfformulier in het nieuwsbriefblok */
+.newsletter__ml .ml-embedded { display: block; }
+.newsletter__ml .ml-form-embedContainer .ml-form-embedWrapper,
+.newsletter__ml .ml-form-embedContainer .ml-form-embedWrapper.embedForm { background-color: transparent !important; max-width: none !important; }
+.newsletter__ml .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody { padding: 0 !important; }

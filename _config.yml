@@ -38,13 +38,11 @@ formspree_id: "meakqylo"
 # Zet op false om in plaats daarvan het mailprogramma van de bezoeker te openen.
 formsubmit: true
 
-# Nieuwsbrief (beehiiv)
-# 1. Ga in beehiiv naar Grow → Subscribe Forms en maak een formulier.
-# 2. Kopieer uit de embedcode het stukje na "embeds.beehiiv.com/" (een lange code met streepjes)
-#    en plak het hieronder bij beehiiv_form_id.
-# 3. Vul bij beehiiv_url het adres van je beehiiv-publicatie in (bijv. https://jorieke.beehiiv.com).
-beehiiv_form_id: ""
-beehiiv_url: ""
+# Nieuwsbrief (MailerLite, dezelfde lijst als artbyjorieke.nl)
+# De embedcode van het inschrijfformulier staat in _includes/mailerlite-embed.html.
+# Geen embedcode? Vul dan bij mailerlite_formulier_url de link naar je MailerLite-formulierpagina in;
+# de site toont dan een knop daarnaartoe.
+mailerlite_formulier_url: ""
 
 # Menu
 navigation:
