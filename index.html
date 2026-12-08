@@ -96,7 +96,10 @@ body_class: home
 
 <!-- Voor wie wel en niet -->
 <section class="section section--flush">
-  <div class="container">{% include voor-wie.html %}</div>
+  <div class="container">
+    {% include voor-wie.html %}
+    <p class="center voor-wie__meer"><a class="link-more" href="{{ '/voor-wie/' | relative_url }}">Lees meer over voor wie mijn coaching is {% include icon.html name="pijl" %}</a></p>
+  </div>
 </section>
 
 <!-- Citaat -->

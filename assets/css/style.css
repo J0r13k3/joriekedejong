@@ -1522,3 +1522,23 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
   .site-nav .sub-nav { gap: 0; margin-bottom: .2rem; }
   .site-nav .sub-nav a { font-family: var(--font-body); font-size: .95rem; min-height: 40px; color: var(--ink-soft); }
 }
+
+/* ---------- Voor wie (/voor-wie/) ---------- */
+.doelgroep__intro { margin: 0 auto 3rem; }
+.doelgroep__intro p:not(.lead) { color: var(--ink-soft); }
+.doelgroep__cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.doelgroep__card { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); padding: 1.8rem 1.6rem; }
+.doelgroep__card .round-icon { margin-bottom: 1.1rem; }
+.doelgroep__card h3 { font-size: 1.5rem; margin-bottom: .6rem; }
+.doelgroep__card p { font-size: .92rem; color: var(--ink-soft); margin: 0; line-height: 1.65; }
+.doelgroep__list { list-style: none; margin: 0 0 1rem; padding: 0; }
+.doelgroep__list li { display: flex; gap: .9rem; align-items: flex-start; padding: .8rem 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+.doelgroep__list li:last-child { border-bottom: 0; }
+.doelgroep__list .icon { width: 26px; height: 26px; padding: 5px; border-radius: 50%; background: var(--sage); color: var(--olive); flex: none; }
+.doelgroep__streep { position: relative; width: 26px; height: 26px; border-radius: 50%; background: var(--blush); flex: none; }
+.doelgroep__streep::before { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 1.5px; background: var(--terra); transform: translate(-50%, -50%); }
+.doelgroep__twijfel p { color: var(--ink-soft); }
+.doelgroep__knoppen { justify-content: center; margin-top: 1.6rem; }
+.voor-wie__meer { margin: 2rem 0 0; }
+@media (max-width: 1100px) { .doelgroep__cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .doelgroep__cards { grid-template-columns: 1fr; } }

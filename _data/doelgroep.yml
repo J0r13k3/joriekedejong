@@ -1,0 +1,28 @@
+# Pagina /voor-wie/ (de lijstjes 'wel' en 'niet' staan in _data/voor-wie.yml)
+# 'icoon' kan zijn: blad, kompas, hart, palet, batterij, grens, huis, boom, chat (zie _includes/icon.html)
+
+herkenning:
+  - titel: Je bent (misschien) hoogsensitief
+    icoon: blad
+    tekst: Geluid, licht, drukte, sfeer en emoties komen bij jou harder binnen. Na een werkdag, verjaardag of rondje supermarkt ben je op, en heb je tijd nodig om bij te komen.
+  - titel: Je weet het nog niet zeker
+    icoon: kompas
+    tekst: Je hoeft geen label te hebben. Merk je dat prikkels, emoties of andere mensen je veel energie kosten? Dan ben je welkom. Het gaat om wat jij ervaart.
+  - titel: Er speelt misschien meer
+    icoon: hart
+    tekst: Naast hoogsensitiviteit herken je ADD, ADHD, autisme, AuDHD of hoogbegaafdheid. Ik weet uit eigen ervaring hoe die dingen door elkaar heen kunnen lopen.
+  - titel: Praten alleen is niet genoeg
+    icoon: palet
+    tekst: Je doet graag ook iets met je handen. Met tekenen, kleur en collage maak je zichtbaar wat lastig in woorden te vangen is. Je hoeft er niets van te kunnen.
+
+coaching_is:
+  - Individueel, altijd één op één
+  - Gericht op inzicht, rust en praktische handvatten voor je dagelijks leven
+  - In jouw tempo, zonder vast protocol
+  - In mijn atelier in De Wilp, bij jou thuis, in de natuur of online
+
+coaching_is_niet:
+  - Geen therapie of behandeling
+  - Geen diagnose of medicatie
+  - Geen groepstraining
+  - Niet vergoed via je zorgverzekering

@@ -52,6 +52,8 @@ navigation:
     url: /werkwijze/
     # Uitklapmenu: deze pagina's staan onder 'Werkwijze'
     children:
+      - title: Voor wie
+        url: /voor-wie/
       - title: Zo werk ik
         url: /werkwijze/
       - title: Het coachtraject
@@ -70,6 +72,8 @@ navigation:
     url: /contact/
 
 footer_navigation:
+  - title: Voor wie
+    url: /voor-wie/
   - title: Werkwijze
     url: /werkwijze/
   - title: Traject

@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Voor wie is mijn HSP-coaching?"
+description: "Creatieve coaching voor hoogsensitieve (jong)volwassenen, ook met ADD, ADHD, autisme, AuDHD of hoogbegaafdheid. Lees voor wie het past, en wanneer eerst iets anders beter is."
+permalink: /voor-wie/
+---
+{% assign d = site.data.doelgroep %}
+{% include page-hero.html kicker="Voor wie" title="Is deze coaching iets voor jou?" intro="Ik coach hoogsensitieve (jong)volwassenen die weer rust willen vinden en zichzelf beter willen leren kennen. Lees hier of het bij je past, en wanneer eerst iets anders beter is." %}
+
+<!-- Mijn doelgroep -->
+<section class="section page-body">
+  <div class="container">
+    <div class="narrow center doelgroep__intro">
+      <p class="lead">Voor jou, als alles net iets harder binnenkomt.</p>
+      <p>Ik geef individuele coaching aan hoogsensitieve (jong)volwassenen, ook als je daarnaast ADD, ADHD, autisme, AuDHD of hoogbegaafdheid herkent. Je komt altijd één op één bij mij, nooit in een groep. Een diagnose of label is niet nodig: het gaat om wat jij ervaart.</p>
+    </div>
+    <div class="doelgroep__cards">
+      {% for k in d.herkenning %}
+        <article class="doelgroep__card">
+          <span class="round-icon{% cycle '', ' round-icon--sage' %}">{% include icon.html name=k.icoon %}</span>
+          <h3>{{ k.titel }}</h3>
+          <p>{{ k.tekst }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Wel en niet (inhoud in _data/voor-wie.yml, ook gebruikt op de homepage) -->
+<section class="section section--blush">
+  <div class="container">{% include voor-wie.html %}</div>
+</section>
+
+<!-- Wat coaching wel en niet is -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Goed om te weten</p>
+      <h2>Wat coaching <em>wel</em> en <em>niet</em> is</h2>
+    </div>
+    <div class="how__grid">
+      <div class="panel">
+        <p class="panel__title">Coaching bij mij is</p>
+        <ul class="doelgroep__list">
+          {% for p in d.coaching_is %}<li>{% include icon.html name="check" %}<span>{{ p }}</span></li>{% endfor %}
+        </ul>
+      </div>
+      <div class="panel">
+        <p class="panel__title">Wat het niet is</p>
+        <ul class="doelgroep__list doelgroep__list--niet">
+          {% for p in d.coaching_is_niet %}<li><span class="doelgroep__streep" aria-hidden="true"></span><span>{{ p }}</span></li>{% endfor %}
+        </ul>
+        <a class="link-more" href="{{ '/veelgestelde-vragen/' | relative_url }}">Meer antwoorden bij de veelgestelde vragen {% include icon.html name="pijl" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Twijfel je? -->
+<section class="section section--sage section--tight">
+  <div class="container narrow center doelgroep__twijfel">
+    <h2>Twijfel je of je <em>hoogsensitief</em> bent?</h2>
+    <p>Doe de gratis HSP-test: 23 stellingen, ongeveer vijf minuten. Of plan meteen een kennismaking. Dan kijken we samen of mijn coaching bij je past, en zo niet, waar je dan wel goed terechtkunt.</p>
+    <div class="button-row doelgroep__knoppen">
+      <a class="button" href="{{ '/hsp-test/' | relative_url }}">Doe de HSP-test {% include icon.html name="pijl" %}</a>
+      <a class="button button--ghost" href="{{ '/contact/' | relative_url }}">Plan een kennismaking</a>
+    </div>
+  </div>
+</section>
+
+{% include invite.html %}
