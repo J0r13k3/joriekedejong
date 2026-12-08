@@ -61,6 +61,8 @@ navigation:
         url: /werkwijze/
       - title: Het coachtraject
         url: /traject/
+      - title: Veelgestelde vragen
+        url: /veelgestelde-vragen/
   - title: Tarieven
     url: /tarieven/
   - title: Over mij
@@ -69,8 +71,6 @@ navigation:
     url: /hsp-test/
   - title: Blog
     url: /blog/
-  - title: Veelgestelde vragen
-    url: /veelgestelde-vragen/
   - title: Contact
     url: /contact/
 
