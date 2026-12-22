@@ -12,6 +12,7 @@ social:
   name: Jorieke de Jong
   links:
     - https://www.artbyjorieke.nl/
+    - https://www.linkedin.com/in/joriekedejong/
 # Google Search Console: plak hier de code uit de verificatie-meta-tag (alleen het deel tussen content="...")
 # Zet de twee regels hieronder aan (haal de # weg) zodra je de code hebt. Leeg laten geeft een lege tag.
 # webmaster_verifications:
@@ -25,6 +26,8 @@ maps_url: "https://maps.app.goo.gl/xySqx6NoJdya8xdK9"
 # WhatsApp: je nummer in internationale vorm, zonder + en spaties (laat leeg om de knop te verbergen)
 whatsapp: "31681907424"
 whatsapp_tekst: "Hoi Jorieke, ik wil graag kennismaken."
+# LinkedIn: het adres van je profiel (laat leeg om de link te verbergen)
+linkedin_url: "https://www.linkedin.com/in/joriekedejong/"
 # Belofte over je reactietijd (staat bij contact en onder de uitnodiging)
 reactietijd: Je hoort binnen 2 werkdagen van me.
 art_url: https://www.artbyjorieke.nl/

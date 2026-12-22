@@ -26,6 +26,7 @@
       <li>{% include icon.html name="mail" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
       <li>{% include icon.html name="telefoon" %}<a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a></li>
       {% if site.whatsapp != "" %}<li>{% include icon.html name="chat" %}<a href="{% include whatsapp-url.html %}">Stuur een appje</a></li>{% endif %}
+      {% if site.linkedin_url != "" %}<li>{% include icon.html name="linkedin" %}<a href="{{ site.linkedin_url }}" target="_blank" rel="noopener">LinkedIn</a></li>{% endif %}
       <li>{% include icon.html name="pin" %}<a href="{{ site.maps_url }}" target="_blank" rel="noopener">Atelier in {{ site.location }}</a></li>
     </ul>
   </div>

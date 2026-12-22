@@ -14,7 +14,8 @@ permalink: /contact/
         <li><span class="round-icon">{% include icon.html name="mail" %}</span><div><span class="contact-list__label">E-mail</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>
         <li><span class="round-icon round-icon--sage">{% include icon.html name="telefoon" %}</span><div><span class="contact-list__label">Telefoon</span><a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a></div></li>
         {% if site.whatsapp != "" %}<li><span class="round-icon">{% include icon.html name="chat" %}</span><div><span class="contact-list__label">WhatsApp</span><a href="{% include whatsapp-url.html %}">Stuur me een appje</a></div></li>{% endif %}
-        <li><span class="round-icon round-icon--sage">{% include icon.html name="pin" %}</span><div><span class="contact-list__label">Atelier</span><a href="{{ site.maps_url }}" target="_blank" rel="noopener">{{ site.location }} <span class="small">(Google Maps)</span></a></div></li>
+        {% if site.linkedin_url != "" %}<li><span class="round-icon round-icon--sage">{% include icon.html name="linkedin" %}</span><div><span class="contact-list__label">LinkedIn</span><a href="{{ site.linkedin_url }}" target="_blank" rel="noopener">Jorieke de Jong</a></div></li>{% endif %}
+        <li><span class="round-icon">{% include icon.html name="pin" %}</span><div><span class="contact-list__label">Atelier</span><a href="{{ site.maps_url }}" target="_blank" rel="noopener">{{ site.location }} <span class="small">(Google Maps)</span></a></div></li>
       </ul>
 
       <h2 class="contact__sub">Samenwerken?</h2>

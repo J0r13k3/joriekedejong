@@ -35,7 +35,7 @@
   {% endif %}
   {% if page.url == "/over-mij/" %}
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","@id":"{{ site.url }}/over-mij/#jorieke","name":"Jorieke de Jong","jobTitle":"Creatief HSP-coach en illustrator","url":"{{ site.url }}/over-mij/","image":"{{ site.url }}/assets/img/portret.jpg","address":{"@type":"PostalAddress","addressLocality":"De Wilp","addressRegion":"Groningen","addressCountry":"NL"},"knowsAbout":["Hoogsensitiviteit","Creatieve coaching","ADD","Hoogbegaafdheid","Overprikkeling","Illustratie"],"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Bachelor of Social Work"},"sameAs":["{{ site.art_url }}"],"worksFor":{"@id":"{{ site.url }}/#praktijk"}}
+  {"@context":"https://schema.org","@type":"Person","@id":"{{ site.url }}/over-mij/#jorieke","name":"Jorieke de Jong","jobTitle":"Creatief HSP-coach en illustrator","url":"{{ site.url }}/over-mij/","image":"{{ site.url }}/assets/img/portret.jpg","address":{"@type":"PostalAddress","addressLocality":"De Wilp","addressRegion":"Groningen","addressCountry":"NL"},"knowsAbout":["Hoogsensitiviteit","Creatieve coaching","ADD","Hoogbegaafdheid","Overprikkeling","Illustratie"],"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Bachelor of Social Work"},"sameAs":["{{ site.art_url }}"{% if site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}],"worksFor":{"@id":"{{ site.url }}/#praktijk"}}
   </script>
   {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
