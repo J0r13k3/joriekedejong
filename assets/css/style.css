@@ -1751,3 +1751,14 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .ws-prijzen__prijs strong { font-family: var(--font-display); font-size: 2.1rem; font-weight: 600; line-height: 1.2; color: var(--terra-dark); font-variant-numeric: lining-nums; }
 @media (max-width: 960px) { .ws-prijzen { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .ws-prijzen { grid-template-columns: 1fr; } }
+
+/* Workshop hoogsensitiviteit: per leeftijd */
+.ws-leeftijd { margin-top: 1.4rem; padding: 1.9rem 1.8rem; border-radius: var(--radius-lg); background: var(--sage); }
+.ws-leeftijd h3 { font-size: 1.7rem; margin: 0 0 .3rem; }
+.ws-leeftijd > p { color: var(--ink-soft); margin: 0 0 1.3rem; }
+.ws-leeftijd ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; }
+.ws-leeftijd li { background: var(--white); border-radius: var(--radius); padding: 1.3rem 1.4rem; }
+.ws-leeftijd h4 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; margin: 0; }
+.ws-leeftijd li p { margin: 0; font-size: .95rem; color: var(--ink-soft); }
+.ws-leeftijd li .ws-leeftijd__wie { margin-bottom: .5rem; font-weight: 600; font-size: .85rem; color: var(--terra-dark); }
+@media (max-width: 860px) { .ws-leeftijd ul { grid-template-columns: 1fr; } }

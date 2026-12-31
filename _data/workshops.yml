@@ -60,9 +60,9 @@ inhuren:
     - titel: Middelbare scholen
       icoon: boek
       tekst: Voor een klas, een mentorles of een projectdag. Over volle gangen, groepsdruk en een hoofd dat na school nog niet klaar is.
-    - titel: Basisscholen, groep 7 en 8
-      icoon: potlood
-      tekst: Voor kinderen vanaf groep 7. Wat zijn prikkels, wat helpt jou, en hoe houd je rekening met elkaar? Ook voor het team of een ouderavond.
+    - titel: Ouderavonden en docenten
+      icoon: chat
+      tekst: Voor ouders en docenten op de middelbare school. Hoe herken je een gevoelige puber, en wat helpt?
     - titel: Mbo, hbo en universiteit
       icoon: diploma
       tekst: Voor studenten en docenten, bijvoorbeeld bij opleidingen in zorg, onderwijs en welzijn.
@@ -154,7 +154,14 @@ lijst:
     voor: Particulieren, vriendinnen, teams en iedereen die aan iets nieuws begint. Tekenen hoeft niet.
     mee: Je dreamboard en één haalbare stap.
   - id: hoogsensitiviteit
-    leeftijd: "vanaf 12 jaar, op school vanaf groep 7"
+    leeftijd: "vanaf 12 jaar (middelbare school). Ik pas de workshop aan de leeftijd aan."
+    leeftijden:
+      - titel: 12 tot 18 jaar
+        wie: Op de middelbare school, in het atelier of met een groep
+        tekst: Over school, vrienden, je telefoon en erbij horen. Niemand hoeft iets persoonlijks te delen.
+      - titel: Vanaf 18 jaar
+        wie: Voor jezelf, je team of je organisatie
+        tekst: Met meer uitleg en verdieping. Over werk, gezin, grenzen en opladen na een drukke dag.
     prijs: "€ 49"
     titel: Hoogsensitiviteit begrijpen
     kort: Hoogsensitiviteit

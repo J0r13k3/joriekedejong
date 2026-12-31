@@ -73,6 +73,11 @@ permalink: /workshops/
         <p>{{ w.mee }}</p>
       </div>
     </div>
+    {% if w.leeftijden %}<div class="ws-leeftijd" id="leeftijden">
+      <h3>Voor welke leeftijd?</h3>
+      <p>De basis is hetzelfde, maar ik pas de uitleg, de voorbeelden en de opdracht aan de leeftijd aan.</p>
+      <ul>{% for l in w.leeftijden %}<li><h4>{{ l.titel }}</h4><p class="ws-leeftijd__wie">{{ l.wie }}</p><p>{{ l.tekst }}</p></li>{% endfor %}</ul>
+    </div>{% endif %}
   </div>
 </section>
 {% endfor %}
@@ -135,7 +140,7 @@ permalink: /workshops/
     <ul class="ws-prijzen">
       {% for x in ws.prijzen %}<li><h3>{{ x.titel }}</h3><p class="ws-prijzen__prijs"><strong>{{ x.prijs }}</strong> {{ x.per }}</p><p>{{ x.tekst }}{% if x.reiskosten %} Exclusief reiskosten en eventuele zaalhuur.{% endif %}</p></li>
       {% endfor %}
-      <li class="ws-prijzen__erbij"><h3>Dit zit erbij</h3><p>{{ p.inbegrepen }}</p><p><strong>Duur:</strong> {{ p.duur }}. Op school 90 minuten.</p><p><strong>Leeftijd:</strong> vanaf 18 jaar. De workshop over hoogsensitiviteit is vanaf 12 jaar, op school vanaf groep 7.</p></li>
+      <li class="ws-prijzen__erbij"><h3>Dit zit erbij</h3><p>{{ p.inbegrepen }}</p><p><strong>Duur:</strong> {{ p.duur }}. Op school 90 minuten.</p><p><strong>Leeftijd:</strong> vanaf 18 jaar. De workshop over hoogsensitiviteit is vanaf 12 jaar (middelbare school).</p></li>
     </ul>
     <p class="ws-therapie">Een workshop is geen therapie. Komt er toch iets bij je los? Dan mag je altijd even pauzeren of stoppen.</p>
     <p class="ws__knop"><a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a></p>
