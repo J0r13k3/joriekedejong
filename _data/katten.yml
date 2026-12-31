@@ -1,0 +1,30 @@
+# "Mijn collega's op pootjes" (pagina Werkwijze, onder "Waar we samen werken").
+# De foto's en leeftijden van de katten staan in _data/over-mij.yml.
+intro:
+  - In Atelier InnerSpark werk ik niet alleen. Vaak loopt er een kat binnen, die even komt kijken wie er is en daarna de beste plek uitzoekt. Meestal precies op je tekenpapier.
+  - Van dieren kunnen we veel leren. Een kat vraagt zich niet af of hij te veel is. Hij rust als hij moe is, loopt weg als het genoeg is en komt terug als hij er weer zin in heeft. Zonder uitleg en zonder schuldgevoel. Best een goede leermeester, als je zelf grenzen stellen lastig vindt.
+voorstellen:
+  - naam: Dexter
+    foto: /assets/img/katten/dexter.jpg
+    alt: Dexter, een witte kat met blauwe ogen
+    tekst: Vertelt je precies wat hij ervan vindt. Hij laat zien dat je er mag zijn, ook hoorbaar.
+  - naam: Indy
+    foto: /assets/img/katten/indy.jpg
+    alt: Indy, een rode kat
+    tekst: Is dol op lange dutjes. Hij herinnert je eraan dat je rust niet hoeft te verdienen.
+  - naam: Sansa
+    foto: /assets/img/katten/sansa.jpg
+    alt: Sansa, een rood-witte kat
+    tekst: Kijkt eerst de kat uit de boom. Vertrouwen mag bij haar groeien, in haar eigen tempo. Bij jou ook.
+onderzoek:
+  - Dat een dier in de buurt goed kan doen, is niet alleen een gevoel. Onderzoekers van Washington State University verdeelden 249 studenten door loting over vier groepen. Eén groep mocht tien minuten katten en honden aaien. Na afloop was het stresshormoon cortisol bij hen lager dan in de andere groepen.
+  - Er is nog iets wat ik herken. In een ander onderzoek, met ruim 1.400 studenten en medewerkers van universiteiten, hadden juist mensen met sterke emoties meer interesse in contact met katten.
+  - Een kat lost natuurlijk niet alles op. Maar even aaien, ademen en niets hoeven kan een zacht begin zijn.
+bronnen:
+  - tekst: Pendry & Vandagriff (2019), AERA Open
+    url: https://doi.org/10.1177/2332858419852592
+  - tekst: Delanoeije & Pendry (2022), Anthrozoös
+    url: https://doi.org/10.1080/08927936.2022.2109290
+fijn:
+  - Tijdens een sessie hoef je niets met de katten. Ze doen alleen mee als jij dat prettig vindt en zij er zelf zin in hebben.
+  - Ben je allergisch, vind je katten spannend of werk je liever zonder? Laat het me vooraf weten. Dan komen de katten het atelier niet binnen, of we spreken online af, bij jou thuis of buiten in de natuur.

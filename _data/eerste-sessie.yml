@@ -1,0 +1,43 @@
+# De eerste sessie van minuut tot minuut (pagina /eerste-sessie/).
+# 'tijd' staat in het rondje, 'titel' en 'tekst' ernaast.
+vooraf:
+  - icoon: pin
+    titel: Waar parkeer je?
+    tekst: Gratis voor de deur. Je hoeft dus niet te zoeken of ver te lopen. Het adres in De Wilp stuur ik je voor je eerste sessie.
+  - icoon: blad
+    titel: Wat neem je mee?
+    tekst: Niets. Alle materialen liggen klaar. Trek wel iets aan waar een verfspatje op mag komen.
+  - icoon: hart
+    titel: Zie je ertegen op?
+    tekst: Dat is heel gewoon. App me gerust van tevoren, ook als het om iets kleins gaat.
+minuten:
+  - tijd: "0–5"
+    titel: Binnenkomen
+    tekst: Ik doe de deur open en je krijgt iets te drinken. Je kijkt rustig rond en kiest zelf waar je wilt zitten. Je hoeft nog niets te vertellen.
+  - tijd: "5–20"
+    titel: Even praten
+    tekst: We zitten aan een grote houten tafel bij het raam. Ik vraag wat er speelt en wat je graag anders wilt. Je vertelt alleen wat je kwijt wilt. Een half verhaal is ook goed.
+  - tijd: "20–40"
+    titel: Iets maken
+    tekst: Ik laat je de materialen zien, en je kiest wat je aanspreekt. Vaak beginnen we met een moodboard van woorden, beelden en kleuren. Praten mag, stil zijn ook. Het hoeft niet mooi te worden.
+  - tijd: "40–45"
+    titel: Samen kijken
+    tekst: Wat valt je op? Je vertelt erover als je dat wilt. Ik geef geen oordeel en ga niet raden wat het betekent.
+  - tijd: "45–50"
+    titel: Rustig afronden
+    tekst: We kijken wat je meeneemt naar huis en of je nog een keer wilt komen. Daar mag je ook thuis over nadenken.
+daarna: Van een eerste keer kun je moe zijn, ook als het fijn was. Plan daarna liever niets drukkers dan een kop thee.
+vragen:
+  - icoon: chat
+    titel: Mag ik stil zijn?
+    tekst: Ja. Je hoeft een stilte niet op te vullen, en ik doe dat ook niet voor je.
+  - icoon: klok
+    titel: Mag ik pauze nemen?
+    tekst: Altijd. Even niets zeggen, naar buiten of stoppen, het is allemaal goed. Je hoeft niet uit te leggen waarom.
+  - icoon: hart
+    titel: En als ik moet huilen?
+    tekst: Dan huil je. Dat mag er zijn, en we hoeven het niet meteen op te lossen.
+katten:
+  titel: Ja, er zijn katten
+  tekst: Dexter, Indy en Sansa wonen hier. Meestal ligt er een te slapen in het atelier, soms midden op tafel.
+  allergie: Ben je allergisch voor katten, of vind je ze spannend? Laat het me weten vóór je eerste sessie. Dan komen ze het atelier niet binnen. Er kunnen wel haren liggen. Heb je daar last van, dan spreken we liever online, buiten of bij jou thuis af. Ben je heel gevoelig, zeg dat er dan bij, want er kunnen ook haren op mijn kleding en materialen zitten.

@@ -1,0 +1,72 @@
+---
+layout: default
+title: "Je eerste sessie, van minuut tot minuut"
+description: "Wat gebeurt er in je eerste coachsessie? Waar je parkeert en zit, of je stil mag zijn en dat er katten zijn (handig om te weten bij een allergie)."
+permalink: /eerste-sessie/
+---
+{% assign e = site.data.eerste-sessie %}
+{% include page-hero.html kicker="Goed om te weten" title="Je eerste sessie" intro="Een nieuwe plek en een nieuw gezicht: dat kan best spannend zijn. Daarom lees je hier precies wat je kunt verwachten in mijn atelier." foto="/assets/img/atelier/atelier-raam.jpg" foto_positie="50% 52%" %}
+
+<!-- Inhoud van deze pagina: _data/eerste-sessie.yml -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Voordat je komt</p>
+      <h2>Dit weet je <em>alvast</em></h2>
+    </div>
+    <ul class="es-kaarten">
+      {% for k in e.vooraf %}<li><span class="round-icon{% cycle 'v': '', ' round-icon--sage' %}">{% include icon.html name=k.icoon %}</span><h3>{{ k.titel }}</h3><p>{{ k.tekst }}</p></li>
+      {% endfor %}
+    </ul>
+    <p class="es-kattentip"><a href="#katten">Allergisch voor katten? Lees dit even voordat je komt.</a></p>
+  </div>
+</section>
+
+<section class="section section--blush" id="minuten">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">50 minuten</p>
+      <h2>Van minuut <em>tot minuut</em></h2>
+      <p>De tijden zijn ongeveer. Heb je ergens meer tijd voor nodig, dan schuiven we gewoon wat.</p>
+    </div>
+    <ol class="es-minuten">
+      {% for m in e.minuten %}<li><p class="es-tijd"><strong>{{ m.tijd }}</strong> <span>min</span></p><div><h3>{{ m.titel }}</h3><p>{{ m.tekst }}</p></div></li>
+      {% endfor %}
+    </ol>
+    <p class="es-daarna"><strong>En daarna?</strong> {{ e.daarna }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Mag dat?</p>
+      <h2>Ja, <em>dat mag</em></h2>
+    </div>
+    <ul class="es-kaarten">
+      {% for k in e.vragen %}<li><span class="round-icon{% cycle 'w': '', ' round-icon--sage' %}">{% include icon.html name=k.icoon %}</span><h3>{{ k.titel }}</h3><p>{{ k.tekst }}</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--sage" id="katten">
+  <div class="container es-katten">
+    <div>
+      <p class="eyebrow">Katten en allergie</p>
+      <h2>{{ e.katten.titel }}</h2>
+      <p>{{ e.katten.tekst }} Je hoeft niets met ze. <a href="{{ '/werkwijze/#katten' | relative_url }}">Lees wat de katten doen in mijn coaching</a>.</p>
+      <p class="es-allergie">{{ e.katten.allergie }}</p>
+      <div class="button-row">
+        <a class="button" href="{{ '/contact/' | relative_url }}">Laat het me weten</a>
+        <a class="link-more" href="{{ '/werkwijze/#online' | relative_url }}">Zo werkt online {% include icon.html name="pijl" %}</a>
+      </div>
+    </div>
+    <ul class="es-katten__fotos">
+      {% for k in site.data.over-mij.katten limit:3 %}<li><img src="{{ k.foto | relative_url }}" alt="{{ k.alt }}" loading="lazy" width="300" height="300"><span>{{ k.naam }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include invite.html %}

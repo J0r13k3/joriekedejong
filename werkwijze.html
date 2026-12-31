@@ -91,6 +91,38 @@ permalink: /werkwijze/
   </div>
 </section>
 
+<!-- De katten (inhoud in _data/katten.yml) -->
+{% assign kc = site.data.katten %}
+<section class="section section--blush" id="katten">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">De katten van het atelier</p>
+      <h2>Mijn collega's <em>op pootjes</em></h2>
+      {% for t in kc.intro %}<p>{{ t }}</p>{% endfor %}
+    </div>
+    <div class="cats cats--drie">
+      {% for k in kc.voorstellen %}<article class="cat">
+        <img src="{{ k.foto | relative_url }}" alt="{{ k.alt }}" loading="lazy" width="525" height="700">
+        <h3>{{ k.naam }}</h3>
+        <p>{{ k.tekst }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="kc__grid">
+      <div class="kc__kaart">
+        <h3>Wat onderzoek laat zien</h3>
+        {% for t in kc.onderzoek %}<p>{{ t }}</p>{% endfor %}
+        <p class="kc__bronnen">Bronnen: {% for b in kc.bronnen %}<a href="{{ b.url }}" target="_blank" rel="noopener">{{ b.tekst | escape }}</a>{% unless forloop.last %} en {% endunless %}{% endfor %}.</p>
+      </div>
+      <div class="kc__kaart kc__kaart--sage">
+        <h3>Alleen als jij het fijn vindt</h3>
+        {% for t in kc.fijn %}<p>{{ t }}</p>{% endfor %}
+        <a class="link-more" href="{{ '/eerste-sessie/#katten' | relative_url }}">Meer over katten en allergie {% include icon.html name="pijl" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- Online coachen (inhoud in _data/online.yml) -->
 {% assign o = site.data.online %}
 <section class="section online" id="online">

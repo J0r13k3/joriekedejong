@@ -42,7 +42,7 @@ permalink: /traject/
                 <span class="tstep__num">{{ nr }}</span>
                 <div>
                   <h4>{{ stap.titel }}</h4>
-                  <p>{{ stap.tekst }}</p>
+                  <p>{{ stap.tekst }}{% if nr == 1 %} <a href="{{ '/eerste-sessie/' | relative_url }}">Lees hoe je eerste sessie gaat</a>.{% endif %}</p>
                   <p class="tstep__example"><span>Bijvoorbeeld</span>{{ stap.voorbeeld }}</p>
                 </div>
               </li>
