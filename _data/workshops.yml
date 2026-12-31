@@ -5,19 +5,19 @@ praktisch:
 
 # Prijzen (onderaan de pagina). De prijs per persoon bij elke workshop staat hieronder bij 'prijs'.
 prijzen:
-  - titel: In mijn atelier
+  - titel: Samen in mijn atelier
     prijs: "€ 49"
     per: per persoon
-    tekst: Met 2 tot 4 personen, 2,5 uur. Art journal is € 59 per persoon, met je eigen boek erbij.
-  - titel: Alleen in mijn atelier
-    prijs: "€ 125"
-    per: voor jou alleen
-    tekst: 2,5 uur, met alle aandacht voor jou.
+    tekst: Vanaf 2 en met maximaal 4 personen, 2,5 uur. Art journal is € 59 per persoon, met je eigen boek erbij.
   - titel: Op locatie met je eigen groep
     prijs: "€ 295"
     per: tot en met 8 personen
     tekst: Vanaf 5 personen, 2,5 uur. Elke persoon extra is € 35.
     reiskosten: true
+  - titel: Privé in mijn atelier
+    prijs: "€ 125"
+    per: voor jou alleen
+    tekst: Een workshop met z'n tweeën, jij en ik. 2,5 uur, met alle aandacht voor jou.
   - titel: Op school
     prijs: "€ 325"
     per: per klas
@@ -31,12 +31,15 @@ prijzen:
 
 # Kort bij elke workshop (de uitgebreide uitleg staat onderaan de pagina)
 kort:
-  - icoon: huis
-    tekst: "In mijn atelier: 1 tot 4 personen"
   - icoon: pin
-    tekst: "Op locatie: vanaf 5 personen"
+    label: Op locatie, vanaf 5 personen
+    tekst: vanaf € 295 per groep
+  - icoon: hart
+    label: Privé, alleen jij
+    tekst: € 125 in mijn atelier
   - icoon: klok
-    tekst: "2,5 uur, met materialen, thee, koffie en iets lekkers"
+    label: 2,5 uur
+    tekst: met materialen, thee, koffie en iets lekkers
 
 # Workshops op een vaste dag. Staat er iets in deze lijst, dan komt de datum vanzelf bovenaan de pagina.
 # 'workshop' is de id hieronder: art-journal, boswezen, dreamboard of hoogsensitiviteit.
@@ -82,6 +85,7 @@ inhuren:
 
 lijst:
   - id: art-journal
+    leeftijd: vanaf 18 jaar
     prijs: "€ 59"
     titel: "Art journal: je eerste pagina's"
     kort: Art journal
@@ -104,6 +108,7 @@ lijst:
     voor: Beginners, dagboekschrijvers die vastlopen en iedereen met een vol hoofd.
     mee: Je eigen boek, je eerste pagina's en opdrachten voor thuis.
   - id: boswezen
+    leeftijd: vanaf 18 jaar
     prijs: "€ 49"
     titel: "Aquarel voor een vol hoofd: schilder je eigen boswezen"
     kort: Aquarel en boswezens
@@ -124,9 +129,10 @@ lijst:
       - Je tekent je wezen stap voor stap en geeft het kleur met aquarel.
       - Je bedenkt een naam en een veilige plek in het bos. Wie wil, stelt zijn boswezen voor aan de groep.
     brengt: Aandacht voor één ding tegelijk, en even niets hoeven oplossen. Over een boswezen praten is vaak makkelijker dan over jezelf. Zo wordt gevoeligheid iets om nieuwsgierig naar te zijn. En het is gewoon heel leuk.
-    voor: Iedereen die wil vertragen of weer wil spelen, met of zonder ervaring. Ook voor kinderen, gezinnen, scholen en bibliotheken. De uitleg pas ik aan de leeftijd aan.
+    voor: Volwassenen die willen vertragen of weer willen spelen, met of zonder ervaring. Ook leuk met vriendinnen, collega's of een groep in de bibliotheek.
     mee: Je boswezen in aquarel, met naam en verhaal, en een kleine oefening voor thuis.
   - id: dreamboard
+    leeftijd: vanaf 18 jaar
     prijs: "€ 49"
     titel: "Dreamboard: waar droom jij van?"
     kort: Dreamboard
@@ -148,6 +154,7 @@ lijst:
     voor: Particulieren, vriendinnen, teams en iedereen die aan iets nieuws begint. Tekenen hoeft niet.
     mee: Je dreamboard en één haalbare stap.
   - id: hoogsensitiviteit
+    leeftijd: "vanaf 12 jaar, op school vanaf groep 7"
     prijs: "€ 49"
     titel: Hoogsensitiviteit begrijpen
     kort: Hoogsensitiviteit
