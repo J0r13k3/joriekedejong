@@ -55,6 +55,11 @@
     uitslag.querySelector('[data-hsptest-herkend-aantal]').textContent = score;
     uitslag.querySelector('[data-hsptest-herkend-box]').hidden = score === 0;
 
+    // Nieuwsbriefformulier één keer inladen, pas bij de uitslag
+    const mail = uitslag.querySelector('[data-hsptest-mail]');
+    const sjabloon = document.querySelector('[data-hsptest-mailsjabloon]');
+    if (mail && sjabloon && !mail.hasChildNodes()) mail.appendChild(document.importNode(sjabloon.content, true));
+
     scrollNaar(uitslag);
     uitslag.focus({ preventScroll: true });
   };

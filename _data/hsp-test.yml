@@ -2,6 +2,25 @@
 # Bron: Elaine Aron, 2018, p. 23. Vanaf 14 keer 'ja' wijst de uitslag sterk op hoogsensitiviteit.
 # Pas de grens aan bij 'grens'; de uitslagteksten staan in hsp-test.html.
 grens: 14
+
+# Twee blogs per uitslag (hoog, midden, laag). 'url' is het adres van de blog, 'waarom' de korte regel eronder.
+blogs:
+  hoog:
+    - url: /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/
+      waarom: Wat er in je lijf gebeurt als het te veel wordt, en wat dan helpt.
+    - url: /blogs/blog/de-vier-sleutels-om-als-hsp-te-floreren-in-een-overweldigende-wereld/
+      waarom: Net ontdekt dat je hoogsensitief bent? Dit hielp mij verder.
+  midden:
+    - url: /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
+      waarom: Over verdriet of spanning die eigenlijk niet van jou is.
+    - url: /blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/
+      waarom: Voor als je vaker 'ja' zegt dan goed voor je is.
+  laag:
+    - url: /blogs/blog/de-kracht-van-creativiteit-uitlaatklep/
+      waarom: Creatief bezig zijn helpt, ook als je niet hoogsensitief bent.
+    - url: /blogs/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add/
+      waarom: Wat is wat, en waar lijken hoogsensitiviteit en ADD of ADHD op elkaar?
+
 stellingen:
   - Ik ben me bewust van subtiele signalen en veranderingen in mijn omgeving, die anderen niet (snel) zien.
   - Mijn stemming wordt beïnvloed door de emoties van mensen om mij heen. Als anderen blij, verdrietig of boos zijn, dan kunnen mijn eigen gevoelens ook veranderen.

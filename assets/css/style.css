@@ -1478,6 +1478,16 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .hsptest__next { background: var(--sage); border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 2rem); margin-top: 2rem; }
 .hsptest__next h3 { font-size: 1.8rem; }
 @media (max-width: 480px) { .hsptest__next .button { width: 100%; } }
+.hsptest__more, .hsptest__mail { margin-top: 2.4rem; }
+.hsptest__more h3, .hsptest__mail h3 { font-size: 1.8rem; }
+.hsptest__blogs { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: .9rem; }
+.hsptest__blogs[hidden] { display: none; }
+.hsptest__blog { display: flex; align-items: center; gap: 1.1rem; padding: .8rem; border-radius: var(--radius); background: var(--cream); color: var(--ink); text-decoration: none; transition: background .2s; }
+.hsptest__blog:hover { background: var(--blush); }
+.hsptest__blog img { width: 96px; height: 96px; object-fit: cover; border-radius: calc(var(--radius) - 4px); flex: none; }
+.hsptest__blog strong { display: block; font-family: var(--font-display); font-size: 1.3rem; line-height: 1.2; font-weight: 600; }
+.hsptest__blog small { display: block; margin-top: .35rem; font-size: .88rem; line-height: 1.5; color: var(--ink-soft); }
+@media (max-width: 480px) { .hsptest__blog img { width: 72px; height: 72px; } .hsptest__blog strong { font-size: 1.15rem; } }
 @media (prefers-reduced-motion: reduce) { .hsptest__bar span, .hsptest__scale-dot { transition: none; } }
 
 /* HSP-test: verwijzingen op de homepage */

@@ -87,11 +87,34 @@ permalink: /hsp-test/
         </div>
       </div>
 
+      <div class="hsptest__more">
+        <h3>Liever eerst rustig verder lezen?</h3>
+        {% for band in test.blogs %}
+        <ul class="hsptest__blogs" data-hsptest-band="{{ band[0] }}" hidden>
+          {% for b in band[1] %}{% assign p = site.posts | where: "url", b.url | first %}{% if p %}
+          <li><a class="hsptest__blog" href="{{ p.url | relative_url }}">
+            {% if p.image %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy" width="96" height="96">{% endif %}
+            <span><strong>{{ p.title }}</strong><small>{{ b.waarom }}</small></span>
+          </a></li>
+          {% endif %}{% endfor %}
+        </ul>
+        {% endfor %}
+      </div>
+
+      <div class="hsptest__mail">
+        <h3>Of af en toe iets in je mailbox</h3>
+        <p>Eén keer per maand stuur ik een nieuwsbrief met creatieve HSP-inzichten en kleine opdrachten om thuis te doen. Je uitslag wordt niet meegestuurd.</p>
+        <div data-hsptest-mail></div>
+      </div>
+
       <p class="hsptest__note">Dit is een zelftest en geen diagnose. Je uitslag geeft een indicatie en helpt je jezelf beter te begrijpen. Bron van de stellingen: Aron, 2018, p. 23.</p>
     </div>
 
   </div>
 </section>
+
+<!-- Het MailerLite-formulier wordt pas geladen als de uitslag in beeld komt -->
+<template data-hsptest-mailsjabloon><div class="newsletter__ml">{% include mailerlite-embed.html %}</div></template>
 
 {% include invite.html %}
 
