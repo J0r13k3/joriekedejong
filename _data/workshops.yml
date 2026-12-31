@@ -10,9 +10,9 @@ prijzen:
     per: per persoon
     tekst: Vanaf 2 en met maximaal 4 personen, 2,5 uur. Art journal is € 59 per persoon, met je eigen boek erbij.
   - titel: Op locatie met je eigen groep
-    prijs: "€ 295"
-    per: tot en met 8 personen
-    tekst: Vanaf 5 personen, 2,5 uur. Elke persoon extra is € 35.
+    prijs: "€ 50"
+    per: per persoon
+    tekst: Vanaf 5 personen, 2,5 uur.
     reiskosten: true
   - titel: Privé in mijn atelier
     prijs: "€ 125"
@@ -33,7 +33,7 @@ prijzen:
 kort:
   - icoon: pin
     label: Op locatie, vanaf 5 personen
-    tekst: vanaf € 295 per groep
+    tekst: € 50 per persoon
   - icoon: hart
     label: Privé, alleen jij
     tekst: € 125 in mijn atelier
