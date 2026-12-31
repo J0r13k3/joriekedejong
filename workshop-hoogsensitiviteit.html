@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "Workshop hoogsensitiviteit (HSP) voor school, studie en werk"
-description: "Psycho-educatie over hoogsensitiviteit in gewone taal. Een workshop voor jongeren vanaf 12 jaar, studenten, volwassenen, docenten, zorgteams en bedrijven."
+description: "Psycho-educatie over hoogsensitiviteit in gewone taal. Een workshop voor middelbare scholieren, studenten, volwassenen, docenten, zorgteams en bedrijven."
 permalink: /workshops/hoogsensitiviteit/
 ---
 {% assign h = site.data.workshop_hsp %}{% assign w = site.data.workshops.lijst | where: "id", "hoogsensitiviteit" | first %}
 {% assign aanvraag = '/workshops/aanvragen/' | relative_url | append: '?workshop=hoogsensitiviteit' %}
-{% include page-hero.html kicker="Workshop over hoogsensitiviteit" title="Voel jij dat ook?" intro="Heldere uitleg over hoogsensitiviteit, van iemand die het zelf ook is. Voor jongeren, studenten, volwassenen en teams." foto="/assets/img/atelier/atelier-raam.jpg" foto_positie="50% 50%" %}
+{% include page-hero.html kicker="Workshop over hoogsensitiviteit" title="Voel jij dat ook?" intro="Heldere uitleg over hoogsensitiviteit, van iemand die het zelf ook is. Voor middelbare scholieren, studenten, volwassenen en teams." foto="/assets/img/atelier/atelier-raam.jpg" foto_positie="50% 50%" %}
 
 <!-- Inhoud van deze pagina: _data/workshop_hsp.yml en _data/workshops.yml -->
 <section class="section">
@@ -59,7 +59,7 @@ permalink: /workshops/hoogsensitiviteit/
 <section class="section section--sage" id="voor-wie">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow">Vanaf 12 jaar</p>
+      <p class="eyebrow">Van middelbare school tot werk</p>
       <h2>Aangepast aan <em>jouw leeftijd en groep</em></h2>
       <p>De basis is hetzelfde. De uitleg, de voorbeelden en de opdracht pas ik aan. Ook fijn als je zelf niet hoogsensitief bent.</p>
     </div>
@@ -91,7 +91,7 @@ permalink: /workshops/hoogsensitiviteit/
       <p class="eyebrow">Goed om te weten</p>
       <h2>Prijzen en <em>praktisch</em></h2>
     </div>
-    {% include workshop-prijzen.html prijzen=h.prijzen erbij="Alle materialen, je prikkelkaart en tips die je meteen kunt gebruiken." leeftijd="vanaf 12 jaar (middelbare school)." %}
+    {% include workshop-prijzen.html prijzen=h.prijzen erbij="Alle materialen, je prikkelkaart en tips die je meteen kunt gebruiken." leeftijd="middelbare scholieren, studenten en volwassenen." %}
     <p class="ws-therapie">Deze workshop geeft uitleg. Het is geen diagnose en geen behandeling. Heb je klachten waar je je zorgen over maakt? Praat dan met je huisarts.</p>
     <p class="ws__knop"><a class="button button--olive" href="{{ aanvraag }}">Workshop aanvragen {% include icon.html name="pijl" %}</a></p>
     <p class="ws-ook">Liever zelf iets maken? Bekijk de <a href="{{ '/workshops/' | relative_url }}">creatieve workshops</a>. Of doe eerst de gratis <a href="{{ '/hsp-test/' | relative_url }}">HSP-test</a>.</p>

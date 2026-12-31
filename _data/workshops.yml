@@ -46,7 +46,7 @@ gepland: []
 
 lijst:
   - id: art-journal
-    leeftijd: vanaf 18 jaar
+    leeftijd: volwassenen
     prijs: "€ 59"
     prijs_locatie: "€ 55"
     titel: "Lekker kliederen: je eerste art journal"
@@ -70,7 +70,7 @@ lijst:
     voor: Beginners, dagboekschrijvers die vastlopen en iedereen met een vol hoofd.
     mee: Je eigen boek, je eerste pagina's en opdrachten voor thuis.
   - id: folklore
-    leeftijd: vanaf 18 jaar
+    leeftijd: volwassenen
     prijs: "€ 49"
     titel: "Er was eens een eigenwijs wezen: schrijf je eigen folklore"
     kort: Verzin je eigen volksverhaal
@@ -93,7 +93,7 @@ lijst:
     voor: Volwassenen die van verhalen, natuur en een beetje magie houden, met of zonder ervaring. Ook leuk met vriendinnen, collega's of een groep in de bibliotheek.
     mee: Je eigen volksverhaal, je zelfgemaakte personage en een schrijfoefening voor thuis.
   - id: dreamboard
-    leeftijd: vanaf 18 jaar
+    leeftijd: volwassenen
     prijs: "€ 49"
     titel: "Knippen, plakken, dromen: maak je eigen dreamboard"
     kort: Dreamboard
@@ -116,7 +116,7 @@ lijst:
     mee: Je dreamboard en één haalbare stap.
   - id: hoogsensitiviteit
     apart: true # heeft een eigen pagina: workshop-hoogsensitiviteit.html en _data/workshop_hsp.yml
-    leeftijd: "vanaf 12 jaar (middelbare school). Ik pas de workshop aan de leeftijd aan."
+    leeftijd: middelbare scholieren, studenten en volwassenen
     prijs: "€ 49"
     titel: "Voel jij dat ook? Hoogsensitiviteit begrijpen"
     kort: Hoogsensitiviteit
