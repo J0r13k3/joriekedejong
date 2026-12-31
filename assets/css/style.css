@@ -1778,3 +1778,11 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .vw-tabel th, .vw-tabel td { width: 50%; padding: .9rem 1.1rem; text-align: left; vertical-align: top; }
 .vw-tabel th { background: var(--blush); color: var(--ink); }
 .vw-tabel tbody tr + tr td { border-top: 1px solid var(--line); }
+
+/* Blokje over de workshops op de homepage en bij Tarieven */
+.ws-blok__kaarten { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.ws-blok__kaarten .ws-inhuur { margin-top: 0; padding: 1.6rem 1.8rem; }
+.ws-blok__kaarten strong { font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; line-height: 1.3; }
+.ws-inhuur--blush { background: var(--blush); }
+.ws-inhuur--blush .icon { color: var(--terra-dark); }
+@media (max-width: 760px) { .ws-blok__kaarten { grid-template-columns: 1fr; } }
