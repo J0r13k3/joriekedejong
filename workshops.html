@@ -10,15 +10,28 @@ permalink: /workshops/
 <!-- Inhoud van deze pagina: _data/workshops.yml -->
 <section class="section">
   <div class="container">
+    <div class="ws-aanvraag">
+      <div>
+        <h2>Deze workshops kun je aanvragen</h2>
+        <p>Voor jezelf, met vriendinnen, je team of je school. In mijn atelier in De Wilp of bij jullie op locatie.</p>
+      </div>
+      <a class="button" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
+    </div>
     <div class="section-head">
       <p class="eyebrow">Kies wat je aanspreekt</p>
       <h2>Drie <em>creatieve workshops</em></h2>
     </div>
     <ul class="ws-keuze ws-keuze--drie">
-      {% for w in creatief %}<li><a href="#{{ w.id }}"><span class="round-icon{% cycle 'k': '', ' round-icon--sage' %}">{% include icon.html name=w.icoon %}</span>{{ w.kort }}</a></li>
+      {% for w in creatief %}<li><a href="#{{ w.id }}"><span class="round-icon{% cycle 'k': '', ' round-icon--sage' %}">{% include icon.html name=w.icoon %}</span>{{ w.kort }}<span class="ws-keuze__meer">Bekijk en vraag aan</span></a></li>
       {% endfor %}
     </ul>
     <a class="ws-inhuur" href="{{ '/workshops/hoogsensitiviteit/' | relative_url }}"><span><strong>Meer weten over hoogsensitiviteit?</strong> Daar geef ik een aparte workshop over, voor middelbare scholieren, studenten, volwassenen en teams.</span>{% include icon.html name="pijl" %}</a>
+    <h2 class="ws-stappen__kop">Zo vraag je een <em>workshop</em> aan</h2>
+    <ol class="ws-stappen ws-stappen--aanvraag">
+      <li><span class="step__num" aria-hidden="true">1</span><div><h3>Kies een workshop</h3><p>En vertel met hoeveel personen je komt, en waar.</p></div></li>
+      <li><span class="step__num" aria-hidden="true">2</span><div><h3>Vul het formulier in</h3><p>Je hoort binnen 2 werkdagen van me. Je zit nog nergens aan vast.</p></div></li>
+      <li><span class="step__num" aria-hidden="true">3</span><div><h3>We kiezen samen een dag</h3><p>Pas als jij akkoord bent, maken we het definitief.</p></div></li>
+    </ol>
   </div>
 </section>
 

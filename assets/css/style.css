@@ -1786,3 +1786,18 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .ws-inhuur--blush { background: var(--blush); }
 .ws-inhuur--blush .icon { color: var(--terra-dark); }
 @media (max-width: 760px) { .ws-blok__kaarten { grid-template-columns: 1fr; } }
+
+/* Workshops: duidelijk dat je ze kunt aanvragen */
+.ws-aanvraag { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; margin-bottom: 2.6rem; padding: 1.7rem 2rem; border-radius: var(--radius-lg); background: var(--blush); }
+.ws-aanvraag h2 { margin: 0 0 .3rem; font-size: 2rem; text-wrap: balance; }
+.ws-aanvraag p { margin: 0; }
+.ws-aanvraag .button { flex: none; }
+.ws-keuze__meer { margin-top: auto; font-family: var(--font-body); font-size: .85rem; font-weight: 600; color: var(--terra-dark); text-decoration: underline; text-underline-offset: 3px; }
+.ws-stappen__kop { margin: 2.8rem 0 1.4rem; text-align: center; font-size: 2rem; text-wrap: balance; }
+.ws-stappen--aanvraag .step__num { background: var(--blush); }
+@media (max-width: 860px) {
+  .ws-aanvraag { flex-direction: column; align-items: flex-start; padding: 1.5rem; }
+  .ws-keuze--drie a { display: grid; grid-template-columns: auto 1fr; gap: .1rem 1rem; text-align: left; justify-items: start; }
+  .ws-keuze--drie .round-icon { grid-row: 1 / span 2; }
+  .ws-keuze--drie .ws-keuze__meer { grid-column: 2; margin: 0; }
+}
