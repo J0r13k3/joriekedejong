@@ -459,6 +459,9 @@ p { margin: 0 0 1.1em; }
 .prose h2 { font-size: 2.2rem; margin-top: 1.6em; }
 .prose blockquote { margin: 2rem 0; padding: 1.2rem 1.6rem; background: var(--blush); border-radius: var(--radius); font-family: var(--font-display); font-style: italic; font-size: 1.4rem; line-height: 1.4; }
 .prose blockquote p { margin: 0; }
+.prose__foto { margin: 2rem 0; }
+.prose__foto img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+.prose__foto figcaption { margin-top: .8rem; font-size: .88rem; text-align: center; color: var(--ink-soft); }
 .post-back { margin-top: 3rem; }
 
 /* Twee kolommen tekst */
