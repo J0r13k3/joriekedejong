@@ -1,11 +1,33 @@
 # Pagina Workshops (/workshops/).
-# Nog leeg? Dan staat er 'op aanvraag' of blijft de regel weg. Vul in wat je weet, bijvoorbeeld prijs_atelier: "45".
 praktisch:
   duur: 2,5 uur, met een rustige pauze
-  prijs_atelier: ""       # bedrag per persoon, alleen het getal
-  min_aanmeldingen: ""    # vanaf hoeveel aanmeldingen een workshop in het atelier doorgaat
-  prijs_locatie: ""       # bedrag per groep vanaf, alleen het getal
-  max_locatie: ""         # maximaal aantal personen op locatie
+  inbegrepen: Alle materialen. In mijn atelier en op locatie met je eigen groep ook thee, koffie en iets lekkers.
+
+# Prijzen (onderaan de pagina). De prijs per persoon bij elke workshop staat hieronder bij 'prijs'.
+prijzen:
+  - titel: In mijn atelier
+    prijs: "€ 49"
+    per: per persoon
+    tekst: Met 2 tot 4 personen, 2,5 uur. Art journal is € 59 per persoon, met je eigen boek erbij.
+  - titel: Alleen in mijn atelier
+    prijs: "€ 125"
+    per: voor jou alleen
+    tekst: 2,5 uur, met alle aandacht voor jou.
+  - titel: Op locatie met je eigen groep
+    prijs: "€ 295"
+    per: tot en met 8 personen
+    tekst: Vanaf 5 personen, 2,5 uur. Elke persoon extra is € 35.
+    reiskosten: true
+  - titel: Op school
+    prijs: "€ 325"
+    per: per klas
+    tekst: Workshop over hoogsensitiviteit van 90 minuten.
+    reiskosten: true
+  - titel: Bedrijf of zorgteam
+    prijs: "€ 495"
+    per: per groep
+    tekst: Workshop over hoogsensitiviteit van 2,5 uur.
+    reiskosten: true
 
 # Kort bij elke workshop (de uitgebreide uitleg staat onderaan de pagina)
 kort:
@@ -14,7 +36,7 @@ kort:
   - icoon: pin
     tekst: "Op locatie: vanaf 5 personen"
   - icoon: klok
-    tekst: "2,5 uur met pauze, materialen inbegrepen"
+    tekst: "2,5 uur, met materialen, thee, koffie en iets lekkers"
 
 # Workshops op een vaste dag. Staat er iets in deze lijst, dan komt de datum vanzelf bovenaan de pagina.
 # 'workshop' is de id hieronder: art-journal, boswezen, dreamboard of hoogsensitiviteit.
@@ -60,6 +82,7 @@ inhuren:
 
 lijst:
   - id: art-journal
+    prijs: "€ 59"
     titel: "Art journal: je eerste pagina's"
     kort: Art journal
     icoon: boek
@@ -81,6 +104,7 @@ lijst:
     voor: Beginners, dagboekschrijvers die vastlopen en iedereen met een vol hoofd.
     mee: Je eigen boek, je eerste pagina's en opdrachten voor thuis.
   - id: boswezen
+    prijs: "€ 49"
     titel: "Aquarel voor een vol hoofd: schilder je eigen boswezen"
     kort: Aquarel en boswezens
     icoon: palet
@@ -103,6 +127,7 @@ lijst:
     voor: Iedereen die wil vertragen of weer wil spelen, met of zonder ervaring. Ook voor kinderen, gezinnen, scholen en bibliotheken. De uitleg pas ik aan de leeftijd aan.
     mee: Je boswezen in aquarel, met naam en verhaal, en een kleine oefening voor thuis.
   - id: dreamboard
+    prijs: "€ 49"
     titel: "Dreamboard: waar droom jij van?"
     kort: Dreamboard
     icoon: kompas
@@ -123,6 +148,7 @@ lijst:
     voor: Particulieren, vriendinnen, teams en iedereen die aan iets nieuws begint. Tekenen hoeft niet.
     mee: Je dreamboard en één haalbare stap.
   - id: hoogsensitiviteit
+    prijs: "€ 49"
     titel: Hoogsensitiviteit begrijpen
     kort: Hoogsensitiviteit
     icoon: hart

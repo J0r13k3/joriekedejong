@@ -52,10 +52,10 @@ permalink: /workshops/
         {% if w.extra %}<p class="ws__extra">{% include icon.html name="cadeau" %}<span>{{ w.extra }}</span></p>{% endif %}
         <p class="ws__haak">{{ w.haak }}</p>
         {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
-        <ul class="ws__feiten">{% for f in ws.kort %}<li>{% include icon.html name=f.icoon %}<span>{{ f.tekst }}</span></li>{% endfor %}</ul>
+        <ul class="ws__feiten"><li>{% include icon.html name="euro" %}<span>{{ w.prijs }} per persoon in het atelier, vanaf 2 personen</span></li>{% for f in ws.kort %}<li>{% include icon.html name=f.icoon %}<span>{{ f.tekst }}</span></li>{% endfor %}</ul>
         <div class="button-row">
           <a class="button" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
-          <a class="link-more" href="#waar">Plek en groepsgrootte {% include icon.html name="pijl" %}</a>
+          <a class="link-more" href="#praktisch">Alle prijzen {% include icon.html name="pijl" %}</a>
         </div>
       </div>
     </div>
@@ -130,13 +130,12 @@ permalink: /workshops/
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Goed om te weten</p>
-      <h2>Praktisch</h2>
+      <h2>Prijzen en <em>praktisch</em></h2>
     </div>
-    <ul class="facts-list">
-      <li>{% include icon.html name="klok" %}<span><strong>Duur:</strong> {{ p.duur | downcase }}</span></li>
-      <li>{% include icon.html name="palet" %}<span><strong>Materialen:</strong> inbegrepen. Bij de art journal-workshop krijg je ook je eigen boek.</span></li>
-      <li>{% include icon.html name="huis" %}<span><strong>Prijs in het atelier:</strong> {% if p.prijs_atelier != "" %}€ {{ p.prijs_atelier }} per persoon{% if p.min_aanmeldingen != "" %}, vanaf {{ p.min_aanmeldingen }} aanmeldingen{% endif %}{% else %}op aanvraag{% endif %}</span></li>
-      <li>{% include icon.html name="pin" %}<span><strong>Prijs op locatie:</strong> {% if p.prijs_locatie != "" %}vanaf € {{ p.prijs_locatie }} per groep{% else %}op aanvraag{% endif %}, exclusief reiskosten en eventuele zaalhuur{% if p.max_locatie != "" %}. Maximaal {{ p.max_locatie }} personen{% endif %}</span></li>
+    <ul class="ws-prijzen">
+      {% for x in ws.prijzen %}<li><h3>{{ x.titel }}</h3><p class="ws-prijzen__prijs"><strong>{{ x.prijs }}</strong> {{ x.per }}</p><p>{{ x.tekst }}{% if x.reiskosten %} Exclusief reiskosten en eventuele zaalhuur.{% endif %}</p></li>
+      {% endfor %}
+      <li class="ws-prijzen__erbij"><h3>Dit zit erbij</h3><p>{{ p.inbegrepen }}</p><p><strong>Duur:</strong> {{ p.duur }}. Op school 90 minuten.</p></li>
     </ul>
     <p class="ws-therapie">Een workshop is geen therapie. Komt er toch iets bij je los? Dan mag je altijd even pauzeren of stoppen.</p>
     <p class="ws__knop"><a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a></p>

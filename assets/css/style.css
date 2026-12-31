@@ -1740,3 +1740,14 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .contact-form .wa__vrij { text-align: center; }
 .wa__klaar { text-align: center; padding: 1.5rem 0; outline: none; }
 .wa__klaar .round-icon { margin: 0 auto 1rem; }
+
+/* Workshops: prijzen */
+.ws-prijzen { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.ws-prijzen li { background: var(--white); border-radius: var(--radius-lg); padding: 1.6rem 1.6rem; box-shadow: var(--shadow-soft); }
+.ws-prijzen .ws-prijzen__erbij { background: var(--blush); box-shadow: none; }
+.ws-prijzen h3 { font-size: 1.45rem; margin: 0 0 .3rem; }
+.ws-prijzen p { margin: 0 0 .5rem; font-size: .95rem; color: var(--ink-soft); }
+.ws-prijzen p:last-child { margin: 0; }
+.ws-prijzen__prijs strong { font-family: var(--font-display); font-size: 2.1rem; font-weight: 600; line-height: 1.2; color: var(--terra-dark); font-variant-numeric: lining-nums; }
+@media (max-width: 960px) { .ws-prijzen { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .ws-prijzen { grid-template-columns: 1fr; } }
