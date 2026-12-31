@@ -5,6 +5,7 @@
     <div class="post-card__photo"{% if p.image %} style="background-image: url('{{ p.image | relative_url }}')"{% endif %} aria-hidden="true">{% unless p.image %}{% include sprig.html %}{% endunless %}</div>
     <div class="post-card__body">
       <p class="post-meta">{% include date-nl.html date=p.date %}{% if p.categorie %} · {{ p.categorie }}{% endif %}</p>
+      <p class="post-card__tijd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>{% include leestijd.html tekst=p.content vast=p.leestijd %}</p>
       <h3>{{ p.title }}</h3>
       {% unless include.kort %}
       {% assign heel = p.intro | default: p.description | default: p.excerpt | strip_html | strip %}{% assign kort = heel | truncatewords: 22, "" %}{% assign laatste = kort | slice: -1, 1 %}{% assign n = kort.size | minus: 1 %}

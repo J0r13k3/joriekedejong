@@ -1594,3 +1594,9 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .mantra__sprig .sprig__leaves path { fill: rgba(169, 174, 148, .35); }
 .mantra__sprig--flip { transform: scaleX(-1) rotate(-12deg); }
 @media (max-width: 560px) { .mantra__sprig { width: 30px; } }
+
+/* Leestijd bij blogs */
+.leestijd { display: inline-flex; align-items: center; gap: .4rem; margin: 0 0 1rem; padding: .3rem .85rem; border-radius: 99px; background: var(--white); color: var(--ink-soft); font-size: .85rem; font-weight: 500; }
+.leestijd svg { width: 1.1em; height: 1.1em; color: var(--terra); }
+.post-card .post-card__tijd { display: flex; align-items: center; gap: .35rem; margin: 0 0 .5rem; font-size: .82rem; color: var(--ink-soft); }
+.post-card__tijd svg { width: 1.1em; height: 1.1em; flex: none; color: var(--terra); }
