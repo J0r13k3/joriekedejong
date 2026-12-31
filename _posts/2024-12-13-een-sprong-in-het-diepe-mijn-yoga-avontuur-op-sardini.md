@@ -7,6 +7,10 @@ woorden: ["yoga", "reizen", "natuur", "groeien", "rust"]
 date: 2024-12-13T15:04:33+01:00
 image: /assets/img/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini.jpg
 permalink: /blogs/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini/
+# Oude adressen die hierheen doorverwijzen
+redirect_from:
+  - "/blog/een-sprong-in-het-diepe-mijn-yoga-avontuur-op-sardini/"
+  - "/blog/hspers-op-avontuur-hoe-je-rust-vindt-in-het-chaos-van-reizen/"
 ---
 <div>
 <h3>

@@ -102,6 +102,10 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap   # maakt /sitemap.xml voor Google
+  - jekyll-redirect-from   # oude adressen doorverwijzen (redirect_from in een pagina)
+
+redirect_from:
+  json: false
 
 feed:
   path: blog/feed.xml
