@@ -53,8 +53,8 @@ lijst:
     kort: Art journal
     icoon: boek
     extra: Inclusief je eigen art journal-boek, dat je mee naar huis neemt
-    foto: /assets/img/werkvormen/mindset-moodboard.jpg
-    alt: Bladzijde uit een art journal met verf, vlinders en losse woorden
+    foto: /assets/img/werkvormen/art-journal.jpg
+    alt: Tafel met tijdschriften, uitgeknipte woorden en papier
     haak: "Een boek waarin niets hoeft te kloppen."
     tekst:
       - "Zit je hoofd zo vol dat praten niet helpt en schrijven ook niet lukt? In een art journal mag alles door elkaar: verf, krabbels, plaatjes, losse woorden. Het is een dagboek zonder regels, en niemand hoeft het te zien."
@@ -98,8 +98,8 @@ lijst:
     titel: "Knippen, plakken, dromen: maak je eigen dreamboard"
     kort: Dreamboard
     icoon: kompas
-    foto: /assets/img/werkvormen/art-journal.jpg
-    alt: Tafel met tijdschriften, uitgeknipte woorden en papier
+    foto: /assets/img/werkvormen/mindset-moodboard.jpg
+    alt: Creatieve bladzijde met verf, vlinders en losse woorden
     haak: "Je hoofd mag even zwijgen. Je gevoel kiest."
     tekst:
       - "Je hoofd weet vaak precies waarom iets niet kan. Je gevoel weet ondertussen allang waar het naartoe wil. Bij een dreamboard mag je gevoel als eerste kiezen."
