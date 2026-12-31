@@ -23,7 +23,7 @@
               <a href="{{ item.url | relative_url }}"{% if active %} class="is-active"{% endif %}>{{ item.title }} <span class="has-sub__pijl" aria-hidden="true"></span></a>
               <ul class="sub-nav">
                 {% for sub in item.children %}
-                  <li><a href="{{ sub.url | relative_url }}"{% if page.url contains sub.url %} aria-current="page"{% endif %}>{{ sub.title }}</a></li>
+                  <li><a href="{{ sub.url | relative_url }}"{% if page.url == sub.url %} aria-current="page"{% endif %}>{{ sub.title }}</a></li>
                 {% endfor %}
               </ul>
             </li>

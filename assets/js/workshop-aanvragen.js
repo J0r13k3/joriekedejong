@@ -1,5 +1,5 @@
 // Aanvraagformulier voor workshops (/workshops/aanvragen/)
-// Vooraf invullen kan via het adres: ?workshop=boswezen&waar=atelier|locatie|gepland|inhuren&datum=Zaterdag 14 maart
+// Vooraf invullen kan via het adres: ?workshop=folklore&waar=atelier|locatie|gepland|inhuren&datum=Zaterdag 14 maart
 (() => {
   const form = document.getElementById('workshopformulier');
   if (!form) return;

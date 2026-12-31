@@ -1752,13 +1752,23 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 @media (max-width: 960px) { .ws-prijzen { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .ws-prijzen { grid-template-columns: 1fr; } }
 
-/* Workshop hoogsensitiviteit: per leeftijd */
-.ws-leeftijd { margin-top: 1.4rem; padding: 1.9rem 1.8rem; border-radius: var(--radius-lg); background: var(--sage); }
-.ws-leeftijd h3 { font-size: 1.7rem; margin: 0 0 .3rem; }
-.ws-leeftijd > p { color: var(--ink-soft); margin: 0 0 1.3rem; }
-.ws-leeftijd ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; }
-.ws-leeftijd li { background: var(--white); border-radius: var(--radius); padding: 1.3rem 1.4rem; }
-.ws-leeftijd h4 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; margin: 0; }
-.ws-leeftijd li p { margin: 0; font-size: .95rem; color: var(--ink-soft); }
-.ws-leeftijd li .ws-leeftijd__wie { margin-bottom: .5rem; font-weight: 600; font-size: .85rem; color: var(--terra-dark); }
-@media (max-width: 860px) { .ws-leeftijd ul { grid-template-columns: 1fr; } }
+.ws-extra { display: flex; align-items: center; gap: 1rem; margin: 1.2rem 0 0; padding: 1.2rem 1.6rem; border-radius: var(--radius-lg); background: var(--white); box-shadow: var(--shadow-soft); font-size: .95rem; }
+.ws-extra .icon { flex: none; width: 24px; height: 24px; color: var(--terra-dark); }
+
+/* Workshop hoogsensitiviteit: opvallend blok op de workshoppagina */
+.ws-keuze--drie { grid-template-columns: repeat(3, 1fr); }
+.ws-prijzen--vier { grid-template-columns: 1fr 1fr; }
+#hoogsensitiviteit, #themas, #voor-wie { scroll-margin-top: 1rem; }
+.ws-apart-sectie { padding-bottom: 0; }
+.ws-apart { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(1.8rem, 5vw, 4rem); align-items: center; padding: clamp(2rem, 5vw, 3.6rem); border-radius: var(--radius-lg); background: var(--olive-dark); color: #fff; }
+.ws-apart h2, .ws-apart p { color: #fff; }
+.ws-apart__label { margin: 0 0 .6rem; font-weight: 600; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
+.ws-apart ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.ws-apart li { display: flex; gap: .7rem; align-items: center; padding: .75rem 1.1rem; border-radius: 14px; background: rgba(255, 255, 255, .12); font-weight: 600; font-size: .95rem; }
+.ws-apart li .icon { flex: none; width: 20px; height: 20px; }
+@media (max-width: 860px) { .ws-apart { grid-template-columns: 1fr; } .ws-keuze--drie { grid-template-columns: 1fr; } .ws-keuze--drie a { flex-direction: row; padding: .9rem 1.2rem; } }
+@media (max-width: 640px) { .ws-prijzen--vier { grid-template-columns: 1fr; } }
+
+/* Footer: 'Werkwijze' links over de volle hoogte, 'Workshops' en 'Meer' rechts onder elkaar */
+.site-footer__nav { grid-template-rows: auto 1fr; }
+.site-footer__group:first-child { grid-row: 1 / span 2; }

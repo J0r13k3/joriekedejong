@@ -1,0 +1,7 @@
+{% comment %} Prijskaartjes en balk met extra kosten. Gebruik: {% raw %}{% include workshop-prijzen.html prijzen=... erbij="..." leeftijd="..." duur="..." klasse="..." %}{% endraw %} {% endcomment %}
+<ul class="ws-prijzen{% if include.klasse %} {{ include.klasse }}{% endif %}">
+  {% for x in include.prijzen %}<li><h3>{{ x.titel }}</h3><p class="ws-prijzen__prijs">{% if x.contact %}<a href="{{ '/contact/' | relative_url }}"><strong>Neem contact op</strong></a>{% else %}<strong>{{ x.prijs }}</strong> {{ x.per }}{% endif %}</p><p>{{ x.tekst }}</p></li>
+  {% endfor %}
+  <li class="ws-prijzen__erbij"><h3>Dit zit erbij</h3><p>{{ include.erbij }}</p>{% if include.duur %}<p><strong>Duur:</strong> {{ include.duur }}.</p>{% endif %}<p><strong>Leeftijd:</strong> {{ include.leeftijd }}</p></li>
+</ul>
+<p class="ws-extra">{% include icon.html name="pin" %}<span><strong>Op locatie komt er nog bij:</strong> mijn reiskosten. En de huur van een zaal, als jullie zelf geen plek hebben. Je hoort vooraf precies hoeveel dat is. Koffie, thee en iets lekkers regelen jullie zelf.</span></p>

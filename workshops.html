@@ -1,24 +1,24 @@
 ---
 layout: default
 title: "Creatieve workshops in De Wilp en op locatie"
-description: "Creatieve workshops in De Wilp: art journal, aquarel, dreamboard en hoogsensitiviteit. Of huur mij in voor een HSP-workshop op je school of bedrijf."
+description: "Creatieve workshops in De Wilp: art journal, eigen folklore en een dreamboard. In mijn atelier of bij jullie op locatie."
 permalink: /workshops/
 ---
-{% assign ws = site.data.workshops %}{% assign p = ws.praktisch %}
-{% include page-hero.html kicker="Creatieve workshops" title="Samen iets maken" intro="Vier workshops voor volle hoofden, nieuwsgierige handen en iedereen die even wil landen. Je hoeft niets te kunnen." foto="/assets/img/atelier/atelier-schilderijen.jpg" foto_positie="50% 50%" %}
+{% assign ws = site.data.workshops %}{% assign p = ws.praktisch %}{% assign creatief = ws.lijst | where_exp: "w", "w.apart != true" %}
+{% include page-hero.html kicker="Creatieve workshops" title="Samen iets maken" intro="Creatieve workshops voor volle hoofden, nieuwsgierige handen en iedereen die even wil landen. Je hoeft niets te kunnen." foto="/assets/img/atelier/atelier-schilderijen.jpg" foto_positie="50% 50%" %}
 
 <!-- Inhoud van deze pagina: _data/workshops.yml -->
 <section class="section">
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Kies wat je aanspreekt</p>
-      <h2>Vier <em>workshops</em></h2>
+      <h2>Drie <em>creatieve workshops</em></h2>
     </div>
-    <ul class="ws-keuze">
-      {% for w in ws.lijst %}<li><a href="#{{ w.id }}"><span class="round-icon{% cycle 'k': '', ' round-icon--sage' %}">{% include icon.html name=w.icoon %}</span>{{ w.kort }}</a></li>
+    <ul class="ws-keuze ws-keuze--drie">
+      {% for w in creatief %}<li><a href="#{{ w.id }}"><span class="round-icon{% cycle 'k': '', ' round-icon--sage' %}">{% include icon.html name=w.icoon %}</span>{{ w.kort }}</a></li>
       {% endfor %}
     </ul>
-    <a class="ws-inhuur" href="#inhuren"><span><strong>School, bedrijf of zorginstelling?</strong> Huur mij in voor een workshop over hoogsensitiviteit.</span>{% include icon.html name="pijl" %}</a>
+    <a class="ws-inhuur" href="{{ '/workshops/hoogsensitiviteit/' | relative_url }}"><span><strong>Meer weten over hoogsensitiviteit?</strong> Daar geef ik een aparte workshop over, voor jongeren, studenten, volwassenen en teams.</span>{% include icon.html name="pijl" %}</a>
   </div>
 </section>
 
@@ -41,7 +41,7 @@ permalink: /workshops/
 </section>
 {% endif %}
 
-{% for w in ws.lijst %}
+{% for w in creatief %}
 <section class="section ws{% cycle 'b': ' section--blush', '', ' section--sage', ' section--blush' %}" id="{{ w.id }}">
   <div class="container">
     <div class="ws__boven">
@@ -52,7 +52,7 @@ permalink: /workshops/
         {% if w.extra %}<p class="ws__extra">{% include icon.html name="cadeau" %}<span>{{ w.extra }}</span></p>{% endif %}
         <p class="ws__haak">{{ w.haak }}</p>
         {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
-        <ul class="ws__feiten"><li>{% include icon.html name="check" %}<span><strong>Leeftijd:</strong> {{ w.leeftijd }}</span></li><li>{% include icon.html name="huis" %}<span><strong>Samen, 2 tot 4 personen:</strong> {{ w.prijs }} per persoon</span></li>{% for f in ws.kort %}<li>{% include icon.html name=f.icoon %}<span><strong>{{ f.label }}:</strong> {{ f.tekst }}</span></li>{% endfor %}</ul>
+        <ul class="ws__feiten"><li>{% include icon.html name="check" %}<span><strong>Leeftijd:</strong> {{ w.leeftijd }}</span></li><li>{% include icon.html name="huis" %}<span><strong>Samen, 2 tot 4 personen:</strong> {{ w.prijs }} per persoon</span></li>{% for f in ws.kort %}<li>{% include icon.html name=f.icoon %}<span><strong>{{ f.label }}:</strong> {% if f.contact %}<a href="{{ '/contact/' | relative_url }}">{{ f.tekst }}</a>{% elsif f.locatie and w.prijs_locatie %}{{ w.prijs_locatie }} per persoon{% else %}{{ f.tekst }}{% endif %}</span></li>{% endfor %}</ul>
         <div class="button-row">
           <a class="button" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
           <a class="link-more" href="#praktisch">Alle prijzen {% include icon.html name="pijl" %}</a>
@@ -73,33 +73,25 @@ permalink: /workshops/
         <p>{{ w.mee }}</p>
       </div>
     </div>
-    {% if w.leeftijden %}<div class="ws-leeftijd" id="leeftijden">
-      <h3>Voor welke leeftijd?</h3>
-      <p>De basis is hetzelfde, maar ik pas de uitleg, de voorbeelden en de opdracht aan de leeftijd aan.</p>
-      <ul>{% for l in w.leeftijden %}<li><h4>{{ l.titel }}</h4><p class="ws-leeftijd__wie">{{ l.wie }}</p><p>{{ l.tekst }}</p></li>{% endfor %}</ul>
-    </div>{% endif %}
   </div>
 </section>
 {% endfor %}
 
-<!-- Inhuren voor scholen en organisaties -->
-<section class="section section--sage" id="inhuren">
+<!-- Workshop hoogsensitiviteit: eigen pagina -->
+<section class="section ws-apart-sectie" id="hoogsensitiviteit">
   <div class="container">
-    <div class="section-head">
-      <p class="eyebrow">Voor scholen en organisaties</p>
-      <h2>Huur mij in voor een <em>workshop over hoogsensitiviteit</em></h2>
-      <p>In bijna elke klas en elk team zit wel iemand die meer merkt dan de rest. Ik kom graag bij jullie langs om daar woorden aan te geven. Met herkenbare verhalen, een creatieve opdracht en ruimte voor vragen.</p>
+    <div class="ws-apart" id="inhuren">
+      <div>
+        <p class="ws-apart__label">Een workshop apart</p>
+        <h2>Voel jij dat ook? Hoogsensitiviteit begrijpen</h2>
+        <p>Uitleg over hoogsensitiviteit in gewone taal, van iemand die het zelf ook is. Je hoort hoe overprikkeling ontstaat, wat helpt en hoe je rekening houdt met elkaar.</p>
+        <a class="button" href="{{ '/workshops/hoogsensitiviteit/' | relative_url }}">Bekijk deze workshop {% include icon.html name="pijl" %}</a>
+      </div>
+      <ul>
+        {% for g in site.data.workshop_hsp.groepen %}<li>{% include icon.html name="check" %}<span>{{ g.titel }}</span></li>
+        {% endfor %}
+      </ul>
     </div>
-    <ul class="es-kaarten">
-      {% for k in ws.inhuren.voor %}<li><span class="round-icon{% cycle 'inh': '', ' round-icon--sage' %}">{% include icon.html name=k.icoon %}</span><h3>{{ k.titel }}</h3><p>{{ k.tekst }}</p></li>
-      {% endfor %}
-    </ul>
-    <p class="ws-ook">Staat jullie plek er niet bij? Vraag het gerust, dan kijken we samen wat past.</p>
-    <ol class="ws-stappen">
-      {% for t in ws.inhuren.stappen %}<li><span class="step__num" aria-hidden="true">{{ forloop.index }}</span><div><h3>{{ t.titel }}</h3><p>{{ t.tekst }}</p></div></li>
-      {% endfor %}
-    </ol>
-    <p class="ws__knop"><a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop=hoogsensitiviteit&amp;waar=inhuren">Ik wil je inhuren {% include icon.html name="pijl" %}</a></p>
   </div>
 </section>
 
@@ -137,11 +129,7 @@ permalink: /workshops/
       <p class="eyebrow">Goed om te weten</p>
       <h2>Prijzen en <em>praktisch</em></h2>
     </div>
-    <ul class="ws-prijzen">
-      {% for x in ws.prijzen %}<li><h3>{{ x.titel }}</h3><p class="ws-prijzen__prijs"><strong>{{ x.prijs }}</strong> {{ x.per }}</p><p>{{ x.tekst }}{% if x.reiskosten %} Exclusief reiskosten en eventuele zaalhuur.{% endif %}</p></li>
-      {% endfor %}
-      <li class="ws-prijzen__erbij"><h3>Dit zit erbij</h3><p>{{ p.inbegrepen }}</p><p><strong>Duur:</strong> {{ p.duur }}. Op school 90 minuten.</p><p><strong>Leeftijd:</strong> vanaf 18 jaar. De workshop over hoogsensitiviteit is vanaf 12 jaar (middelbare school).</p></li>
-    </ul>
+    {% include workshop-prijzen.html prijzen=ws.prijzen erbij=p.inbegrepen duur=p.duur leeftijd="vanaf 18 jaar." klasse="ws-prijzen--vier" %}
     <p class="ws-therapie">Een workshop is geen therapie. Komt er toch iets bij je los? Dan mag je altijd even pauzeren of stoppen.</p>
     <p class="ws__knop"><a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a></p>
   </div>

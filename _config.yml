@@ -75,6 +75,11 @@ navigation:
     url: /tarieven/
   - title: Workshops
     url: /workshops/
+    children:
+      - title: Creatieve workshops
+        url: /workshops/
+      - title: Workshop over HSP
+        url: /workshops/hoogsensitiviteit/
   - title: Over mij
     url: /over-mij/
   - title: HSP-test

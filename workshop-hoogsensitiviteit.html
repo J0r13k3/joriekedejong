@@ -1,0 +1,99 @@
+---
+layout: default
+title: "Workshop hoogsensitiviteit (HSP) voor school, studie en werk"
+description: "Psycho-educatie over hoogsensitiviteit in gewone taal. Een workshop voor jongeren vanaf 12 jaar, studenten, volwassenen, docenten, zorgteams en bedrijven."
+permalink: /workshops/hoogsensitiviteit/
+---
+{% assign h = site.data.workshop_hsp %}{% assign w = site.data.workshops.lijst | where: "id", "hoogsensitiviteit" | first %}
+{% assign aanvraag = '/workshops/aanvragen/' | relative_url | append: '?workshop=hoogsensitiviteit' %}
+{% include page-hero.html kicker="Workshop over hoogsensitiviteit" title="Voel jij dat ook?" intro="Heldere uitleg over hoogsensitiviteit, van iemand die het zelf ook is. Voor jongeren, studenten, volwassenen en teams." foto="/assets/img/atelier/atelier-raam.jpg" foto_positie="50% 50%" %}
+
+<!-- Inhoud van deze pagina: _data/workshop_hsp.yml en _data/workshops.yml -->
+<section class="section">
+  <div class="container">
+    <div class="ws__boven">
+      <img class="ws__foto" src="{{ w.foto | relative_url }}" alt="{{ w.alt }}" width="600" height="600">
+      <div>
+        <p class="eyebrow">Psycho-educatie in gewone taal</p>
+        <h2>Begrijpen wat je <em>voelt</em></h2>
+        <p class="ws__haak">{{ w.haak }}</p>
+        {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
+        <p><strong>Psycho-educatie</strong> betekent: uitleg over hoe je hoofd, je gevoel en je lijf werken. Als je snapt wat er gebeurt, kun je er vaak rustiger mee omgaan.</p>
+        <div class="button-row">
+          <a class="button" href="{{ aanvraag }}&amp;waar=inhuren">Vraag de workshop aan {% include icon.html name="pijl" %}</a>
+          <a class="link-more" href="#voor-wie">Voor wie {% include icon.html name="pijl" %}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--blush" id="themas">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Waar het over gaat</p>
+      <h2>Zes <em>onderwerpen</em></h2>
+      <p>Samen kiezen we wat het beste past bij jou of jullie groep.</p>
+    </div>
+    <ul class="es-kaarten">
+      {% for k in h.themas %}<li><span class="round-icon{% cycle 'th': '', ' round-icon--sage' %}">{% include icon.html name=k.icoon %}</span><h3>{{ k.titel }}</h3><p>{{ k.tekst }}</p></li>
+      {% endfor %}
+    </ul>
+    <div class="ws__onder">
+      <div class="ws__kaart">
+        <h3>Wat gaan we doen?</h3>
+        <ol>{% for d in w.doen %}<li>{{ d }}</li>{% endfor %}</ol>
+      </div>
+      <div class="ws__kaart">
+        <h3>Wat het je kan brengen</h3>
+        <p>{{ w.brengt }}</p>
+        <h3>Je neemt mee naar huis</h3>
+        <p>{{ w.mee }}</p>
+        <h3>Wie geeft de workshop?</h3>
+        <p>Ik ben Jorieke, creatief HSP-coach. Ik ben zelf hoogsensitief en heb ruim tien jaar ervaring in begeleiden. <a href="{{ '/over-mij/' | relative_url }}">Lees meer over mij</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sage" id="voor-wie">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Vanaf 12 jaar</p>
+      <h2>Aangepast aan <em>jouw leeftijd en groep</em></h2>
+      <p>De basis is hetzelfde. De uitleg, de voorbeelden en de opdracht pas ik aan. Ook fijn als je zelf niet hoogsensitief bent.</p>
+    </div>
+    <ul class="es-kaarten">
+      {% for k in h.groepen %}<li><span class="round-icon{% cycle 'gr': '', ' round-icon--sage' %}">{% include icon.html name=k.icoon %}</span><h3>{{ k.titel }}</h3><p>{{ k.tekst }}</p></li>
+      {% endfor %}
+    </ul>
+    <p class="ws-ook">Ook voor een bibliotheek, buurthuis, vereniging of gemeente. Staat jullie groep er niet bij? Vraag het gerust.</p>
+  </div>
+</section>
+
+<section class="section" id="inhuren">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Voor scholen en organisaties</p>
+      <h2>Zo kun je mij <em>inhuren</em></h2>
+    </div>
+    <ol class="ws-stappen">
+      {% for t in h.stappen %}<li><span class="step__num" aria-hidden="true">{{ forloop.index }}</span><div><h3>{{ t.titel }}</h3><p>{{ t.tekst }}</p></div></li>
+      {% endfor %}
+    </ol>
+    <p class="ws__knop"><a class="button button--olive" href="{{ aanvraag }}&amp;waar=inhuren">Ik wil je inhuren {% include icon.html name="pijl" %}</a></p>
+  </div>
+</section>
+
+<section class="section section--sage" id="praktisch">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Goed om te weten</p>
+      <h2>Prijzen en <em>praktisch</em></h2>
+    </div>
+    {% include workshop-prijzen.html prijzen=h.prijzen erbij="Alle materialen, je prikkelkaart en tips die je meteen kunt gebruiken." leeftijd="vanaf 12 jaar (middelbare school)." %}
+    <p class="ws-therapie">Deze workshop geeft uitleg. Het is geen diagnose en geen behandeling. Heb je klachten waar je je zorgen over maakt? Praat dan met je huisarts.</p>
+    <p class="ws__knop"><a class="button button--olive" href="{{ aanvraag }}">Workshop aanvragen {% include icon.html name="pijl" %}</a></p>
+    <p class="ws-ook">Liever zelf iets maken? Bekijk de <a href="{{ '/workshops/' | relative_url }}">creatieve workshops</a>. Of doe eerst de gratis <a href="{{ '/hsp-test/' | relative_url }}">HSP-test</a>.</p>
+  </div>
+</section>
