@@ -9,6 +9,7 @@
         <h3>{{ loc.titel }}</h3>
         <p>{{ loc.tekst }}</p>
         {% if loc.icoon == "huis" and site.maps_url %}<a class="link-more location__map" href="{{ site.maps_url }}" target="_blank" rel="noopener">{% include icon.html name="pin" %} Bekijk op Google Maps</a>{% endif %}
+        {% if loc.icoon == "scherm" %}<a class="link-more location__map" href="{{ '/werkwijze/#online' | relative_url }}">Zo werkt online {% include icon.html name="pijl" %}</a>{% endif %}
       </div>
     </article>
   {% endfor %}

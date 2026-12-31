@@ -95,6 +95,7 @@ permalink: /tarieven/
             <div>
               <h3>{{ t.titel }}</h3>
               <p>{{ t.tekst }}</p>
+              {% if t.link %}<a class="link-more" href="{{ t.link | relative_url }}">{{ t.linktekst }} {% include icon.html name="pijl" %}</a>{% endif %}
             </div>
           </li>
         {% endfor %}

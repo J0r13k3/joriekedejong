@@ -1600,3 +1600,20 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .leestijd svg { width: 1.1em; height: 1.1em; color: var(--terra); }
 .post-card .post-card__tijd { display: flex; align-items: center; gap: .35rem; margin: 0 0 .5rem; font-size: .82rem; color: var(--ink-soft); }
 .post-card__tijd svg { width: 1.1em; height: 1.1em; flex: none; color: var(--terra); }
+
+/* Online coachen (Werkwijze) */
+.online { scroll-margin-top: 1rem; }
+.online__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: stretch; }
+.online__kaart { background: var(--blush); border-radius: var(--radius-lg); padding: 2rem 1.9rem; }
+.online__kaart--sage { background: var(--sage); }
+.online__kaart h3 { font-size: 1.9rem; margin-bottom: 1.2rem; }
+.online__stappen, .online__nodig { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.1rem; }
+.online__stappen li, .online__nodig li { display: flex; gap: 1rem; align-items: flex-start; }
+.online__stappen .step__num { background: var(--white); color: var(--terra-dark); }
+.online__nodig .icon { flex: none; width: 30px; height: 30px; padding: 6px; border-radius: 50%; background: var(--white); color: var(--olive); }
+.online__kaart strong { color: var(--ink); font-weight: 600; }
+.online__kaart li p { margin: .15rem 0 0; font-size: .92rem; line-height: 1.6; color: var(--ink-soft); }
+.online__extra { margin: 1.4rem 0 0; padding-top: 1.2rem; border-top: 1px solid rgba(61, 47, 41, .14); font-size: .92rem; line-height: 1.6; color: var(--ink-soft); }
+.online__telefoon { max-width: 620px; margin: 2rem auto 1.6rem; text-align: center; color: var(--ink-soft); }
+@media (max-width: 860px) { .online__grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .online__kaart { padding: 1.6rem 1.3rem; } }
