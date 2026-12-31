@@ -73,6 +73,8 @@ navigation:
         url: /veelgestelde-vragen/
   - title: Tarieven
     url: /tarieven/
+  - title: Workshops
+    url: /workshops/
   - title: Over mij
     url: /over-mij/
   - title: HSP-test

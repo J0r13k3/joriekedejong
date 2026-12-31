@@ -1,0 +1,144 @@
+# Pagina Workshops (/workshops/).
+# Nog leeg? Dan staat er 'op aanvraag' of blijft de regel weg. Vul in wat je weet, bijvoorbeeld prijs_atelier: "45".
+praktisch:
+  duur: 2,5 uur, met een rustige pauze
+  prijs_atelier: ""       # bedrag per persoon, alleen het getal
+  min_aanmeldingen: ""    # vanaf hoeveel aanmeldingen een workshop in het atelier doorgaat
+  prijs_locatie: ""       # bedrag per groep vanaf, alleen het getal
+  max_locatie: ""         # maximaal aantal personen op locatie
+
+# Kort bij elke workshop (de uitgebreide uitleg staat onderaan de pagina)
+kort:
+  - icoon: huis
+    tekst: "In mijn atelier: 1 tot 4 personen"
+  - icoon: pin
+    tekst: "Op locatie: vanaf 5 personen"
+  - icoon: klok
+    tekst: "2,5 uur met pauze, materialen inbegrepen"
+
+# Workshops op een vaste dag. Staat er iets in deze lijst, dan komt de datum vanzelf bovenaan de pagina.
+# 'workshop' is de id hieronder: art-journal, boswezen, dreamboard of hoogsensitiviteit.
+# Is de workshop geweest, haal hem dan weg. Geen datums? Dan staat er alleen:  gepland: []
+# Voorbeeld:
+# gepland:
+#   - workshop: boswezen
+#     datum: Zaterdag 14 maart
+#     tijd: 10.00 tot 12.30 uur
+#     plek: Dorpshuis in De Wilp
+#     prijs: "€ 45"
+#     plekken: Nog 6 plekken
+gepland: []
+
+# Blok 'Huur mij in' (workshop over hoogsensitiviteit voor scholen en organisaties)
+inhuren:
+  voor:
+    - titel: Middelbare scholen
+      icoon: boek
+      tekst: Voor een klas, een mentorles of een projectdag. Over volle gangen, groepsdruk en een hoofd dat na school nog niet klaar is.
+    - titel: Basisscholen, groep 7 en 8
+      icoon: potlood
+      tekst: Voor kinderen vanaf groep 7. Wat zijn prikkels, wat helpt jou, en hoe houd je rekening met elkaar? Ook voor het team of een ouderavond.
+    - titel: Mbo, hbo en universiteit
+      icoon: diploma
+      tekst: Voor studenten en docenten, bijvoorbeeld bij opleidingen in zorg, onderwijs en welzijn.
+    - titel: Bedrijven en teams
+      icoon: batterij
+      tekst: Voor een teamdag of een middag met collega's. Over drukke kantoren, volle agenda's en rekening houden met elkaar.
+    - titel: Zorg en welzijn
+      icoon: hart
+      tekst: Voor zorgteams, wijkteams, begeleiders en vrijwilligers die met gevoelige mensen werken.
+    - titel: Bibliotheken en groepen
+      icoon: huis
+      tekst: Voor een thema-avond, oudergroep, buurthuis, vereniging of gemeente.
+  stappen:
+    - titel: We maken kennis
+      tekst: Je vertelt wat er bij jullie speelt en voor wie de workshop is.
+    - titel: Ik maak hem passend
+      tekst: De voorbeelden en de uitleg sluiten aan bij jullie groep en leeftijd.
+    - titel: Ik kom naar jullie toe
+      tekst: Met alle materialen. Jullie zorgen voor een ruimte met tafels en stoelen.
+
+lijst:
+  - id: art-journal
+    titel: "Art journal: je eerste pagina's"
+    kort: Art journal
+    icoon: boek
+    extra: Inclusief je eigen art journal-boek, dat je mee naar huis neemt
+    foto: /assets/img/werkvormen/mindset-moodboard.jpg
+    alt: Bladzijde uit een art journal met verf, vlinders en losse woorden
+    haak: "Een boek waarin niets hoeft te kloppen."
+    tekst:
+      - "Zit je hoofd zo vol dat praten niet helpt en schrijven ook niet lukt? In een art journal mag alles door elkaar: verf, krabbels, plaatjes, losse woorden. Het is een dagboek zonder regels, en niemand hoeft het te zien."
+      - "Je krijgt van mij een eigen boek, helemaal leeg en helemaal van jou. Vind je zo'n eerste witte bladzijde spannend? Dat hebben veel mensen. Daarom maken we hem samen eerst lekker vies, met je handen in de verf als je wilt. Daarna kan er niets meer mislukken."
+      - "Aan het eind heb je geen leeg boek meer, maar een begin. En een plek waar je altijd naar terug kunt."
+    doen:
+      - We landen even en je maakt kennis met de materialen.
+      - Je maakt een achtergrond met verf en kleur, zonder plan.
+      - "Je voegt laagjes toe: papier, stempels, tekeningen of patronen."
+      - Je kiest een woord of zin die vandaag bij je past.
+      - Je krijgt ideeën voor de volgende bladzijden.
+    brengt: Een plek om je hoofd leeg te maken en te merken wat er in je omgaat. Thuis ga je verder wanneer jij wilt. Elke dag, één keer per maand of alleen als het stormt in je hoofd.
+    voor: Beginners, dagboekschrijvers die vastlopen en iedereen met een vol hoofd.
+    mee: Je eigen boek, je eerste pagina's en opdrachten voor thuis.
+  - id: boswezen
+    titel: "Aquarel voor een vol hoofd: schilder je eigen boswezen"
+    kort: Aquarel en boswezens
+    icoon: palet
+    foto: /assets/img/workshops/boswezen-vosje.jpg
+    foto_positie: 50% 90%
+    alt: Aquarel van Jorieke met een vosje dat opgerold slaapt in een kleurrijk bos
+    haak: "Wie woont er in jouw bos?"
+    tekst:
+      - "Diep in het bos woont een wezen dat verdacht veel op jou lijkt. Misschien heeft het grote oren, omdat het alles hoort. Of een dikke vacht, voor als de wereld te hard is. Misschien woont het in een holletje met een bordje \"nu even niet\"."
+      - "Met water en verf laat je het tevoorschijn komen. Je kijkt hoe een druppel uitloopt en hoe twee kleuren elkaar vinden. Aquarel doet graag zijn eigen zin, en juist dat maakt het zo'n fijne oefening in loslaten."
+      - "Je hoeft niet te kunnen tekenen: we beginnen met simpele vormen en bouwen het samen op. Een vlek is ook een begin. Soms zelfs het begin van een neus."
+    doen:
+      - Je ontdekt wat er gebeurt met veel water, weinig water en verschillende kleuren.
+      - Je leert een paar eenvoudige technieken, zoals nat-in-nat en laagjes. Ook met verf waarin gemalen halfedelsteen zit.
+      - Je bedenkt wat jouw wezen goed kan, spannend vindt en nodig heeft.
+      - Je maakt een paar snelle schetsjes. Hoe gekker, hoe beter.
+      - Je tekent je wezen stap voor stap en geeft het kleur met aquarel.
+      - Je bedenkt een naam en een veilige plek in het bos. Wie wil, stelt zijn boswezen voor aan de groep.
+    brengt: Aandacht voor één ding tegelijk, en even niets hoeven oplossen. Over een boswezen praten is vaak makkelijker dan over jezelf. Zo wordt gevoeligheid iets om nieuwsgierig naar te zijn. En het is gewoon heel leuk.
+    voor: Iedereen die wil vertragen of weer wil spelen, met of zonder ervaring. Ook voor kinderen, gezinnen, scholen en bibliotheken. De uitleg pas ik aan de leeftijd aan.
+    mee: Je boswezen in aquarel, met naam en verhaal, en een kleine oefening voor thuis.
+  - id: dreamboard
+    titel: "Dreamboard: waar droom jij van?"
+    kort: Dreamboard
+    icoon: kompas
+    foto: /assets/img/werkvormen/art-journal.jpg
+    alt: Tafel met tijdschriften, uitgeknipte woorden en papier
+    haak: "Je hoofd mag even zwijgen. Je gevoel kiest."
+    tekst:
+      - "Je hoofd weet vaak precies waarom iets niet kan. Je gevoel weet ondertussen allang waar het naartoe wil. Bij een dreamboard mag je gevoel als eerste kiezen."
+      - "Stel je een tafel voor vol tijdschriften, kleuren en woorden. Je bladert, knipt en verzamelt wat je raakt. Je hoeft nog niet te weten waarom. Pas daarna kijken we wat er ligt, en dat is vaak verrassend."
+      - "Je gaat naar huis met een beeld van wat jij wilt, en met één kleine stap die echt haalbaar is. Voor aan de muur, of stiekem aan de binnenkant van je kast."
+    doen:
+      - We beginnen rustig met een paar vragen over wat jij belangrijk vindt.
+      - Je verzamelt beelden, kleuren en woorden op gevoel.
+      - Je kijkt wat vaak terugkomt en wat eigenlijk weg mag.
+      - Je maakt er één geheel van, op jouw manier.
+      - Je kiest een kleine eerste stap die echt bij je leven past.
+    brengt: Meer zicht op wat jij wilt, los van wat anderen van je verwachten. Je droom hoeft niet groot te zijn. Een vrije avond per week mag ook in het midden hangen.
+    voor: Particulieren, vriendinnen, teams en iedereen die aan iets nieuws begint. Tekenen hoeft niet.
+    mee: Je dreamboard en één haalbare stap.
+  - id: hoogsensitiviteit
+    titel: Hoogsensitiviteit begrijpen
+    kort: Hoogsensitiviteit
+    icoon: hart
+    foto: /assets/img/werkvormen/mindful-tekenen.jpg
+    alt: Illustratie van een meisje dat met gesloten ogen rustig tussen de bomen zit
+    haak: "Woorden voor wat je voelt, of voor wat je bij een ander ziet."
+    tekst:
+      - "De een merkt het tikken van de klok niet eens. De ander hoort niets anders meer. Hoe komt dat, en hoe houd je rekening met elkaar zonder dat iemand zich een aansteller voelt?"
+      - "Ik leg in gewone taal uit wat hoogsensitiviteit is. En ik vertel hoe het van binnen voelt, want ik ben zelf hoogsensitief. Geen zweverig verhaal, wel herkenbare voorbeelden, ruimte voor vragen en af en toe een lach."
+      - "Het blijft niet bij luisteren. Iedereen maakt een eigen prikkelkaart. Zo kun je elkaar daarna makkelijker vertellen wat je nodig hebt."
+    doen:
+      - Je hoort wat hoogsensitiviteit is, en wat het niet is.
+      - We bekijken hoe overprikkeling ontstaat en waaraan je het kunt merken.
+      - "Iedereen maakt een prikkelkaart: wat geeft energie, wat kost energie en wat helpt?"
+      - Wie wil, deelt iets van zijn kaart.
+      - We bedenken kleine aanpassingen voor thuis, in de klas of op het werk.
+    brengt: Meer begrip voor jezelf en voor elkaar, en woorden voor iets wat vaak lastig uit te leggen is.
+    voor: Scholen, zorginstellingen, bedrijven en oudergroepen. Ook fijn als je zelf niet hoogsensitief bent. Vooraf bespreken we wat er bij jullie speelt.
+    mee: Je prikkelkaart en tips die je meteen kunt gebruiken.
