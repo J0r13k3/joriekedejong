@@ -27,7 +27,7 @@ permalink: /blogs/blog/als-je-lijf-genoeg-zegt/
 <p>Zonder herstel blijft die emmer hoog staan. En dan kan iets kleins, bijvoorbeeld een vergeten afspraak of een opmerking van iemand, genoeg zijn om je helemaal uit balans te brengen. Ik herken dat sterk.</p>
 <p>Mijn belangrijkste inzicht: het is geen falen om de emmer op tijd te legen. Het is wijsheid om niet te wachten tot hij overloopt.</p>
 <h3><em>Lichamelijke signalen van overprikkeling bij HSP's</em></h3>
-<p>Veel HSP’s herkennen lichamelijke klachten die voortkomen uit overprikkeling, zoals:</p>
+<p>Veel HSP’s herkennen lichamelijke klachten die voortkomen <a href="/blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/">uit overprikkeling</a>, zoals:</p>
 <ul>
 <li>
 <p>hoofdpijn of migraine</p>
@@ -42,14 +42,14 @@ permalink: /blogs/blog/als-je-lijf-genoeg-zegt/
 <p>steeds weer verkouden of grieperig zijn</p>
 </li>
 </ul>
-<p>Negeer je deze signalen te lang, dan kan het leiden tot ernstiger klachten, zoals chronische vermoeidheid, fibromyalgie of burn-out. Je lichaam zegt dan eigenlijk: <em>“Stop, zo lukt het niet meer.”</em></p>
+<p>Negeer je deze signalen te lang, dan kan het leiden tot ernstiger klachten, zoals chronische vermoeidheid, fibromyalgie of <a href="/blogs/blog/opgebrand-als-hsp-eerlijk-over-overprikkeling-en-herstel/">burn-out</a>. Je lichaam zegt dan eigenlijk: <em>“Stop, zo lukt het niet meer.”</em></p>
 <h3><em>Hoe ik leerde herkennen dat mijn lijf de grens had bereikt</em></h3>
 <p><strong>Wat hielp — Opladen in Zweden</strong></p>
 <p>Deze zomer was ik in Zweden, omringd door bossen en meren. Daar merkte ik hoe mijn lichaam eindelijk echt ontspande. De stilte, de frisse lucht en de natuur gaven me niet alleen rust, maar ook nieuwe inspiratie.</p>
 <p>Juist als HSP voel ik hoe de natuur mij helpt om op te laden: ik vind er overzicht, ruimte en helderheid. Sindsdien probeer ik ook thuis kleine stukjes van die Zweedse rust in mijn dagelijks leven in te bouwen. Even naar buiten, de stilte opzoeken of bewust een moment voor mezelf nemen. Het hoeft niet groot te zijn om een groot verschil te maken.</p>
 <h3><strong><em>Eerste stap: stoppen zonder schuldgevoel</em></strong></h3>
 <p><strong>Luisteren naar je lijf</strong></p>
-<p>Wat ik zelf leerde: mijn lichaam is geen vijand, maar een bondgenoot. Het geeft signalen die ik vaak te lang heb genegeerd. Eerst fluistert het: een zeurende hoofdpijn, een vermoeide dag. Als ik daar niet naar luister, gaat het harder praten.</p>
+<p>Wat ik zelf leerde: <a href="/blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/">mijn lichaam is geen vijand</a>, maar een bondgenoot. Het geeft signalen die ik vaak te lang heb genegeerd. Eerst fluistert het: een zeurende hoofdpijn, een vermoeide dag. Als ik daar niet naar luister, gaat het harder praten.</p>
 <p>Daarom zijn rust, grenzen en zelfzorg voor mij geen luxe meer, maar noodzaak. Voor mij betekent dat:</p>
 <ul>
 <li>
@@ -68,6 +68,6 @@ permalink: /blogs/blog/als-je-lijf-genoeg-zegt/
 <p>Hoogsensitiviteit vraagt om een andere manier van leven. Geen beperking, maar een uitnodiging om beter voor jezelf te zorgen. Je lichaam wijst je de weg… vaak zachtjes, soms harder. De keuze is aan ons: luisteren bij het fluisteren, of wachten tot het schreeuwt.</p>
 <h3><a href="/blogs/blog/als-je-lijf-genoeg-zegt-deel-2">Naar deel 2</a></h3>
 <p>Samen werken aan balans</p>
-<p>Mijn ervaring met gezondheid en hoogsensitiviteit neem ik mee in mijn werk als creatief HSP-coach. Ik weet hoe uitdagend het kan zijn om steeds maar door te gaan terwijl je lichaam signalen geeft dat het genoeg is. In mijn coaching help ik je om die signalen te leren herkennen, beter je grenzen te bewaken en manieren te vinden om écht op te laden.</p>
-<p>Wil je ontdekken hoe creatieve coaching jou kan helpen meer rust, balans en energie te vinden? Je bent van harte welkom om contact met me op te nemen. Samen kijken we wat jij nodig hebt en welke stappen bij jou passen.<br></p>
+<p>Mijn ervaring met gezondheid en hoogsensitiviteit neem ik mee in mijn werk als creatief HSP-coach. Ik weet hoe uitdagend het kan zijn om steeds maar door te gaan terwijl je lichaam signalen geeft dat het genoeg is. In mijn coaching <a href="/waar-ik-je-mee-help/">help ik je</a> om die signalen te leren herkennen, beter je grenzen te bewaken en manieren te vinden om écht op te laden.</p>
+<p>Wil je ontdekken hoe creatieve coaching jou kan helpen meer rust, balans en energie te vinden? Je bent van harte welkom om <a href="/contact/">contact met me op te nemen</a>. Samen kijken we wat jij nodig hebt en welke stappen bij jou passen.<br></p>
 </div>

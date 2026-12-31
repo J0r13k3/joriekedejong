@@ -9,11 +9,11 @@ image: /assets/img/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar
 permalink: /blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/
 ---
 <h3 tabindex="-1">People-Pleasing als HSP</h3>
-<p>Veel hoogsensitieve mensen (HSP’s) kennen het gevoel dat ze zichzelf wegcijferen om anderen tevreden te houden. Je voelt zoveel aan, je merkt stemmingen direct op en je wilt liever geen spanning veroorzaken. Voor je het weet, sta je vooral klaar voor anderen en vergeet je jezelf.</p>
+<p>Veel <a href="/hsp-test/">hoogsensitieve mensen</a> (HSP’s) kennen het gevoel dat ze zichzelf wegcijferen om anderen tevreden te houden. Je voelt zoveel aan, je merkt stemmingen direct op en je wilt liever geen spanning veroorzaken. Voor je het weet, sta je vooral klaar voor anderen en vergeet je jezelf.</p>
 <p>Ik schrijf deze blog omdat ik dit patroon, <strong>people-pleasing</strong>,  maar al te goed herken uit mijn eigen leven.<br><br></p>
 <p><em>Waarom HSP'ers vaker people-pleasers zijn</em></p>
 <p>People-pleasing betekent dat je de neiging hebt om anderen blij te maken, soms ten koste van jezelf. Je zegt vaak “ja”, ook als je eigenlijk “nee” bedoelt. Je vermijdt conflicten en zet de behoeften van anderen boven die van jezelf. Op korte termijn lijkt dat harmonie te brengen, maar op de lange termijn raak je jezelf kwijt.</p>
-<p>Voor HSP’s is dit extra herkenbaar: we voelen de emoties van anderen zo sterk dat we bijna automatisch in de rol van vredestichter, helper of zelfs redder stappen.</p>
+<p>Voor HSP’s is dit extra herkenbaar: we voelen de <a href="/blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/">emoties van anderen zo sterk</a> dat we bijna automatisch in de rol van vredestichter, helper of zelfs redder stappen.</p>
 <p><strong>Mijn eigen ervaring met people-pleasing</strong></p>
 <p>Ik herken people-pleasing sterk in mijn eigen leven. Bij mij uitte het zich vaak in fawning: het automatisch pleasen of me aanpassen om maar geen spanning of conflict te veroorzaken.</p>
 <p>Als puber probeerde ik er vooral bij te horen, vanuit de angst om weer buitengesloten of gepest te worden, zoals ik op de basisschool had meegemaakt. Dat leidde ertoe dat ik altijd ‘ja’ zei en bijna geen grenzen stelde. Ik liet de behoeften van anderen steeds voorrang krijgen, in de hoop dat ik zelf niet zou opvallen of problemen zou veroorzaken.</p>
@@ -113,5 +113,5 @@ permalink: /blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-
 </ol>
 <p><em>De zoektocht naar balans: mijn eigen verhaal</em></p>
 <p>People-pleasing laat zien dat je zorgzaam bent, dat je harmonie belangrijk vindt en dat je oog hebt voor anderen. Maar er is een verschil tussen vriendelijk zijn en jezelf wegcijferen.</p>
-<p>Voor mij was het een proces van bewustwording: leren dat mijn gevoelens en behoeften er óók toe doen. En dat grenzen stellen niet betekent dat ik minder lief of behulpzaam ben, maar juist dat ik ook goed zorg voor mezelf.</p>
-<p>Misschien herken jij jezelf hierin. Weet dan: je bent niet alleen. Stap voor stap kun je leren om naast anderen óók jezelf een plek te geven. </p>
+<p>Voor mij was het een proces van bewustwording: leren dat mijn gevoelens en behoeften er óók toe doen. En dat <a href="/waar-ik-je-mee-help/">grenzen stellen</a> niet betekent dat ik minder lief of behulpzaam ben, maar juist dat ik ook goed zorg voor mezelf.</p>
+<p>Misschien herken jij jezelf hierin. Weet dan: je bent niet alleen. Stap voor stap kun je leren om naast anderen óók jezelf een plek te geven. Wil je daar hulp bij? <a href="/contact/">Plan een gratis kennismaking</a>. </p>

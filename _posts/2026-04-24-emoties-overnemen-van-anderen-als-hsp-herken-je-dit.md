@@ -10,7 +10,7 @@ permalink: /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
 ---
 <h2>Voel jij ook wat anderen voelen? Over emoties overnemen als HSP</h2>
 <p>Er sluipt soms een gevoel naar binnen zonder dat ik weet waar het vandaan komt. Geen aanleiding, geen reden. Alles is oké: ik voel balans in mijn leven, maar toch is het er. Een zacht, sluimerend verdriet dat ergens op de achtergrond groeit. Ken jij dat?</p>
-<p>Als hooggevoelig persoon (HSP) is dit voor mij een van de meest herkenbare én verwarrende ervaringen: emoties overnemen van anderen. Zonder dat je het doorhebt, draag je ineens de gevoelens van de mensen om je heen met je mee.</p>
+<p>Als hooggevoelig persoon (HSP) is dit voor mij een van de meest herkenbare én verwarrende ervaringen: emoties overnemen van anderen. Zonder dat je het doorhebt, draag je ineens de gevoelens van de mensen om je heen met je mee. Weet je nog niet zeker of je hoogsensitief bent? Doe dan de <a href="/hsp-test/">gratis HSP-test</a>.</p>
 <h2>Eerst: mijn hoofd aan het werk</h2>
 <p>Wanneer dat gevoel opkomt, gaat mijn hoofd meteen op onderzoek uit. <em>Wat is er aan de hand? Ben ik ergens verdrietig over? Mis ik iets? Wat heb ik nodig?</em></p>
 <p>Ik analyseer, zoek, graaf. En vind... niets. Geen verklaring. Geen oorzaak.</p>
@@ -19,12 +19,12 @@ permalink: /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
 <h2>Dan: het besef komt later</h2>
 <p>Pas achteraf, soms uren later, soms de volgende dag, realiseer ik me dat het gevoel helemaal niet van mij was.</p>
 <p>Het begon misschien bij de serveerster die kortaf reageerde. Had ze een slechte dag? Bij mijn vriendin die niet terugstuurde. Is ze ergens boos over? Bij mijn partner die niet lekker in zijn vel zat: ik voelde zijn onrust alsof het de mijne was. Of bij mijn kind dat verdrietig tegen me aan kroop, en wiens pijn ik diep vanbinnen voelde trillen.</p>
-<p>Dat zijn de momenten waarop empathie haar mooiste én zwaarste kant laat zien. Je bent er helemaal voor de ander. Maar je neemt ook mee wat de ander voelt, zonder filter, zonder grens.</p>
+<p>Dat zijn de momenten waarop empathie haar mooiste én zwaarste kant laat zien. Je bent er helemaal voor de ander. Maar je neemt ook mee wat de ander voelt, zonder filter, <a href="/blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/">zonder grens</a>.</p>
 <h2>Wat helpt: 7 dingen die ik heb geleerd</h2>
 <h3>1. Erken en herken je gevoel</h3>
 <p>Zeg het hardop, in je hoofd of tegen iemand: <em>"Ik voel me nu verdrietig/onrustig/zwaar."</em> Zonder oordeel. Zonder het te willen oplossen. Erkenning geeft het gevoel ruimte en juist daardoor wordt het zachter.</p>
 <h3>2. Praat over het gevoel, niet de oorzaak</h3>
-<p>Vraag jezelf: <em>waar zit dit gevoel in mijn lichaam?</em> Is het een druk op je borst? Een zwaar gevoel in je buik? Een brok in je keel? Door naar je lichaam te gaan in plaats van naar je hoofd, kom je uit de spiraal van analyseren. Je bent er gewoon bij.</p>
+<p>Vraag jezelf: <em>waar zit dit gevoel in mijn lichaam?</em> Is het een druk op je borst? Een zwaar gevoel in je buik? Een brok in je keel? Door <a href="/blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/">naar je lichaam te gaan</a> in plaats van naar je hoofd, kom je uit de spiraal van analyseren. Je bent er gewoon bij.</p>
 <h3>3. Gevoelens zijn golven — ze komen en ze gaan</h3>
 <p>Een gevoel lijkt soms permanent, maar dat is het nooit. Het is een golf die opkomt, zijn hoogtepunt bereikt, en weer wegtrekt. Als je dit weet, hoef je er niet in mee te gaan. Je kunt het observeren: <em>"Daar is de golf weer."</em></p>
 <h3>4. Zeg het tegen jezelf: dit gevoel is niet van mij</h3>
@@ -32,11 +32,11 @@ permalink: /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
 <h3>5. Neem elke dag even de tijd om te voelen</h3>
 <p>Maak een klein ritueel van check-ins met jezelf. Even een minuut stilzitten en vragen: <em>hoe voel ik me nu écht?</em> Niet hoe het zou moeten zijn: hoe is het nu? Dit voorkomt dat gevoelens zich opstapelen zonder dat je het merkt.</p>
 <h3>6. Aarden na intens contact</h3>
-<p>Na een emotioneel gesprek, een drukke dag of een moment waarop je veel hebt meegedragen: ga even naar buiten, loop blootsvoets op gras, zet je handen in de aarde, of doe een paar bewuste diepe ademhalingen. Dit helpt je letterlijk terug te keren in je eigen lichaam en los te laten wat je van buiten hebt meegekregen.</p>
+<p>Na een emotioneel gesprek, een drukke dag of een moment waarop je veel hebt meegedragen: ga even naar buiten, loop <a href="/blogs/blog/eis06m82a3jf0jdqc6ff1pcl13iemb/">blootsvoets op gras</a>, zet je handen in de aarde, of doe een paar bewuste diepe ademhalingen. Dit helpt je letterlijk terug te keren in je eigen lichaam en los te laten wat je van buiten hebt meegekregen.</p>
 <h3>7. Creëer bewust ruimte voor jouw eigen emoties</h3>
 <p>Als hooggevoelig persoon ben je zo gewend aan de gevoelens van anderen, dat je je eigen emoties soms vergeet. Plan regelmatig tijd in voor jezelf, zonder prikkels, zonder mensen en vraag: <em>wat speelt er bij mij?</em> Niet bij de ander. Bij jou.</p>
 <h3><strong>Tot slot</strong></h3>
 <p>Emoties overnemen van anderen is geen zwakte. Het is een diep menselijk vermogen om je in te leven, te voelen wat een ander voelt, er écht te zijn. Maar het vraagt ook iets van je: aandacht voor jezelf, grenzen die je zacht maar duidelijk trekt, en de moed om te zeggen (soms alleen maar aan jezelf): <i>dit is niet van mij.</i></p>
 <p><strong>Wil je hier dieper op ingaan?</strong></p>
-<p>Als HSP coach help ik hoogsensitieve mensen om meer bij zichzelf te blijven, hun emoties beter te begrijpen en hun gevoeligheid als kracht te gebruiken in plaats van als last. Wil je weten wat coaching voor jou kan betekenen? <a href="/contact/"><strong>Plan een gratis kennismaking</strong></a>.</p>
+<p>Als HSP coach help ik hoogsensitieve mensen om meer bij zichzelf te blijven, hun emoties beter te begrijpen en hun gevoeligheid als kracht te gebruiken in plaats van als last. Lees <a href="/waar-ik-je-mee-help/">waar ik je mee help</a>. Wil je weten wat coaching voor jou kan betekenen? <a href="/contact/"><strong>Plan een gratis kennismaking</strong></a>.</p>
 <p><i>Geschreven vanuit eigen ervaring: als HSP én als HSP coach.</i></p>

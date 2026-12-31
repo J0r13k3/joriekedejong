@@ -11,7 +11,7 @@ permalink: /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-r
 ---
 <p>De laatste tijd merk ik dat ik hier steeds vaker op terugkom. In mijn werk, maar ook in mijn eigen kring en mijn eigen proces. Het zenuwstelsel.</p>
 <p>Lange tijd was dat voor mij iets vaags. Iets waar je wel eens over hoort, maar waar je niet echt bij stilstaat. Totdat ik begon te merken hoeveel invloed het eigenlijk heeft op hoe je je voelt: lichamelijk én mentaal.</p>
-<p>Zeker als je hoogsensitief bent.</p>
+<p>Zeker als je <a href="/hsp-test/">hoogsensitief bent</a>.</p>
 <p>Je zenuwstelsel is eigenlijk een soort netwerk dat door je hele lichaam loopt. Het staat continu “aan” en verwerkt alles wat er gebeurt. Alles wat je ziet, voelt, hoort en meemaakt. Maar ook alles wat er van binnen gebeurt.</p>
 <p>Wat ik zelf ben gaan herkennen, en wat ik ook veel terugzie in mijn praktijk, is dat je lichaam vaak signalen geeft via bepaalde plekken. Alsof het ergens “vast” gaat zitten.</p>
 <p>Misschien herken je het wel. Dat je gespannen bent en ineens last krijgt van je schouders. Of altijd dat ene plekje in je lichaam voelt als het te veel wordt.</p>
@@ -70,7 +70,7 @@ permalink: /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-r
 <h3><strong>Zacht bewegen</strong></h3>
 <p>Ook beweging helpt mij enorm. Maar wel op een zachte manier.</p>
 <p>Wandelen, rustige yoga, even naar buiten. Niet vanuit moeten, maar vanuit voelen.</p>
-<p>Ik heb echt moeten leren om niet over mijn grenzen heen te gaan. Om te stoppen wanneer het nog goed voelt, in plaats van pas als het te laat is.</p>
+<p>Ik heb echt moeten leren om niet <a href="/blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/">over mijn grenzen</a> heen te gaan. Om te stoppen wanneer het nog goed voelt, in plaats van pas als het te laat is.</p>
 <h3><strong>Kleine dingen die helpen ontprikkelen</strong></h3>
 <p>Wat ik zelf ook merk en wat ik vaak terugzie, is dat juist kleine, praktische dingen een groot verschil kunnen maken in het ontprikkelen van je zenuwstelsel.</p>
 <p>Denk bijvoorbeeld aan:</p>
@@ -98,5 +98,5 @@ permalink: /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-r
 <p>Even stilstaan.<br>Even voelen.<br>Even kiezen voor wat jij nodig hebt.</p>
 <p>Dat zijn de momenten waarop je zenuwstelsel langzaam weer leert dat het veilig is om te ontspannen.</p>
 <p>______________________________________________________________<br><br>Vanuit mijn eigen ervaring weet ik hoe het is om te leven met een overprikkeld zenuwstelsel. Hoe het voelt als je eigenlijk niet meer goed weet wat rust is, en hoe overweldigend alles soms binnen kan komen. Juist daardoor is dit ook de basis geworden van mijn werk als creatieve HSP coach.</p>
-<p>In mijn begeleiding werk ik niet alleen met praten, maar juist ook met voelen en creativiteit. Omdat ik heb ervaren dat daar vaak de echte beweging ontstaat: op een laag die je met alleen woorden niet altijd bereikt. Op een zachte manier weer leren luisteren naar je lichaam, naar wat jij nodig hebt.</p>
+<p>In <a href="/waar-ik-je-mee-help/">mijn begeleiding</a> werk ik niet alleen met praten, maar juist ook met voelen en creativiteit. Omdat ik heb ervaren dat daar vaak de echte beweging ontstaat: op een laag die je met alleen woorden niet altijd bereikt. Op een zachte manier weer leren <a href="/blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/">luisteren naar je lichaam</a>, naar wat jij nodig hebt.</p>
 <p>Mocht je voelen dat je hier wat ondersteuning in kunt gebruiken, dan ben je altijd welkom om te lezen <a href="/werkwijze/">hoe ik werk</a> of <a href="/contact/">contact met me op te nemen</a>. </p>

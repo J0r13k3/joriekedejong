@@ -32,10 +32,10 @@ permalink: /blogs/blog/rouw-door-mijn-ogen-hoe-ik-als-hsp-add-er-en-hoogbegaafde
 <p><strong>Overprikkeling.</strong> Kleine triggers, zoals een geur of een liedje, zetten een golf van gevoelens in gang.</p>
 </li>
 <li>
-<p><strong>Grenzen zijn diffuus.</strong> Ik voel de pijn van anderen mee en vergeet soms dat ik ook voor mezelf moet zorgen.</p>
+<p><strong>Grenzen zijn diffuus.</strong> Ik voel <a href="/blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/">de pijn van anderen mee</a> en vergeet soms dat ik ook voor mezelf moet zorgen.</p>
 </li>
 </ul>
-<p>Door de jaren heen heb ik geleerd rust in te bouwen, prikkels te doseren en mijn gevoelens creatief te uiten. Tekenen, schrijven of piano spelen helpen me om de storm in mijn hoofd te ordenen.</p>
+<p>Door de jaren heen heb ik geleerd rust in te bouwen, prikkels te doseren en mijn gevoelens creatief te uiten. <a href="/blogs/blog/de-kracht-van-creativiteit-uitlaatklep/">Tekenen, schrijven</a> of piano spelen helpen me om de storm in mijn hoofd te ordenen.</p>
 <p><strong>ADD en rouw: chaos en controle</strong></p>
 <p>Mijn ADD‑brein reageert op rouw door alle kanten op te schieten. Terwijl mijn hart pijn doet, zoekt mijn hoofd naar houvast. Ik merk dat ik in mijn hoofd kruip om grip te krijgen: ik analyseer, maak plannen, herbeleef gebeurtenissen. Tegelijk is concentreren moeilijker; routine valt weg en impulsieve reacties liggen op de loer. Om niet te verdrinken in die chaos heb ik structuur nodig. Een vast moment om te schrijven, kleine to‑do’s en voldoende pauzes maken een verschil. Ik merk dat de volgende punten mij helpen:</p>
 <ul>
@@ -88,9 +88,9 @@ permalink: /blogs/blog/rouw-door-mijn-ogen-hoe-ik-als-hsp-add-er-en-hoogbegaafde
 </ol>
 <p>Verder merk ik dat creatieve expressie, lichamelijke oefeningen (zoals wandelen of yoga), een vertrouwd luisterend oor en professionele begeleiding essentiële hulpmiddelen zijn. Als HSP plan ik prikkelarme momenten, als ADD’er maak ik to‑do lijstjes, en als denker geef ik ruimte aan filosofische reflectie.</p>
 <p><strong>Tot slot</strong></p>
-<p>Rouwen is persoonlijk en grillig. Mijn hoogsensitiviteit, ADD en hoogbegaafdheid maken dat ik verlies anders beleef dan de ‘gemiddelde’ mens, maar uiteindelijk deelt ieder mens de zoektocht naar een manier om met gemis om te gaan. Ik deel mijn verhaal omdat ik geloof dat kwetsbaarheid verbindt. Misschien herken jij je in mijn woorden, misschien juist niet. Hoe dan ook: jouw manier van rouwen is oké. </p>
+<p>Rouwen is persoonlijk en grillig. Mijn <a href="/blogs/blog/denkers-en-dromers-de-overlappende-werelden-van-hsp-en-add/">hoogsensitiviteit, ADD</a> en hoogbegaafdheid maken dat ik verlies anders beleef dan de ‘gemiddelde’ mens, maar uiteindelijk deelt ieder mens de zoektocht naar een manier om met gemis om te gaan. Ik deel mijn verhaal omdat ik geloof dat kwetsbaarheid verbindt. Misschien herken jij je in mijn woorden, misschien juist niet. Hoe dan ook: jouw manier van rouwen is oké. </p>
 <p><strong><em>Geef jezelf de tijd en ruimte, wees mild, en zoek steun wanneer je die nodig hebt.</em></strong></p>
-<p>In mijn werk als HSP‑coach bied ik een veilige ruimte waar hoogsensitieve en neurodiverse cliënten zichzelf kunnen ontdekken. Ik combineer creatieve werkvormen zoals art journaling, moodboards en andere beeldende oefeningen met gesprekken over grenzen, zelfzorg en identiteit. Door samen te tekenen, schrijven of collage te maken, komen gevoelens vaak vanzelf naar boven en wordt het makkelijker om thema’s als overprikkeling, verlies of people‑pleasing te verkennen. Mijn benadering is zacht en op maat: ik kijk waar iemand staat, welke triggers er zijn en hoe we op een speelse manier kunnen werken aan zelfvertrouwen en balans. Voor meer informatie zie mijn site of stuur een berichtje naar: mail@joriekedejong.nl</p>
+<p>In mijn werk als HSP‑coach bied ik een veilige ruimte waar hoogsensitieve en neurodiverse cliënten zichzelf kunnen ontdekken. Ik combineer <a href="/werkwijze/#werkvormen">creatieve werkvormen</a> zoals art journaling, moodboards en andere beeldende oefeningen met gesprekken over grenzen, zelfzorg en identiteit. Door samen te tekenen, schrijven of collage te maken, komen gevoelens vaak vanzelf naar boven en wordt het makkelijker om thema’s als overprikkeling, verlies of people‑pleasing te verkennen. Mijn benadering is zacht en op maat: ik kijk waar iemand staat, welke triggers er zijn en hoe we op een speelse manier kunnen werken aan zelfvertrouwen en balans. Voor meer informatie zie mijn site of <a href="/contact/">stuur een berichtje</a> naar: mail@joriekedejong.nl</p>
 <p><strong><em>Bronnen</em></strong></p>
 <p>The teenage brain — understanding Anxiety and Depression in Teenagers</p>
 <p>becomingavery.com</p>

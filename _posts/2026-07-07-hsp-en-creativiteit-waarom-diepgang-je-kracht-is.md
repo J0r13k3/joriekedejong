@@ -16,7 +16,7 @@ permalink: /blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/
 
 <h3>Waarom diepgang zo bij ons hoort</h3>
 <p>Als HSP verwerken we alles nu eenmaal dieper. We denken door op wat we zien, voelen en meemaken. We hebben een rijke binnenwereld en dat is precies waarom inspiratie zoeken bij ons hoort als ademhalen. Het is geen bijzaak, het is hoe we in elkaar zitten.<br></p>
-<p>Diegene die de term HSP ooit bedacht, Elaine Aron, noemt die diepgaande verwerking zelfs het belangrijkste kenmerk van hoogsensitiviteit. Meer nog dan overprikkeling, waar we het vaak over hebben. En dat vind ik zo mooi. Want wat vaak als "te veel" wordt gezien, is precies de plek waar onze creativiteit vandaan komt. Wij voelen niet alleen meer, we verwerken ook meer. Daarom zijn diepgang en creativiteit voor ons geen luxe, maar een basisbehoefte.</p>
+<p>Diegene die de term HSP ooit bedacht, Elaine Aron, noemt die diepgaande verwerking zelfs het <a href="/hsp-test/">belangrijkste kenmerk van hoogsensitiviteit</a>. Meer nog dan <a href="/blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/">overprikkeling</a>, waar we het vaak over hebben. En dat vind ik zo mooi. Want wat vaak als "te veel" wordt gezien, is precies de plek waar onze creativiteit vandaan komt. Wij voelen niet alleen meer, we verwerken ook meer. Daarom zijn diepgang en creativiteit voor ons geen luxe, maar een basisbehoefte.</p>
 
 <h3>Hoe weet je dat je geïnspireerd bent?</h3>
 <p>Voor mij is het simpel te herkennen. Het voelt alsof er iets in me stroomt. Een innerlijke urgentie. Ik moet dan echt iets doen met die energie, anders voelt het alsof ik iets tegenhoud.</p>
@@ -33,7 +33,7 @@ permalink: /blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/
 <h3>Wat ik ermee doe</h3>
 <p>Voor mij stopt inspiratie niet bij mijn schetsboek. Ik gebruik het voor mijn illustraties, maar ook gewoon voor het dagelijks leven. Een nieuw recept bedenken. Een spelletje verzinnen voor mijn dochter. Het zit verweven in een groot deel van mijn leven. Noem het een lifestyle.</p>
 
-<p>En dat is precies waarom ik er zo bewust mee bezig ben, ook in mijn werk als HSP-coach. Diepgang en creativiteit zijn voor ons geen extraatje bovenop een druk leven. Het is de manier waarop we verwerken, herstellen en betekenis geven aan alles wat we voelen.</p>
+<p>En dat is precies waarom ik er zo bewust mee bezig ben, ook in <a href="/waar-ik-je-mee-help/">mijn werk als HSP-coach</a>. Diepgang en creativiteit zijn voor ons geen extraatje bovenop een druk leven. Het is de manier waarop we <a href="/blogs/blog/de-kracht-van-creativiteit-uitlaatklep/">verwerken, herstellen</a> en betekenis geven aan alles wat we voelen.</p>
 
 <p>Dus de volgende keer dat je die vonk voelt: negeer hem niet. Volg hem. Al is het maar even.<br></p>
 <p>*Wil je meer weten over hoe jij jouw hoogsensitiviteit en creativiteit kunt inzetten als kracht? <a href="/werkwijze/">Bekijk mijn werkwijze</a> of <a href="/contact/">plan een gratis kennismaking</a>.</p>
