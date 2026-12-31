@@ -1617,3 +1617,16 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .online__telefoon { max-width: 620px; margin: 2rem auto 1.6rem; text-align: center; color: var(--ink-soft); }
 @media (max-width: 860px) { .online__grid { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .online__kaart { padding: 1.6rem 1.3rem; } }
+
+/* Instagram op de homepage */
+.about__insta { display: flex; align-items: center; gap: .9rem; width: fit-content; max-width: 100%; margin-top: 1.4rem; padding: .6rem 1.3rem .6rem .6rem; border-radius: 40px; background: var(--white); box-shadow: var(--shadow-soft); color: var(--ink-soft); font-size: .9rem; line-height: 1.5; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+.about__insta:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.about__insta .round-icon { flex: none; width: 46px; height: 46px; }
+.about__insta strong { display: block; color: var(--terra-dark); }
+.about__insta > .icon { flex: none; width: 18px; height: 18px; color: var(--terra); }
+
+/* Link naar de HSP-test onder elke blog */
+.prose .post-test { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; margin: 3rem 0 0; padding: 1.2rem 1.6rem; border-radius: var(--radius-lg); background: var(--blush); color: var(--ink); text-decoration: none; line-height: 1.55; transition: transform .2s; }
+.prose .post-test:hover { transform: translateY(-2px); }
+.prose .post-test strong { display: block; color: var(--terra-dark); font-weight: 600; }
+.post-test__pijl { flex: none; font-size: 1.3rem; color: var(--terra-dark); }

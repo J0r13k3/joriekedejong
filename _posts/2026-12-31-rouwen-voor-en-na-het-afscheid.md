@@ -9,6 +9,7 @@ intro: "Rouw bij ziekte en overlijden als hoogsensitief mens"
 image: /assets/img/blog/rouwen-voor-en-na-het-afscheid.jpg
 image_alt: "Een brandende gele kaars voor een kleurig schilderij met de woorden Dankjewel lieve opa"
 permalink: /blogs/blog/rouwen-voor-en-na-het-afscheid/
+hsp_test: false
 ---
 In september begon ik aan dit blog. Mijn schoonvader was ernstig ziek en ik voelde het elke dag in mijn buik. Zwaar, strak, alsof er een steen in zat.
 

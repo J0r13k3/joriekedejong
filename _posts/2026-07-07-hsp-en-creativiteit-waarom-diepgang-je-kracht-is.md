@@ -1,15 +1,16 @@
 ---
 title: "HSP en creativiteit: waarom diepgang je kracht is"
-description: "Inspiratie is voor mij brandstof, geen extraatje. Het overkomt me spontaan, vanuit kleine dingen, en voelt als een fysieke kracht door mijn hele lijf."
+description: "Als HSP verwerk je alles dieper, en juist daar komt creativiteit vandaan. Lees waarom diepgang je kracht is en hoe ik inspiratie vind."
 categorie: "Creativiteit"
 woorden: ["creativiteit", "inspiratie", "kunst", "zelfkennis"]
 date: 2026-07-07T13:49:55+02:00
-intro: "Inspiratie is voor mij brandstof, geen extraatje. Het overkomt me spontaan, vanuit kleine dingen, en voelt als een fysieke kracht door mijn hele lijf. Als HSP verwerk ik alles dieper. Die diepgang is de bron van mijn creativiteit: geïnspireerd zijn voelt als urgentie, niet geïnspireerd voelt vlak. Zo is inspiratie zoeken voor mij een graadmeter voor balans. Meer inspiratie vind ik door open te staan voor nieuwe ervaringen: nieuwe plekken, folklore, films op een dieper niveau, ruimte in mijn hoofd. Ik gebruik het overal: illustraties, recepten, spelletjes met mijn dochter. Een lifestyle, geen luxe."
+intro: "Inspiratie is voor mij brandstof, geen extraatje. Over hoe diep verwerken en creativiteit bij elkaar horen."
 image: /assets/img/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is.jpg
 permalink: /blogs/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/
 # Oude adressen die hierheen doorverwijzen
 redirect_from:
   - "/blog/hsp-en-creativiteit-waarom-diepgang-je-kracht-is/"
+last_modified_at: 2026-12-31
 ---
 <p>Ken je dat gevoel? Je ziet iets, hoort iets, of loopt gewoon door de tuin en ineens gebeurt er iets vanbinnen. Een vonk. Voor mij is dát inspiratie. En als hoogsensitief persoon en illustrator is het geen leuk extraatje. <strong>Het is brandstof.</strong> Letterlijk.</p>
 

@@ -129,6 +129,7 @@ redirect_from:
         <li>{% include icon.html name="hart" %}Ruim 10 jaar ervaring als begeleider</li>
       </ul>
       <a class="button button--ghost" href="{{ '/over-mij/' | relative_url }}">Lees mijn verhaal</a>
+      {% if site.instagram != "" %}<a class="about__insta" href="https://www.instagram.com/{{ site.instagram }}/" target="_blank" rel="noopener"><span class="round-icon">{% include icon.html name="instagram" %}</span><span><strong>Kijk mee op Instagram</strong> Mijn werk, mijn atelier en mijn verhaal: @{{ site.instagram }}</span>{% include icon.html name="pijl" %}</a>{% endif %}
     </div>
   </div>
 </section>
