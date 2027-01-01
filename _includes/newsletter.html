@@ -6,7 +6,7 @@
 {% assign heeft_embed = false %}
 {% if embed contains "ml-embedded" or embed contains "<form" or embed contains "<iframe" %}{% assign heeft_embed = true %}{% endif %}
 <div class="newsletter{% if include.alleen_formulier %} newsletter--form-only{% endif %}{% if site.nieuwsbrief_cadeau %} newsletter--cadeau{% endif %}">
-  {% if site.nieuwsbrief_cadeau %}<img class="newsletter__vel" src="{{ '/assets/img/nieuwsbrief/fact-sheet-hsp.jpg' | relative_url }}" alt="Getekende fact sheet over hoogsensitiviteit door Jorieke de Jong" loading="lazy" width="537" height="760">{% endif %}
+  {% if site.nieuwsbrief_cadeau %}{% include cadeautjes.html %}{% endif %}
   <div class="newsletter__text">
     {% if include.alleen_formulier %}
     <h2 class="newsletter__title">Schrijf je <em>in</em></h2>
