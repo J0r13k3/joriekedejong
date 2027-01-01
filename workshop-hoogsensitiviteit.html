@@ -19,9 +19,10 @@ permalink: /workshops/hoogsensitiviteit/
         <p class="ws__haak">{{ w.haak }}</p>
         {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
         <p><strong>Psycho-educatie</strong> betekent: uitleg over hoe je hoofd, je gevoel en je lijf werken. Als je snapt wat er gebeurt, kun je er vaak rustiger mee omgaan.</p>
+        {% include workshop-kort.html w=w %}
         <div class="button-row">
           <a class="button" href="{{ aanvraag }}&amp;waar=inhuren">Vraag de workshop aan {% include icon.html name="pijl" %}</a>
-          <a class="link-more" href="#voor-wie">Voor wie {% include icon.html name="pijl" %}</a>
+          <a class="link-more" href="#praktisch">Alle prijzen {% include icon.html name="pijl" %}</a>
         </div>
       </div>
     </div>
