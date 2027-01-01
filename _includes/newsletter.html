@@ -14,7 +14,7 @@
     {% else %}
     <p class="eyebrow">Blijf geïnspireerd</p>
     <h2 class="newsletter__title">Nieuwsbrief HSP <em>&amp;</em> creativiteit</h2>
-    <p>Eén keer per maand creatieve HSP-inzichten, kleine opdrachten om thuis te doen en af en toe een verrassing uit het atelier.{% if site.nieuwsbrief_cadeau %} Als welkom krijg je de zelftest <strong>Hoe vol is jouw emmer?</strong> en mijn <strong>getekende fact sheet</strong> over hoogsensitiviteit.{% endif %}</p>
+    {% if include.kort %}<p>Eén rustige brief per maand.{% if site.nieuwsbrief_cadeau %} Als welkom krijg je een <strong>zelftest</strong> en mijn <strong>getekende fact sheet</strong>.{% endif %}</p>{% else %}<p>Eén keer per maand creatieve HSP-inzichten, kleine opdrachten om thuis te doen en af en toe een verrassing uit het atelier.{% if site.nieuwsbrief_cadeau %} Als welkom krijg je de zelftest <strong>Hoe vol is jouw emmer?</strong> en mijn <strong>getekende fact sheet</strong> over hoogsensitiviteit.{% endif %}</p>{% endif %}
     {% endif %}
   </div>
   <div class="newsletter__action">

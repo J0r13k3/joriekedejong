@@ -19,11 +19,6 @@ redirect_from:
       <div class="button-row">
         <a class="button" href="{{ '/contact/' | relative_url }}">Plan een gratis kennismaking {% include icon.html name="pijl" %}</a>
       </div>
-      <a class="hero__test" href="{{ '/hsp-test/' | relative_url }}">
-        <span class="round-icon">{% include icon.html name="potlood" %}</span>
-        <span><strong>Ben ik hoogsensitief?</strong> Doe de gratis HSP-test</span>
-        {% include icon.html name="pijl" class="hero__test-pijl" %}
-      </a>
     </div>
 
     <div class="hero__media">
@@ -34,44 +29,31 @@ redirect_from:
       {% include sparkle.html class="hero__spark hero__spark--1" %}
       {% include sparkle.html class="hero__spark hero__spark--2" %}
       {% include sparkle.html class="hero__spark hero__spark--3" %}
-      <a class="hero__place" href="{{ site.maps_url }}" target="_blank" rel="noopener" aria-label="Atelier InnerSpark in De Wilp op Google Maps"><span>Atelier InnerSpark</span> De Wilp {% include icon.html name="pin" %}<small>Groningen · Friesland · Drenthe</small><small class="hero__place-online">Online: waar je ook woont</small></a>
+      <a class="hero__place" href="{{ site.maps_url }}" target="_blank" rel="noopener" aria-label="Atelier InnerSpark in De Wilp op Google Maps"><span>Atelier InnerSpark</span> De Wilp {% include icon.html name="pin" %}<small class="hero__place-online">Of online</small></a>
     </div>
   </div>
 
-  <div class="container">
-    <ul class="facts">
-      <li><span class="round-icon">{% include icon.html name="chat" %}</span><strong>Gratis</strong><span>kennismaking</span></li>
-      <li><span class="round-icon round-icon--sage">{% include icon.html name="klok" %}</span><strong>50 min</strong><span>per sessie · € 90</span></li>
-      <li><span class="round-icon">{% include icon.html name="pin" %}</span><strong>4 plekken</strong><span>atelier, thuis, natuur, online</span></li>
-      <li><span class="round-icon round-icon--sage">{% include icon.html name="hart" %}</span><strong>Zelf HSP</strong><span>ik weet hoe het voelt</span></li>
-    </ul>
-  </div>
 </section>
 
-<!-- Herken je dit? (met de quote erboven) -->
+<!-- Herken je dit? -->
 <section class="section recognise">
-  <figure class="container mantra">
-    {% include sprig.html class="mantra__sprig" %}
-    <blockquote>Je bent niet te veel.<br><em>De wereld is soms gewoon wat te&nbsp;hard.</em></blockquote>
-    {% include sprig.html class="mantra__sprig mantra__sprig--flip" %}
-  </figure>
   <div class="container recognise__grid">
     <div class="recognise__text">
       <p class="eyebrow">Herken je dit?</p>
       <h2>Alles komt net iets <em>harder</em> binnen</h2>
-      <p>Herken je jezelf in een paar van deze punten, of in allemaal? Dan ben je hier op de goede plek.</p>
+      <p>Dan ben je hier op de goede plek.</p>
       <a class="link-more" href="{{ '/voor-wie/' | relative_url }}">Past mijn coaching bij jou? {% include icon.html name="pijl" %}</a>
     </div>
     <div class="recognise__card">
       {% include sparkle.html class="recognise__spark" %}
       <ul class="checklist">
-        {% for regel in site.data.herkenning limit:6 %}
+        {% for regel in site.data.herkenning limit:4 %}
           <li>{% include icon.html name="check" %}<span>{{ regel }}</span></li>
         {% endfor %}
       </ul>
       <div class="recognise__test">
         <a class="button" href="{{ '/hsp-test/' | relative_url }}">Doe de gratis HSP-test {% include icon.html name="pijl" %}</a>
-        <span>23 stellingen · ongeveer 5 minuten</span>
+        <span>Ongeveer 5 minuten</span>
       </div>
     </div>
   </div>
@@ -89,7 +71,7 @@ redirect_from:
         <a class="help-card help-card--{% cycle 'blush', 'sage', 'peach', 'mist' %}" href="{{ '/waar-ik-je-mee-help/' | relative_url }}#{{ h.titel | slugify }}">
           <span class="help-card__illu">{% include illu.html name=h.icoon %}</span>
           <h3>{{ h.titel }}</h3>
-          <p>{{ h.tekst }}</p>
+          <p>{{ h.kort }}</p>
           <span class="help-card__more">Lees meer <span class="help-card__arrow" aria-hidden="true">{% include icon.html name="pijl" %}</span></span>
         </a>
       {% endfor %}
@@ -102,7 +84,7 @@ redirect_from:
   <div class="container quote__inner">
     <figure class="quote__card">
       {% include sprig.html class="quote__sprig" %}
-      <blockquote>Sensitiviteit hoeft geen last te zijn. Het is een kracht die je mag leren inzetten.</blockquote>
+      <blockquote>Je bent niet te veel. De wereld is soms gewoon wat te&nbsp;hard.</blockquote>
       <figcaption>Jorieke</figcaption>
     </figure>
   </div>
@@ -121,25 +103,18 @@ redirect_from:
       <p class="eyebrow">Over mij</p>
       <h2>Hoi! Ik ben <em>Jorieke</em></h2>
       <p class="lead">Ik weet hoe het voelt om alles net iets harder binnen te krijgen.</p>
-      <p>Ik ben hoogsensitief, hoogbegaafd en heb ADD. Vanuit Atelier InnerSpark in De Wilp combineer ik mijn achtergrond als social worker met wat ik zelf heb geleerd. Bij mij hoef je niets uit te leggen of te verbloemen.</p>
-      <ul class="about__creds">
-        <li>{% include icon.html name="diploma" %}Bachelor of Social Work</li>
-        <li>{% include icon.html name="palet" %}Creatieve HSP-coach</li>
-        <li>{% include icon.html name="hart" %}Ervaringsdeskundige</li>
-        <li>{% include icon.html name="hart" %}Ruim 10 jaar ervaring als begeleider</li>
-      </ul>
+      <p>Ik ben zelf hoogsensitief, en social worker met ruim tien jaar ervaring in begeleiden. Bij mij hoef je niets uit te leggen of te verbloemen.</p>
       <a class="button button--ghost" href="{{ '/over-mij/' | relative_url }}">Lees mijn verhaal</a>
-      {% if site.instagram != "" %}<a class="about__insta" href="https://www.instagram.com/{{ site.instagram }}/" target="_blank" rel="noopener"><span class="round-icon">{% include icon.html name="instagram" %}</span><span><strong>Kijk mee op Instagram</strong> Mijn werk, mijn atelier en mijn verhaal: @{{ site.instagram }}</span>{% include icon.html name="pijl" %}</a>{% endif %}
+      {% if site.instagram != "" %}<p class="thuis-insta"><a class="link-more" href="https://www.instagram.com/{{ site.instagram }}/" target="_blank" rel="noopener">{% include icon.html name="instagram" %} Kijk mee op Instagram</a></p>{% endif %}
     </div>
   </div>
 </section>
 
-<section class="section section--tight" id="nieuwsbrief">
-  <div class="container">{% include newsletter.html id="home" %}</div>
-</section>
+{% include thuis-praktisch.html %}
 
-{% include regio.html %}
-{% include workshop-blok.html %}
+<section class="section section--tight" id="nieuwsbrief">
+  <div class="container">{% include newsletter.html id="home" kort=true %}</div>
+</section>
 
 <!-- Blog (verschijnt zodra er minstens 3 blogs zijn) -->
 {% if site.posts.size >= 3 %}
@@ -151,7 +126,6 @@ redirect_from:
         <h2>Van de blog</h2>
       </div>
       <div class="button-row">
-        <a class="link-more" href="{{ '/blog/begin-hier/' | relative_url }}">Begin hier {% include icon.html name="pijl" %}</a>
         <a class="link-more" href="{{ '/blog/' | relative_url }}">Alle blogs {% include icon.html name="pijl" %}</a>
       </div>
     </div>
