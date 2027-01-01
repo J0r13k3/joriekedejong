@@ -1,0 +1,131 @@
+---
+layout: default
+title: "Hoe vol is jouw emmer?"
+description: "Een korte zelftest over je energie: 18 stellingen, ongeveer 3 minuten. Welkomstcadeau bij de nieuwsbrief van Jorieke de Jong."
+permalink: /hoe-vol-is-jouw-emmer/
+# Welkomstcadeau: alleen te vinden via de welkomstmail, niet in het menu, de sitemap of Google
+sitemap: false
+---
+{% assign test = site.data.emmertest %}
+{% assign aantal = test.stellingen | size %}
+{% include page-hero.html kicker="Jouw welkomstcadeau" title="Hoe vol is jouw emmer?" intro="Een korte check van je energie. Zit er nog ruimte in, of is het tijd om eerst wat leeg te laten lopen?" %}
+
+<section class="section page-body">
+  <div class="container hsptest" data-hsptest data-grens="{{ test.grens }}" data-midden="{{ test.midden }}">
+
+    <!-- Start -->
+    <div class="hsptest__card hsptest__start" data-hsptest-start>
+      <p class="lead">Elke drukte, zorg en prikkel is een druppel. Zo kijk je hoe vol jouw emmer nu zit.</p>
+      <p>Denk bij elke stelling aan de afgelopen vier weken. Twijfel je? Kies wat als eerste in je opkomt. Er zijn geen goede of foute antwoorden.</p>
+      <ul class="hsptest__facts">
+        <li>{% include icon.html name="potlood" %}<span>{{ aantal }} stellingen, ja of nee</span></li>
+        <li>{% include icon.html name="klok" %}<span>Ongeveer 3 minuten</span></li>
+        <li>{% include icon.html name="hart" %}<span>Je antwoorden worden nergens opgeslagen of verstuurd</span></li>
+      </ul>
+      <button type="button" class="button" data-hsptest-begin hidden>Begin de test {% include icon.html name="pijl" %}</button>
+      <noscript><p class="hsptest__note">Tel hieronder hoe vaak je 'ja' antwoordt. Vanaf {{ test.midden }} keer 'ja' loopt je emmer vol, vanaf {{ test.grens }} keer is hij (bijna) overvol.</p></noscript>
+    </div>
+
+    <!-- Stellingen -->
+    <form class="hsptest__card hsptest__form" data-hsptest-form novalidate>
+      <div class="hsptest__progress" data-hsptest-progress hidden>
+        <div class="hsptest__progress-top">
+          <span data-hsptest-teller>Stelling 1 van {{ aantal }}</span>
+          <button type="button" class="hsptest__back" data-hsptest-vorige>&larr; Vorige</button>
+        </div>
+        <div class="hsptest__bar" role="progressbar" aria-label="Voortgang" aria-valuemin="0" aria-valuemax="{{ aantal }}" aria-valuenow="0"><span data-hsptest-balk></span></div>
+      </div>
+
+      {% for s in test.stellingen %}
+        <fieldset class="hsptest__q" data-hsptest-vraag>
+          <legend><span class="hsptest__num">Stelling {{ forloop.index }} van {{ aantal }}</span><span class="hsptest__text">{{ s }}</span></legend>
+          <div class="hsptest__choices">
+            <label class="hsptest__choice"><input type="radio" name="s{{ forloop.index }}" value="ja"><span>Ja</span></label>
+            <label class="hsptest__choice"><input type="radio" name="s{{ forloop.index }}" value="nee"><span>Nee</span></label>
+          </div>
+        </fieldset>
+      {% endfor %}
+    </form>
+
+    <!-- Uitslag -->
+    <div class="hsptest__card hsptest__result" data-hsptest-uitslag hidden tabindex="-1">
+      <p class="eyebrow">Jouw emmer nu</p>
+      <div class="emmer">
+        <svg class="emmer__beeld" viewBox="0 0 160 170" aria-hidden="true">
+          <defs><clipPath id="emmer-vorm"><path d="M24 50 L136 50 L121 156 Q120 163 112 163 L48 163 Q40 163 39 156 Z"/></clipPath></defs>
+          <path class="emmer__hengsel" d="M26 50 C30 -8 130 -8 134 50"/>
+          <path class="emmer__wand" d="M24 50 L136 50 L121 156 Q120 163 112 163 L48 163 Q40 163 39 156 Z"/>
+          <g clip-path="url(#emmer-vorm)"><path class="emmer__water" d="M0 54 Q20 47 40 54 T80 54 T120 54 T160 54 L160 176 L0 176 Z"/></g>
+          <path class="emmer__rand" d="M20 50 L140 50"/>
+        </svg>
+        <p class="hsptest__score"><strong data-hsptest-score>0</strong> <span>van de {{ aantal }} keer 'ja'</span></p>
+      </div>
+
+      <div data-hsptest-band="laag" hidden>
+        <h2>Er zit nog <em>ruimte</em> in je emmer</h2>
+        <p>Je herkent weinig van de stellingen. Je lijkt op dit moment genoeg op te laden. Fijn! Kijk wel even of er één ja bij zat die je echt dwarszit. Ook één druppel kan zwaar zijn.</p>
+        <h3>Zo houd je ruimte</h3>
+        <ul>
+          <li>Schrijf op waar jij van oplaadt, en zet één ding daarvan deze week in je agenda.</li>
+          <li>Laat na een drukke dag een uur leeg.</li>
+          <li>Doe deze test over een paar maanden nog eens.</li>
+        </ul>
+      </div>
+      <div data-hsptest-band="midden" hidden>
+        <h2>Je emmer <em>loopt vol</em></h2>
+        <p>Je herkent best wat signalen. Het kan zijn dat er meer energie uitgaat dan er binnenkomt. Dat is geen falen, maar een seintje van je lijf. Juist nu kun je met kleine stappen veel doen.</p>
+        <h3>Een klein begin</h3>
+        <ul>
+          <li>Kies één ding dat deze week niet hoeft, en schrap het.</li>
+          <li>Neem drie keer per dag vijf minuten zonder scherm en zonder taak.</li>
+          <li>Vertel één iemand die je vertrouwt hoe het echt met je gaat.</li>
+        </ul>
+        <p>Houden de klachten aan, of maak je je zorgen? Praat dan met je huisarts.</p>
+      </div>
+      <div data-hsptest-band="hoog" hidden>
+        <h2>Je emmer is <em>(bijna) overvol</em></h2>
+        <p>Je herkent veel van de stellingen. Dat is zwaar, en het is goed dat je er even bij stilstaat. Deze signalen kunnen passen bij overspannen zijn of een burn-out, maar ook bij iets anders. Dat kan een test niet zeggen.</p>
+        <h3>Wat ik je gun</h3>
+        <ul>
+          <li><strong>Maak een afspraak met je huisarts.</strong> Samen kijken jullie wat er speelt en wat je nodig hebt. Werk je? Dan kan de bedrijfsarts ook meedenken.</li>
+          <li>Haal vandaag één ding van je lijst. Niet verplaatsen, maar weghalen.</li>
+          <li>Blijf er niet alleen mee rondlopen. Vertel het aan iemand die je vertrouwt.</li>
+        </ul>
+      </div>
+
+      <details class="hsptest__herkend" data-hsptest-herkend-box>
+        <summary>Waar je 'ja' op zei (<span data-hsptest-herkend-aantal>0</span>)</summary>
+        <ul data-hsptest-herkend></ul>
+      </details>
+
+      <div class="hsptest__next">
+        <div data-hsptest-band="laag" hidden><h3>Nieuwsgierig naar jezelf?</h3><p>Ook als het goed gaat, kan coaching fijn zijn. Je leert je grenzen kennen vóórdat je eroverheen gaat.</p></div>
+        <div data-hsptest-band="midden" hidden><h3>Samen kijken wat er leeg mag lopen?</h3><p>In een gratis kennismaking kijken we wat jouw emmer vult en wat hem weer leger maakt. In gesprek, en met creatieve werkvormen.</p></div>
+        <div data-hsptest-band="hoog" hidden><h3>En ik?</h3><p>Coaching vervangt je huisarts niet. Wil je daarnaast iemand die rustig met je meekijkt? Dan denk ik graag met je mee over wat nu past.</p></div>
+        <div class="button-row">
+          <a class="button button--olive" href="{{ '/contact/' | relative_url }}">Plan een gratis kennismaking {% include icon.html name="pijl" %}</a>
+          <button type="button" class="button button--ghost" data-hsptest-opnieuw>Doe de test opnieuw</button>
+        </div>
+      </div>
+
+      <div class="hsptest__more">
+        <h3>Rustig verder lezen</h3>
+        {% for band in test.blogs %}
+        <ul class="hsptest__blogs" data-hsptest-band="{{ band[0] }}" hidden>
+          {% for b in band[1] %}{% assign p = site.posts | where: "url", b.url | first %}{% if p %}
+          <li><a class="hsptest__blog" href="{{ p.url | relative_url }}">
+            {% if p.image %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy" width="96" height="96">{% endif %}
+            <span><strong>{{ p.title }}</strong><small>{{ b.waarom }}</small></span>
+          </a></li>
+          {% endif %}{% endfor %}
+        </ul>
+        {% endfor %}
+      </div>
+
+      <p class="hsptest__note">Deze test is bedoeld om even stil te staan bij je energie. Het is geen diagnose en geen wetenschappelijke test. Heb je pijn of druk op je borst, ben je benauwd of zijn je klachten nieuw of hevig? Wacht dan niet en bel je huisarts, of 112 bij spoed.</p>
+    </div>
+
+  </div>
+</section>
+
+<script src="{{ '/assets/js/hsp-test.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

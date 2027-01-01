@@ -1821,3 +1821,32 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .ws-kort__punten { list-style: none; margin: 0 0 .9rem; padding: 0; display: grid; gap: .35rem; font-size: .95rem; }
 .ws-kort__punten li { position: relative; margin: 0; padding-left: 1.6rem; }
 .ws-kort__punten li::before { content: ""; position: absolute; left: .3rem; top: .32em; width: .36em; height: .72em; border: solid var(--terra-dark); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+
+/* ---------- Fact sheet als welkomstcadeau bij de nieuwsbrief ---------- */
+.newsletter__vel { width: 150px; height: auto; transform: rotate(-4deg); border: 6px solid #fff; box-shadow: 0 14px 28px -14px rgba(70, 45, 35, .45); }
+.newsletter--cadeau, .newsletter--form-only.newsletter--cadeau { grid-template-columns: auto 1.1fr 1fr; }
+.newsletter--form-only.newsletter--cadeau .newsletter__title { margin-bottom: .6rem; }
+.hsptest__cadeau { display: flex; gap: 2rem; align-items: center; margin-bottom: 1.2rem; }
+.hsptest__cadeau .newsletter__vel { flex: none; margin-left: .6rem; }
+@media (max-width: 1000px) {
+  .newsletter--cadeau, .newsletter--form-only.newsletter--cadeau { grid-template-columns: auto 1fr; }
+  .newsletter--cadeau .newsletter__action { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .newsletter--cadeau, .newsletter--form-only.newsletter--cadeau { grid-template-columns: 1fr; }
+  .newsletter__vel { width: 130px; margin: 0 auto; }
+  .hsptest__cadeau { flex-direction: column; gap: 1.4rem; }
+  .hsptest__cadeau .newsletter__vel { margin: .6rem auto 0; }
+}
+
+/* ---------- Zelftest "Hoe vol is jouw emmer?" ---------- */
+.emmer { display: flex; align-items: center; gap: 1.8rem; margin: .4rem 0 1.8rem; flex-wrap: wrap; }
+.emmer .hsptest__score { margin: 0; }
+.emmer__beeld { width: 130px; height: auto; flex: none; }
+.emmer__wand { fill: var(--cream); stroke: var(--terra); stroke-width: 4; stroke-linejoin: round; }
+.emmer__hengsel { fill: none; stroke: var(--terra); stroke-width: 4; stroke-linecap: round; }
+.emmer__rand { stroke: var(--terra); stroke-width: 8; stroke-linecap: round; }
+.emmer__water { fill: var(--rose); transform: translateY(calc((1 - var(--vol, 0)) * 112px)); transition: transform 1s cubic-bezier(.2,.8,.2,1); }
+.hsptest__result [data-hsptest-band] h3 { font-size: 1.6rem; margin-top: 1.6rem; }
+.hsptest__result .hsptest__next [data-hsptest-band] h3 { font-size: 1.8rem; margin-top: 0; }
+@media (prefers-reduced-motion: reduce) { .emmer__water { transition: none; } }

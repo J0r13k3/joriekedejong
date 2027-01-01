@@ -1,0 +1,41 @@
+# Zelftest "Hoe vol is jouw emmer?" (pagina /hoe-vol-is-jouw-emmer/), welkomstcadeau bij de nieuwsbrief.
+# Eigen stellingen, geen medisch of wetenschappelijk meetinstrument. Vanaf 'midden' loopt de emmer vol, vanaf 'grens' is hij (bijna) overvol.
+grens: 10
+midden: 5
+
+stellingen:
+  - Ik word moe wakker, ook na een hele nacht in bed.
+  - Mijn hoofd gaat juist aan zodra ik wil slapen.
+  - Mijn schouders, nek of kaken staan vaak strak.
+  - Ik heb vaker hoofdpijn of last van mijn buik dan ik gewend ben.
+  - Mijn lijf voelt gejaagd, ook als ik stilzit.
+  - Na een gewone dag heb ik nergens meer energie voor.
+  - Ik pieker over dingen die ik eerder makkelijk losliet.
+  - Ik schiet sneller vol of word sneller boos dan ik van mezelf ken.
+  - Ik lees iets en weet daarna niet meer wat er stond.
+  - Kleine dingen voelen als een berg.
+  - Geluid, licht of drukte is me eerder te veel dan anders.
+  - Ik geniet minder van dingen die ik normaal fijn vind.
+  - Ik zeg afspraken af omdat ik er niet tegenop kan.
+  - Ik doe mijn dag op de automatische piloot.
+  - Ik sla pauzes over, omdat er nog zo veel moet.
+  - Ik zeg ja, terwijl alles in mij nee roept.
+  - Ik kom niet meer toe aan iets maken, bewegen of gewoon niksen.
+  - Ook na een vrij weekend voel ik me niet opgeladen.
+
+blogs:
+  hoog:
+    - url: /blogs/blog/opgebrand-als-hsp-eerlijk-over-overprikkeling-en-herstel/
+      waarom: Mijn eerlijke verhaal over opgebrand zijn en weer opkrabbelen.
+    - url: /blogs/blog/hsp-en-een-overprikkeld-zenuwstelsel-zo-kom-je-weer-tot-rust/
+      waarom: Wat er in je lijf gebeurt als het te veel wordt, en wat dan helpt.
+  midden:
+    - url: /blogs/blog/je-lichaam-als-kompas-hoogsensitief-leren-luisteren-naar-je-emoties/
+      waarom: Leer de seintjes van je lijf eerder opmerken.
+    - url: /blogs/blog/people-pleasing-en-hoogsensitiviteit-mijn-zoektocht-naar-balans/
+      waarom: Voor als je vaker 'ja' zegt dan goed voor je is.
+  laag:
+    - url: /blogs/blog/de-kracht-van-creativiteit-uitlaatklep/
+      waarom: Zo houd je met iets kleins en creatiefs ruimte in je emmer.
+    - url: /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
+      waarom: Over druppels in je emmer die eigenlijk niet van jou zijn.

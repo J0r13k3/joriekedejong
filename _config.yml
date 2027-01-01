@@ -55,6 +55,7 @@ formsubmit: true
 # Geen embedcode? Vul dan bij mailerlite_formulier_url de link naar je MailerLite-formulierpagina in;
 # de site toont dan een knop daarnaartoe.
 mailerlite_formulier_url: ""
+nieuwsbrief_cadeau: true   # false = de fact sheet als welkomstcadeau niet noemen op de site
 
 # Menu
 navigation:
@@ -131,6 +132,7 @@ exclude:
   - README.md
   - flyer
   - instagram
+  - nieuwsbrief-mail
   - schermafbeeldingen
   - joriekedejong
   - Gemfile

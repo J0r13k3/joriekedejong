@@ -1,8 +1,9 @@
-// HSP-test: één stelling tegelijk, uitslag op het eigen apparaat (er wordt niets opgeslagen of verstuurd)
+// HSP-test en emmertest: één stelling tegelijk, uitslag op het eigen apparaat (er wordt niets opgeslagen of verstuurd)
 (() => {
   const test = document.querySelector('[data-hsptest]');
   if (!test) return;
   const grens = Number(test.dataset.grens) || 14;
+  const middenGrens = Number(test.dataset.midden) || Math.round(grens * 0.55);
   const start = test.querySelector('[data-hsptest-start]');
   const begin = test.querySelector('[data-hsptest-begin]');
   const form = test.querySelector('[data-hsptest-form]');
@@ -41,8 +42,10 @@
     form.hidden = true;
     uitslag.hidden = false;
     uitslag.querySelector('[data-hsptest-score]').textContent = score;
-    uitslag.querySelector('[data-hsptest-dot]').style.left = `${(score / totaal) * 100}%`;
-    const band = score >= grens ? 'hoog' : score >= Math.round(grens * 0.55) ? 'midden' : 'laag';
+    const stip = uitslag.querySelector('[data-hsptest-dot]');
+    if (stip) stip.style.left = `${(score / totaal) * 100}%`;
+    uitslag.style.setProperty('--vol', score / totaal);
+    const band = score >= grens ? 'hoog' : score >= middenGrens ? 'midden' : 'laag';
     uitslag.querySelectorAll('[data-hsptest-band]').forEach((b) => { b.hidden = b.dataset.hsptestBand !== band; });
 
     const lijst = uitslag.querySelector('[data-hsptest-herkend]');
