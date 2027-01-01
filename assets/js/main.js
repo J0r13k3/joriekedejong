@@ -106,38 +106,20 @@ if (toggle) {
   if (zoek) laadTekst().then(toon); else toon();
 })();
 
-// Contactformulier: keuze "Wie ben je?", controleren en versturen
+// Contactformulier: controleren en versturen
 (() => {
   const form = document.getElementById('contactformulier');
   if (!form) return;
-  const topic = form.querySelector('#cf-topic');
+  const topic = form.querySelector('input[name="onderwerp"]');
   const msg = form.querySelector('#cf-msg');
-  const orgField = form.querySelector('.cf-field--org');
   const error = form.querySelector('.cf-error');
   const submit = form.querySelector('.cf-submit');
 
-  const kiesOnderwerp = (tekst) => {
-    const optie = [...topic.options].find((o) => o.value === tekst || o.textContent === tekst);
-    if (optie) optie.selected = true;
-  };
-  const kiesWie = (radio) => {
-    kiesOnderwerp(radio.dataset.onderwerp);
-    msg.placeholder = radio.dataset.tekst || '';
-    orgField.hidden = !('organisatie' in radio.dataset);
-  };
-  form.querySelectorAll('input[name="wie"]').forEach((r) => r.addEventListener('change', () => kiesWie(r)));
-  const gekozen = form.querySelector('input[name="wie"]:checked');
-  if (gekozen) kiesWie(gekozen);
-
-  // Onderwerp vooraf kiezen via /contact/?onderwerp=startpakket
-  const vooraf = new URLSearchParams(location.search).get('onderwerp');
-  if (vooraf) {
-    const optie = topic.querySelector(`option[data-onderwerp="${vooraf}"]`);
-    if (optie) {
-      optie.selected = true;
-      const anders = form.querySelector('input[name="wie"][data-id="anders"]');
-      if (anders && vooraf === 'startpakket') { anders.checked = true; msg.placeholder = 'Wil je het startpakket ophalen of laten opsturen? Dan hoor je van mij hoe je kunt betalen.'; }
-    }
+  // Startpakket bestellen via /contact/?onderwerp=startpakket
+  if (new URLSearchParams(location.search).get('onderwerp') === 'startpakket') {
+    topic.value = 'Startpakket bestellen';
+    msg.value = 'Ik wil graag het startpakket bestellen.';
+    msg.placeholder = 'Wil je het startpakket ophalen of laten opsturen?';
   }
 
   const toonFout = (tekst, veld) => {
@@ -150,11 +132,9 @@ if (toggle) {
   const controleer = () => {
     const naam = form.querySelector('#cf-name');
     const mail = form.querySelector('#cf-email');
-    const akkoord = form.querySelector('input[name="toestemming"]');
     if (!naam.value.trim()) return toonFout('Vul je naam in.', naam), false;
     if (!mail.value.trim() || !mail.checkValidity()) return toonFout('Vul een geldig e-mailadres in, zodat ik je kan antwoorden.', mail), false;
     if (!msg.value.trim()) return toonFout('Schrijf een kort bericht. Een paar zinnen is genoeg.', msg), false;
-    if (!akkoord.checked) return toonFout('Vink aan dat ik je gegevens mag gebruiken om te reageren.', akkoord), false;
     return true;
   };
 
@@ -166,15 +146,11 @@ if (toggle) {
 
     if ('mailto' in form.dataset) {
       const regels = [
-        `Wie: ${data.get('wie')}`,
         `Naam: ${data.get('naam')}`,
         `E-mail: ${data.get('email')}`,
-        data.get('telefoon') ? `Telefoon: ${data.get('telefoon')}` : '',
-        data.get('organisatie') && !orgField.hidden ? `Organisatie: ${data.get('organisatie')}` : '',
-        `Contact via: ${data.get('voorkeur')}`,
         '',
         data.get('bericht'),
-      ].filter((r, i) => r !== '' || i === 6);
+      ];
       const onderwerp = `${data.get('onderwerp')} - ${data.get('naam')}`;
       location.href = `mailto:${form.dataset.mailto}?subject=${encodeURIComponent(onderwerp)}&body=${encodeURIComponent(regels.join('\n'))}`;
       form.querySelector('.cf-mailnote').hidden = false;
@@ -184,7 +160,6 @@ if (toggle) {
     submit.disabled = true;
     submit.classList.add('is-busy');
     try {
-      if (orgField.hidden) data.delete('organisatie');
       data.set('_subject', `${data.get('onderwerp')} - ${data.get('naam')}`);
       // Antwoordadres instellen, zodat je in je mailprogramma direct op "beantwoorden" kunt drukken
       if ('formsubmit' in form.dataset) data.set('_replyto', data.get('email'));
