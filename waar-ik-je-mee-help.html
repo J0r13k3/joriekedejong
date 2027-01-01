@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Waar ik je mee help als HSP-coach"
+seo_titel: "Hulp bij overprikkeling, grenzen en emoties als HSP"
 description: "Herstellen van overprikkeling, grenzen stellen, jezelf (her)kennen en emoties een plek geven: zo help ik je als creatief HSP-coach, met voorbeelden."
 permalink: /waar-ik-je-mee-help/
 # Oude adressen die hierheen doorverwijzen
@@ -18,6 +19,7 @@ redirect_from:
           <h2>{{ h.titel }}</h2>
           <p>{{ h.tekst }}</p>
           {% if h.voorbeeld %}<p class="hulp__voorbeeld"><span>Bijvoorbeeld</span>{{ h.voorbeeld | capitalize }}</p>{% endif %}
+          {% if h.blogs %}<ul class="hulp__blogs">{% for b in h.blogs %}{% assign post = site.posts | where_exp: "p", "p.path contains b" | first %}{% if post %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}
           {% if h.woord %}<a class="link-more" href="{{ '/blog/' | relative_url }}?woord={{ h.woord | slugify }}">Lees blogs over {{ h.woord }} {% include icon.html name="pijl" %}</a>{% endif %}
         </div>
       </article>

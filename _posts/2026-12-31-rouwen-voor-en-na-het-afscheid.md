@@ -1,7 +1,7 @@
 ---
 title: "Rouwen vóór en na het afscheid: wat niemand je vertelt"
 seo_titel: "Rouwen vóór en na het afscheid als HSP"
-description: "Mijn schoonvader werd ziek en overleed. Als hoogsensitief mens rouwde ik al vóór het afscheid, en daarna opnieuw. Mijn eerlijke verhaal, met zelfzorg en yin yoga."
+description: "Als HSP rouwde ik al vóór het afscheid van mijn schoonvader, en daarna opnieuw. Mijn eerlijke verhaal, met zelfzorg, een altaar en yin yoga."
 categorie: "Mijn verhaal"
 woorden: ["rouw", "emoties", "zelfcompassie", "zelfzorg", "yoga", "lichaam"]
 date: 2026-12-31T10:00:00+01:00

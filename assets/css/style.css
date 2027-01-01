@@ -1801,3 +1801,10 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
   .ws-keuze--drie .round-icon { grid-row: 1 / span 2; }
   .ws-keuze--drie .ws-keuze__meer { grid-column: 2; margin: 0; }
 }
+
+/* Homepage: HSP-coaching per provincie */
+.regio__verder { max-width: 680px; margin: 1.8rem auto 0; text-align: center; }
+/* Waar ik je mee help: twee blogs per thema */
+.hulp__blogs { margin: 0 0 1rem; padding-left: 1.2rem; }
+.hulp__blogs li { margin-bottom: .35rem; }
+.hulp__blogs li::marker { color: var(--terra-dark); }

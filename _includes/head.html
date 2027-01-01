@@ -25,7 +25,8 @@
    "address":{"@type":"PostalAddress","addressLocality":"De Wilp","addressRegion":"Groningen","addressCountry":"NL"},
    "areaServed":[{"@type":"AdministrativeArea","name":"Groningen"},{"@type":"AdministrativeArea","name":"Friesland"},{"@type":"AdministrativeArea","name":"Drenthe"},{"@type":"Country","name":"Nederland"}],
    "founder":{"@type":"Person","@id":"{{ site.url }}/over-mij/#jorieke","name":"Jorieke de Jong"},
-   "sameAs":["{{ site.art_url }}"{% if site.instagram != "" %},"https://www.instagram.com/{{ site.instagram }}/"{% endif %}],
+   "sameAs":["{{ site.art_url }}"{% if site.instagram != "" %},"https://www.instagram.com/{{ site.instagram }}/"{% endif %}{% if site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}],
+   "vatID":{{ site.btw_id | jsonify }},
    "hasOfferCatalog":{"@type":"OfferCatalog","name":"Creatieve HSP-coaching","itemListElement":[
      {"@type":"Offer","name":"Gratis kennismakingsgesprek","price":"0","priceCurrency":"EUR"},
      {"@type":"Offer","name":"Losse coachsessie van 50 minuten","price":"90","priceCurrency":"EUR"}{% for pk in site.data.pakketten %},
