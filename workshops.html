@@ -66,7 +66,7 @@ permalink: /workshops/
         {% if w.extra %}<p class="ws__extra">{% include icon.html name="cadeau" %}<span>{{ w.extra }}</span></p>{% endif %}
         <p class="ws__haak">{{ w.haak }}</p>
         {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
-        <ul class="ws__feiten"><li>{% include icon.html name="check" %}<span><strong>Voor:</strong> {{ w.leeftijd }}</span></li><li>{% include icon.html name="huis" %}<span><strong>Samen, 2 tot 4 personen:</strong> {{ w.prijs }} per persoon</span></li>{% for f in ws.kort %}<li>{% include icon.html name=f.icoon %}<span><strong>{{ f.label }}:</strong> {% if f.contact %}<a href="{{ '/contact/' | relative_url }}">{{ f.tekst }}</a>{% elsif f.locatie and w.prijs_locatie %}{{ w.prijs_locatie }} per persoon{% else %}{{ f.tekst }}{% endif %}</span></li>{% endfor %}</ul>
+        {% include workshop-kort.html w=w %}
         <div class="button-row">
           <a class="button" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
           <a class="link-more" href="#praktisch">Alle prijzen {% include icon.html name="pijl" %}</a>
