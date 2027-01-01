@@ -62,35 +62,47 @@ sitemap: false
       </div>
 
       <div data-hsptest-band="laag" hidden>
-        <h2>Er zit nog <em>ruimte</em> in je emmer</h2>
-        <p>Je herkent weinig van de stellingen. Je lijkt op dit moment genoeg op te laden. Fijn! Kijk wel even of er één ja bij zat die je echt dwarszit. Ook één druppel kan zwaar zijn.</p>
-        <h3>Zo houd je ruimte</h3>
-        <ul>
-          <li>Schrijf op waar jij van oplaadt, en zet één ding daarvan deze week in je agenda.</li>
-          <li>Laat na een drukke dag een uur leeg.</li>
-          <li>Doe deze test over een paar maanden nog eens.</li>
-        </ul>
+        <h2>Er is nog <em>ruimte</em> in je emmer</h2>
+        <p>Wat fijn. Er komt vast van alles in, maar er loopt ook weer genoeg uit. Je slaapt, je lacht, je laat dingen los. Dat gaat niet vanzelf, dus geef jezelf gerust een schouderklopje.</p>
+        <p>Zat er één ja bij die je echt dwarszit? Neem die serieus. Ook één druppel kan zwaar zijn.</p>
       </div>
       <div data-hsptest-band="midden" hidden>
         <h2>Je emmer <em>loopt vol</em></h2>
-        <p>Je herkent best wat signalen. Het kan zijn dat er meer energie uitgaat dan er binnenkomt. Dat is geen falen, maar een seintje van je lijf. Juist nu kun je met kleine stappen veel doen.</p>
-        <h3>Een klein begin</h3>
-        <ul>
-          <li>Kies één ding dat deze week niet hoeft, en schrap het.</li>
-          <li>Neem drie keer per dag vijf minuten zonder scherm en zonder taak.</li>
-          <li>Vertel één iemand die je vertrouwt hoe het echt met je gaat.</li>
-        </ul>
-        <p>Houden de klachten aan, of maak je je zorgen? Praat dan met je huisarts.</p>
+        <p>Je doet het allemaal nog wel. Alleen kost het meer dan eerst. Je bent wat korter af, slaapt wat lichter, en de dingen die je blij maken, schuiven steeds een week op.</p>
+        <p>Dat is geen falen. Het is een seintje. En je hebt het op tijd gezien: juist nu maken kleine dingen veel verschil. Houden je klachten aan of maak je je zorgen? Praat dan met je huisarts.</p>
       </div>
       <div data-hsptest-band="hoog" hidden>
-        <h2>Je emmer is <em>(bijna) overvol</em></h2>
-        <p>Je herkent veel van de stellingen. Dat is zwaar, en het is goed dat je er even bij stilstaat. Deze signalen kunnen passen bij overspannen zijn of een burn-out, maar ook bij iets anders. Dat kan een test niet zeggen.</p>
-        <h3>Wat ik je gun</h3>
-        <ul>
-          <li><strong>Maak een afspraak met je huisarts.</strong> Samen kijken jullie wat er speelt en wat je nodig hebt. Werk je? Dan kan de bedrijfsarts ook meedenken.</li>
-          <li>Haal vandaag één ding van je lijst. Niet verplaatsen, maar weghalen.</li>
-          <li>Blijf er niet alleen mee rondlopen. Vertel het aan iemand die je vertrouwt.</li>
-        </ul>
+        <h2>Je emmer zit <em>(bijna) tot de rand</em></h2>
+        <p>Je hebt al een tijd veel gedragen. Misschien zo lang, dat je bent vergeten hoe licht voelt. Dan is een kleine druppel genoeg, een mailtje, een vraag, een omgevallen beker, en je loopt over. Dat ligt niet aan jou.</p>
+        <p>Deze signalen kunnen passen bij overspannen zijn of een burn-out, maar ook bij iets anders. Een test kan dat niet zien. <strong>Maak daarom een afspraak met je huisarts.</strong> Werk je? Dan kan de bedrijfsarts ook meedenken. En vertel vandaag aan één iemand die je vertrouwt hoe het echt gaat.</p>
+      </div>
+      <div class="uitslag__themas" data-hsptest-themas hidden>
+        <p class="eyebrow">Wat bij jou opvalt</p>
+        {% for t in test.themas %}
+        <div data-hsptest-thema="{{ t.stellingen }}" hidden><h3>{{ t.titel }}</h3><p>{{ t.tekst }}</p></div>
+        {% endfor %}
+      </div>
+
+      <div data-hsptest-band="laag" hidden>
+        <div class="uitslag__doe">
+          <p class="eyebrow">Probeer dit eens</p>
+          <h3>Teken je kraantje</h3>
+          <p>Teken een emmer met onderaan een kraantje. Schrijf bij het kraantje alles waardoor jouw emmer leegloopt: wandelen, zingen, een middag niksen. Hang het op de koelkast. Dan weet je waar het zit als het drukker wordt.</p>
+        </div>
+      </div>
+      <div data-hsptest-band="midden" hidden>
+        <div class="uitslag__doe">
+          <p class="eyebrow">Probeer dit eens</p>
+          <h3>Teken je eigen emmer</h3>
+          <p>Teken een emmer en geef elke druppel een naam. Werk, de was, dat ene gesprek. Omcirkel de druppels die van een ander zijn. Kies er één die er deze week uit mag, en laat hem ook echt los.</p>
+        </div>
+      </div>
+      <div data-hsptest-band="hoog" hidden>
+        <div class="uitslag__doe">
+          <p class="eyebrow">Probeer dit eens</p>
+          <h3>Nu even niets</h3>
+          <p>Je hoeft niets te tekenen en niets te kunnen. Leg een hand op je buik en adem vijf keer langzaam uit. Kies dan één ding van vandaag dat niet doorgaat. Niet verschuiven. Weg ermee.</p>
+        </div>
       </div>
 
       <details class="hsptest__herkend" data-hsptest-herkend-box>
@@ -99,9 +111,9 @@ sitemap: false
       </details>
 
       <div class="hsptest__next">
-        <div data-hsptest-band="laag" hidden><h3>Nieuwsgierig naar jezelf?</h3><p>Ook als het goed gaat, kan coaching fijn zijn. Je leert je grenzen kennen vóórdat je eroverheen gaat.</p></div>
-        <div data-hsptest-band="midden" hidden><h3>Samen kijken wat er leeg mag lopen?</h3><p>In een gratis kennismaking kijken we wat jouw emmer vult en wat hem weer leger maakt. In gesprek, en met creatieve werkvormen.</p></div>
-        <div data-hsptest-band="hoog" hidden><h3>En ik?</h3><p>Coaching vervangt je huisarts niet. Wil je daarnaast iemand die rustig met je meekijkt? Dan denk ik graag met je mee over wat nu past.</p></div>
+        <div data-hsptest-band="laag" hidden><h3>Houd het kraantje open</h3><p>In mijn coaching leer je voelen waar je grens ligt, vóórdat je eroverheen bent. Met gesprekken, en met <a href="{{ '/werkwijze/#werkvormen' | relative_url }}">creatieve opdrachten</a> die je daarna ook thuis kunt doen.</p></div>
+        <div data-hsptest-band="midden" hidden><h3>Zullen we samen kijken wat eruit mag?</h3><p>In mijn coaching leggen we jouw emmer letterlijk op tafel. Wat zit erin, wat is eigenlijk niet van jou, en waar zit je kraantje? We praten, tekenen en plakken, in jouw tempo.</p><p>Je hoeft niet te wachten tot het echt niet meer gaat. Kijk eens <a href="{{ '/waar-ik-je-mee-help/' | relative_url }}">waar ik je mee help</a>.</p></div>
+        <div data-hsptest-band="hoog" hidden><h3>Eerst rust, dan de rest</h3><p>Coaching vervangt je huisarts niet. Wat ik wel kan, is rustig met je meekijken, ernaast of erna. Zonder haast en zonder dat je iets moet presteren. Lukt praten even niet? Dan beginnen we met kleur op papier.</p><p>Je mag me ook gewoon een kort berichtje sturen. Eén zin is genoeg.</p></div>
         <div class="button-row">
           <a class="button button--olive" href="{{ '/contact/' | relative_url }}">Plan een gratis kennismaking {% include icon.html name="pijl" %}</a>
           <button type="button" class="button button--ghost" data-hsptest-opnieuw>Doe de test opnieuw</button>

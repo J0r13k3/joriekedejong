@@ -1850,3 +1850,11 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .hsptest__result [data-hsptest-band] h3 { font-size: 1.6rem; margin-top: 1.6rem; }
 .hsptest__result .hsptest__next [data-hsptest-band] h3 { font-size: 1.8rem; margin-top: 0; }
 @media (prefers-reduced-motion: reduce) { .emmer__water { transition: none; } }
+
+/* ---------- Uitslag van de zelftesten ---------- */
+.uitslag__themas { margin: 2rem 0 0; padding-left: 1.4rem; border-left: 3px solid var(--rose); }
+.uitslag__themas h3, .hsptest__result .uitslag__doe h3 { font-size: 1.7rem; margin: 0 0 .4rem; }
+.uitslag__themas p:last-child, .uitslag__doe p:last-child { margin-bottom: 0; }
+.uitslag__themas > div + div { margin-top: 1.2rem; }
+.uitslag__doe { margin: 2rem 0 0; padding: clamp(1.4rem, 3vw, 2rem); border-radius: var(--radius); background: var(--blush); }
+.uitslag__weetje { margin: 1.8rem 0 0; font-size: .92rem; color: var(--ink-soft); }

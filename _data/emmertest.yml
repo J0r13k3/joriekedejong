@@ -39,3 +39,16 @@ blogs:
       waarom: Zo houd je met iets kleins en creatiefs ruimte in je emmer.
     - url: /blogs/blog/emoties-overnemen-van-anderen-als-hsp-herken-je-dit/
       waarom: Over druppels in je emmer die eigenlijk niet van jou zijn.
+
+# "Wat bij jou opvalt": het thema met de meeste keren 'ja' komt bij de uitslag in beeld.
+# 'stellingen' zijn de nummers van de stellingen hierboven (de eerste is 1).
+themas:
+  - titel: Je lijf trekt aan de bel
+    stellingen: "1,2,3,4,5,6"
+    tekst: Je lijf merkt het vaak eerder dan je hoofd. Ga vandaag eens vijf minuten liggen, met een hand op de plek die het strakst voelt. Je hoeft niets op te lossen. Alleen even laten weten dat je het gehoord hebt.
+  - titel: Je hoofd en je gevoel zitten vol
+    stellingen: "7,8,9,10,11,12"
+    tekst: Alles wat rondmaalt, neemt ruimte in. Zet het op papier, kriskras door elkaar, met woorden, krassen en pijlen. Het hoeft niet netjes. Wat op papier staat, hoef je even niet te onthouden.
+  - titel: Je dagen lopen over
+    stellingen: "13,14,15,16,17,18"
+    tekst: Er gaat veel uit en er komt weinig in. Zoek één klein gaatje in je dag dat van jou is. Tien minuten met je thee naar buiten telt ook. Zet het in je agenda, als een echte afspraak.

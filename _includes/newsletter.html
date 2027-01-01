@@ -5,14 +5,16 @@
 {% capture embed %}{% include mailerlite-embed.html %}{% endcapture %}
 {% assign heeft_embed = false %}
 {% if embed contains "ml-embedded" or embed contains "<form" or embed contains "<iframe" %}{% assign heeft_embed = true %}{% endif %}
-<div class="newsletter{% if include.alleen_formulier %} newsletter--form-only{% endif %}">
+<div class="newsletter{% if include.alleen_formulier %} newsletter--form-only{% endif %}{% if site.nieuwsbrief_cadeau %} newsletter--cadeau{% endif %}">
+  {% if site.nieuwsbrief_cadeau %}<img class="newsletter__vel" src="{{ '/assets/img/nieuwsbrief/fact-sheet-hsp.jpg' | relative_url }}" alt="Getekende fact sheet over hoogsensitiviteit door Jorieke de Jong" loading="lazy" width="537" height="760">{% endif %}
   <div class="newsletter__text">
     {% if include.alleen_formulier %}
     <h2 class="newsletter__title">Schrijf je <em>in</em></h2>
+    {% if site.nieuwsbrief_cadeau %}<p>Als welkom krijg je twee cadeautjes: de zelftest <strong>Hoe vol is jouw emmer?</strong> en mijn <strong>getekende fact sheet</strong> over hoogsensitiviteit.</p>{% endif %}
     {% else %}
     <p class="eyebrow">Blijf geïnspireerd</p>
     <h2 class="newsletter__title">Nieuwsbrief HSP <em>&amp;</em> creativiteit</h2>
-    <p>Eén keer per maand creatieve HSP-inzichten, kleine opdrachten om thuis te doen en af en toe een verrassing uit het atelier.</p>
+    <p>Eén keer per maand creatieve HSP-inzichten, kleine opdrachten om thuis te doen en af en toe een verrassing uit het atelier.{% if site.nieuwsbrief_cadeau %} Als welkom krijg je de zelftest <strong>Hoe vol is jouw emmer?</strong> en mijn <strong>getekende fact sheet</strong> over hoogsensitiviteit.{% endif %}</p>
     {% endif %}
   </div>
   <div class="newsletter__action">

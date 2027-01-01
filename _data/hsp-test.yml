@@ -45,3 +45,16 @@ stellingen:
   - Het vermijden van situaties die mij van streek maken of overbelasten, heeft bij mij een hoge prioriteit.
   - Als ik op mijn vingers word gekeken, word ik zo nerveus of gespannen dat mijn prestaties veel slechter zijn dan gewoonlijk.
   - Als kind werd ik door mijn ouders of leraren gevoelig of verlegen genoemd.
+
+# "Wat bij jou opvalt": het thema met naar verhouding de meeste keren 'ja' komt bij de uitslag in beeld.
+# 'stellingen' zijn de nummers van de stellingen hierboven (de eerste is 1).
+themas:
+  - titel: Je zintuigen staan wijd open
+    stellingen: "3,5,6,8,11,16,18,20"
+    tekst: Geluid, licht, geur, honger, pijn. Bij jou komt het sterk binnen. Daardoor ben je sneller vol, en daardoor kun je ook zo genieten van zacht licht of een mooi lied. Maak je dag wat stiller waar het kan, met oordoppen, een zonnebril of een rustige hoek.
+  - titel: Je voelt diep mee
+    stellingen: "1,2,7,9,13,19,23"
+    tekst: Je merkt wat er speelt, vaak nog voor iemand iets zegt. Dat maakt je een fijn mens om bij te zijn. Vraag jezelf wel af en toe af, is dit gevoel van mij, of neem ik het van een ander mee naar huis?
+  - titel: Drukte en haast vragen veel van je
+    stellingen: "4,10,12,14,15,17,21,22"
+    tekst: Je wilt het goed doen, en het liefst één ding tegelijk. Als alles tegelijk moet, loop je vast. Dat is geen zwakte. Plan na iets drukks een leeg uur in, nog vóór je moe bent.

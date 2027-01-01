@@ -44,9 +44,19 @@
     uitslag.querySelector('[data-hsptest-score]').textContent = score;
     const stip = uitslag.querySelector('[data-hsptest-dot]');
     if (stip) stip.style.left = `${(score / totaal) * 100}%`;
-    uitslag.style.setProperty('--vol', score / totaal);
+    uitslag.style.setProperty('--vol', Math.min(1, (score / grens) * 0.85)); // emmer: bij de grens bijna vol
     const band = score >= grens ? 'hoog' : score >= middenGrens ? 'midden' : 'laag';
     uitslag.querySelectorAll('[data-hsptest-band]').forEach((b) => { b.hidden = b.dataset.hsptestBand !== band; });
+
+    // "Wat bij jou opvalt": thema('s) met naar verhouding de meeste keren 'ja'
+    const themas = [...uitslag.querySelectorAll('[data-hsptest-thema]')].map((el) => {
+      const nummers = el.dataset.hsptestThema.split(',').map(Number);
+      return { el, deel: nummers.filter((n) => ja.includes(vragen[n - 1])).length / nummers.length };
+    });
+    const hoogste = Math.max(0, ...themas.map((t) => t.deel));
+    themas.forEach((t) => { t.el.hidden = hoogste < 0.3 || t.deel < hoogste; });
+    const themaBlok = uitslag.querySelector('[data-hsptest-themas]');
+    if (themaBlok) themaBlok.hidden = hoogste < 0.3;
 
     const lijst = uitslag.querySelector('[data-hsptest-herkend]');
     lijst.innerHTML = '';

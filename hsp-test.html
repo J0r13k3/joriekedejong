@@ -59,19 +59,50 @@ permalink: /hsp-test/
       </div>
 
       <div data-hsptest-band="hoog" hidden>
-        <h2>Dit wijst sterk op <em>hoogsensitiviteit</em></h2>
-        <p>Je herkent jezelf in veel van de stellingen. Je neemt waarschijnlijk meer waar dan de mensen om je heen en verwerkt prikkels, sfeer en emoties diep. Dat is mooi, en soms ook gewoon veel.</p>
+        <h2>Jij voelt de wereld <em>voluit</em></h2>
+        <p><strong>Je uitslag wijst sterk op hoogsensitiviteit.</strong> Misschien hoor je de toon onder de woorden. Merk je dat er iets is, nog voor iemand het zegt. En heb je na een gezellige dag soms een hele avond nodig om weer te landen.</p>
+        <p>Er is niets mis met je. Je bent ook geen aansteller. Jij neemt veel op en verwerkt het diep. Dat kost energie, en het geeft je ook iets moois: aandacht, verbeelding en een groot hart.</p>
       </div>
       <div data-hsptest-band="midden" hidden>
-        <h2>Je herkent <em>een flink deel</em></h2>
-        <p>Je zit niet boven de grens van {{ test.grens }}, maar je herkent wel een behoorlijk aantal kenmerken. Misschien ben je op sommige vlakken heel gevoelig en op andere minder. Kijk vooral naar welke stellingen voor jou echt kloppen.</p>
+        <h2>Er zit een <em>gevoelige snaar</em> in jou</h2>
+        <p>Je blijft onder de {{ test.grens }} keer ja, maar je herkent wel een flink deel. Misschien kun je prima tegen een druk café, en raakt één scherpe opmerking je dagenlang. Of precies andersom.</p>
+        <p>Je hoeft niet in een hokje te passen om jezelf serieus te nemen. De stellingen die écht binnenkwamen, vertellen meer over jou dan het getal.</p>
       </div>
       <div data-hsptest-band="laag" hidden>
-        <h2>Je herkent <em>minder</em> kenmerken</h2>
-        <p>Op basis van deze test lijk je niet aan de hoogsensitieve kant van het spectrum te zitten. Maar: herken je één of twee stellingen heel sterk, dan kun je toch hoogsensitief zijn. Een getal zegt niet alles.</p>
+        <h2>Jij staat vrij <em>stevig</em> in de drukte</h2>
+        <p>Je herkent weinig van de stellingen. Waarschijnlijk ben je niet hoogsensitief. Prikkels glijden makkelijker van je af, en dat is ook een kracht.</p>
+        <p>Deed je de test omdat je toch ergens last van hebt? Neem dat dan gewoon serieus. En deed je hem voor iemand van wie je houdt? Wat lief. Vraag eens wat drukte met die ander doet, en luister zonder het op te lossen.</p>
+      </div>
+      <div class="uitslag__themas" data-hsptest-themas hidden>
+        <p class="eyebrow">Wat bij jou opvalt</p>
+        {% for t in test.themas %}
+        <div data-hsptest-thema="{{ t.stellingen }}" hidden><h3>{{ t.titel }}</h3><p>{{ t.tekst }}</p></div>
+        {% endfor %}
       </div>
 
-      <p>Hoogsensitiviteit is een spectrum, van zeer hoogsensitief tot heel weinig sensitief, met alles daartussenin. Hoe vaker je 'ja' antwoordt, hoe waarschijnlijker het is dat je aan de hoge kant zit. Het is een persoonlijkheidskenmerk, geen stoornis. Bij de één zit het vooral in zintuiglijke prikkels, bij de ander in emoties of in diep nadenken over wat je meemaakt.</p>
+      <div data-hsptest-band="hoog" hidden>
+        <div class="uitslag__doe">
+          <p class="eyebrow">Probeer dit eens</p>
+          <h3>Teken twee wolken</h3>
+          <p>Pak papier en twee kleuren. In de ene wolk zet je wat je deze week energie kostte, in de andere wat je energie gaf. Woorden, krabbels, alles mag. Welke wolk is het grootst? Kies één ding uit de fijne wolk en doe dat morgen.</p>
+        </div>
+      </div>
+      <div data-hsptest-band="midden" hidden>
+        <div class="uitslag__doe">
+          <p class="eyebrow">Probeer dit eens</p>
+          <h3>Zoek je gevoelige plek</h3>
+          <p>Teken de omtrek van een poppetje. Kleur de plek waar jij het voelt als het te veel wordt: je buik, je schouders, je hoofd. Schrijf erbij wanneer dat voor het laatst was. Zo herken je het de volgende keer eerder.</p>
+        </div>
+      </div>
+      <div data-hsptest-band="laag" hidden>
+        <div class="uitslag__doe">
+          <p class="eyebrow">Probeer dit eens</p>
+          <h3>Kijk eens met zachte ogen</h3>
+          <p>Ga vijf minuten naar buiten en teken één klein ding dat je normaal voorbijloopt. Een blad, een schaduw, een veer. Vertragen is voor iedereen fijn.</p>
+        </div>
+      </div>
+
+      <p class="uitslag__weetje">Hoogsensitiviteit is een eigenschap, geen stoornis. Het is een spectrum: de één merkt het vooral aan geluid en licht, de ander aan emoties of aan lang nadenken over wat er gebeurde.</p>
 
       <details class="hsptest__herkend" data-hsptest-herkend-box>
         <summary>Waar je 'ja' op zei (<span data-hsptest-herkend-aantal>0</span>)</summary>
@@ -79,8 +110,9 @@ permalink: /hsp-test/
       </details>
 
       <div class="hsptest__next">
-        <h3>En nu?</h3>
-        <p>Een uitslag is pas het begin. Het mooiste is ontdekken hoe jij met je gevoeligheid omgaat: wat je energie kost, wat je juist rust geeft en hoe je je grenzen bewaakt. Daar help ik je graag bij, in gesprek en met creatieve werkvormen.</p>
+        <div data-hsptest-band="hoog" hidden><h3>Je hoeft het niet alleen uit te zoeken</h3><p>Weten dat je hoogsensitief bent is één ding. Ermee leven is het volgende. In mijn coaching ontdekken we samen wat jou vult en wat je leegtrekt, en oefen je met grenzen die bij je passen. Ik ben zelf ook hoogsensitief, dus je hoeft bij mij niet alles uit te leggen.</p><p>We praten, en we maken. Want soms vertelt een <a href="{{ '/werkwijze/#werkvormen' | relative_url }}">moodboard of een tekening</a> meer dan woorden.</p></div>
+        <div data-hsptest-band="midden" hidden><h3>Nieuwsgierig naar jouw handleiding?</h3><p>In mijn coaching gaan we op zoek naar wat jou raakt, en waarom juist dat. Je hoeft geen etiket te hebben om te mogen komen. Kijk eens <a href="{{ '/waar-ik-je-mee-help/' | relative_url }}">waar ik je mee help</a>, misschien herken je iets.</p></div>
+        <div data-hsptest-band="laag" hidden><h3>Zit je toch ergens mee?</h3><p>Ook zonder hoogsensitiviteit kan het fijn zijn om met kleur en papier te kijken wat er in je omgaat. Of je nu een vol hoofd hebt of vastloopt op je grenzen, je mag het me altijd vragen.</p></div>
         <div class="button-row">
           <a class="button button--olive" href="{{ '/contact/' | relative_url }}">Plan een gratis kennismaking {% include icon.html name="pijl" %}</a>
           <button type="button" class="button button--ghost" data-hsptest-opnieuw>Doe de test opnieuw</button>
@@ -102,8 +134,15 @@ permalink: /hsp-test/
       </div>
 
       <div class="hsptest__mail">
-        <h3>Of af en toe iets in je mailbox</h3>
-        <p>Eén keer per maand stuur ik een nieuwsbrief met creatieve HSP-inzichten en kleine opdrachten om thuis te doen. Je uitslag wordt niet meegestuurd.</p>
+        {% if site.nieuwsbrief_cadeau %}<div class="hsptest__cadeau">
+          <img class="newsletter__vel" src="{{ '/assets/img/nieuwsbrief/fact-sheet-hsp.jpg' | relative_url }}" alt="Getekende fact sheet over hoogsensitiviteit door Jorieke de Jong" loading="lazy" width="537" height="760">
+          <div>
+            <h3>Twee cadeautjes voor jou</h3>
+            <p>Schrijf je in voor mijn nieuwsbrief, dan krijg je de zelftest <strong>Hoe vol is jouw emmer?</strong> Zo zie je in 3 minuten of je toe bent aan rust. En je krijgt mijn getekende <strong>fact sheet</strong> over hoogsensitiviteit.</p>
+            <p>Daarna stuur ik één keer per maand creatieve HSP-inzichten en een kleine opdracht voor thuis. Je uitslag wordt niet meegestuurd.</p>
+          </div>
+        </div>{% else %}<h3>Of af en toe iets in je mailbox</h3>
+        <p>Eén keer per maand stuur ik een nieuwsbrief met creatieve HSP-inzichten en kleine opdrachten om thuis te doen. Je uitslag wordt niet meegestuurd.</p>{% endif %}
         <div data-hsptest-mail></div>
       </div>
 
