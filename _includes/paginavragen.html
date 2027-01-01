@@ -1,0 +1,14 @@
+{% comment %} Vragen die bovenaan een pagina staan bij "vragen:", ook leesbaar voor Google {% endcomment %}
+<section class="section faq">
+  <div class="container narrow">
+    <div class="section-head"><h2>Goed om <em>te weten</em></h2></div>
+    {% for q in page.vragen %}
+    <details class="faq-item">
+      <summary><span>{{ q.vraag }}</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+      <p>{{ q.antwoord }}</p>
+    </details>
+    {% endfor %}
+    <p class="center"><a class="link-more" href="{{ '/veelgestelde-vragen/' | relative_url }}">Alle veelgestelde vragen {% include icon.html name="pijl" %}</a></p>
+  </div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for q in page.vragen %}{"@type":"Question","name":{{ q.vraag | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ q.antwoord | strip_html | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>

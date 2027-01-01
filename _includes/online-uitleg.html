@@ -1,0 +1,20 @@
+{% comment %} Hoe online coachen werkt. De tekst staat in _data/online.yml {% endcomment %}
+{% assign o = site.data.online %}
+    <div class="online__grid">
+      <div class="online__kaart">
+        <h3>Zo gaat het</h3>
+        <ol class="online__stappen">
+          {% for s in o.stappen %}<li><span class="step__num" aria-hidden="true">{{ forloop.index }}</span><div><strong>{{ s.titel }}</strong><p>{{ s.tekst }}</p></div></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div class="online__kaart online__kaart--sage">
+        <h3>Dit heb je nodig</h3>
+        <ul class="online__nodig">
+          {% for n in o.nodig %}<li>{% include icon.html name="check" %}<div><strong>{{ n.titel }}</strong><p>{{ n.tekst }}</p></div></li>
+          {% endfor %}
+        </ul>
+        <p class="online__extra"><strong>Handig, maar niet nodig:</strong> {{ o.extra }}</p>
+      </div>
+    </div>
+    <p class="online__telefoon">{{ o.telefoon }}</p>

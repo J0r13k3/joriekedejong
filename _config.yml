@@ -75,6 +75,8 @@ navigation:
         url: /eerste-sessie/
       - title: Het coachtraject
         url: /traject/
+      - title: Online coaching
+        url: /online-coaching/
       - title: Veelgestelde vragen
         url: /veelgestelde-vragen/
   - title: Tarieven
@@ -98,6 +100,8 @@ navigation:
 # Footer: neemt automatisch de indeling van het menu hierboven over
 # (Werkwijze met zijn subpagina's als eigen kolom). Links die alleen in de footer staan:
 footer_extra:
+  - title: Coaching in jouw buurt
+    url: /hsp-coach-in-de-buurt/
   - title: Nieuwsbrief
     url: /nieuwsbrief/
 
