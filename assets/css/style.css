@@ -1808,3 +1808,6 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .hulp__blogs { margin: 0 0 1rem; padding-left: 1.2rem; }
 .hulp__blogs li { margin-bottom: .35rem; }
 .hulp__blogs li::marker { color: var(--terra-dark); }
+
+/* Foto bovenaan een blog: de hele foto in beeld, ook als hij staand is */
+.post-image { display: block; width: auto; height: auto; max-width: 100%; max-height: 620px; aspect-ratio: auto; margin-inline: auto; }
