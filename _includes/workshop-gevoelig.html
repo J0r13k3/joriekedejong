@@ -1,25 +1,45 @@
-{% comment %} Workshops voor sensitieve mensen. Teksten: _data/workshop_gevoelig.yml {% endcomment %}
-{% assign gv = site.data.workshop_gevoelig %}
-<section class="section gevoelig" id="sensitief">
-  <div class="container">
-    <div class="gevoelig__vak">
-      <div class="gevoelig__boven">
-        <img src="{{ '/assets/img/workshops/slapend-konijn.jpg' | relative_url }}" alt="Aquarel van Jorieke: een wit konijn slaapt opgerold tussen de varens in een zacht groen bos" width="900" height="502">
-        <div class="gevoelig__tekst">
-          <p class="eyebrow">{{ gv.label }}</p>
-          <h1>{{ gv.titel }}</h1>
-          {% for x in gv.intro %}<p>{{ x }}</p>{% endfor %}
-          <h2 class="gevoelig__kop">Zo houd ik het rustig</h2>
-          <ul class="gevoelig__rust">{% for r in gv.rust %}<li>{{ r }}</li>{% endfor %}</ul>
-        </div>
+{% comment %} Intro van de workshoppagina, in de stijl van de homepage. Teksten: _data/workshop_gevoelig.yml {% endcomment %}
+{% assign gv = site.data.workshop_gevoelig %}{% assign kop = gv.titel | split: ": " %}
+<section class="hero ws-hero" id="sensitief">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow">{{ gv.label }}</p>
+      <h1 class="hero__title">{{ kop[0] }}: <em>{{ kop[1] }}</em></h1>
+      {% for x in gv.intro %}<p class="hero__intro">{{ x }}</p>{% endfor %}
+      <div class="button-row">
+        <a class="button" href="{{ '/workshops/aanmelden/' | relative_url }}">Geef je op {% include icon.html name="pijl" %}</a>
+        <a class="link-more" href="{{ '/workshops/aanvragen/' | relative_url }}">Kom met je eigen groep {% include icon.html name="pijl" %}</a>
       </div>
-      <h2 class="gevoelig__kop gevoelig__kop--midden">Herken jij jezelf?</h2>
-      <ul class="gevoelig__past">
-        {% for x in gv.past %}{% assign w = site.data.workshops.lijst | where: "id", x.workshop | first %}<li><strong>{{ x.jij }}</strong><span>{{ x.dan }}</span><a href="{% if w.apart %}{{ '/workshops/hoogsensitiviteit/' | relative_url }}{% else %}#{{ x.workshop }}{% endif %}">{{ w.kort }} <span aria-hidden="true">&rarr;</span></a></li>
-        {% endfor %}
-      </ul>
-      <p class="gevoelig__slot">{{ gv.slot }}</p>
-      <p class="gevoelig__knop"><a class="button" href="{{ '/workshops/aanmelden/' | relative_url }}">Geef je op <span aria-hidden="true">&rarr;</span></a> <a class="gevoelig__groep" href="{{ '/workshops/aanvragen/' | relative_url }}">Of kom met je eigen groepje</a></p>
+    </div>
+    <div class="hero__media">
+      <div class="hero__blob" aria-hidden="true"></div>
+      <img class="hero__photo" src="{{ '/assets/img/workshops/slapend-konijn.jpg' | relative_url }}" alt="Aquarel van Jorieke: een wit konijn slaapt opgerold tussen de varens in een zacht groen bos" width="900" height="502" fetchpriority="high">
+      {% include sprig.html class="hero__sprig" %}
+      {% include sparkle.html class="hero__spark hero__spark--1" %}
+    </div>
+  </div>
+</section>
+
+<section class="section ws-herken">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Welke workshop past bij jou?</p>
+      <h2>Herken jij <em>jezelf?</em></h2>
+    </div>
+    <div class="help__grid">
+      {% for x in gv.past %}{% assign w = site.data.workshops.lijst | where: "id", x.workshop | first %}
+      <a class="help-card help-card--{% cycle 'past': 'blush', 'sage', 'peach', 'mist' %}" href="{% if w.apart %}{{ '/workshops/hoogsensitiviteit/' | relative_url }}{% else %}#{{ x.workshop }}{% endif %}">
+        <span class="help-card__illu">{% include icon.html name=w.icoon %}</span>
+        <h3>{{ x.jij }}</h3>
+        <p>{{ x.dan }}</p>
+        <span class="help-card__more">{{ w.kort }} <span class="help-card__arrow" aria-hidden="true">{% include icon.html name="pijl" %}</span></span>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="ws-rust">
+      <h2>Zo houd ik het <em>rustig</em></h2>
+      <ul>{% for r in gv.rust %}<li>{{ r }}</li>{% endfor %}</ul>
+      <p>{{ gv.slot }}</p>
     </div>
   </div>
 </section>

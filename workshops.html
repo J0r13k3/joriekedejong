@@ -31,7 +31,7 @@ permalink: /workshops/
 {% for w in creatief %}
 <section class="section ws{% cycle 'b': ' section--blush', '', ' section--sage', ' section--blush' %}" id="{{ w.id }}">
   <div class="container">
-    <div class="ws__boven">
+    <div class="ws__boven{% cycle 'kant': '', ' ws__boven--om' %}">
       <img class="ws__foto" src="{{ w.foto | relative_url }}" alt="{{ w.alt }}"{% if w.foto_positie %} style="object-position: {{ w.foto_positie }}"{% endif %} loading="lazy" width="600" height="600">
       <div>
         <p class="eyebrow">Workshop {{ forloop.index }}</p>
@@ -46,20 +46,19 @@ permalink: /workshops/
         </div>
       </div>
     </div>
+    <div class="ws-blad">
     <div class="ws__onder">
-      <div class="ws__kaart">
+      <div>
         <h3>Wat gaan we doen?</h3>
         <ol>{% for d in w.doen %}<li>{{ d }}</li>{% endfor %}</ol>
       </div>
-      <div class="ws__kaart">
+      <div>
         <h3>Voor wie is het?</h3>
         <p>{{ w.voor }}</p>
-        <h3>Hoe kun je meedoen?</h3>
-        <p><strong>Alleen:</strong> <a href="{{ '/workshops/aanmelden/' | relative_url }}?workshop={{ w.id }}">geef jezelf op</a>. Zijn er genoeg aanmeldingen, dan stel ik een groepje samen en prikken we een datum.</p>
-        <p><strong>Met je eigen groepje:</strong> <a href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">vraag de workshop aan</a>. Dan kiezen we samen een dag voor jullie.</p>
       </div>
     </div>
     {% include workshop-opbrengst.html w=w %}
+    </div>
   </div>
 </section>
 {% endfor %}
@@ -86,71 +85,43 @@ permalink: /workshops/
 <section class="section" id="meedoen">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow">Alleen of samen</p>
+      <p class="eyebrow">Alleen, met je groep of privé</p>
       <h2>Zo doe je <em>mee</em></h2>
     </div>
-    <div class="ws-wegen">
-      <div class="ws-aanvraag">
-        <div>
-          <h3>Geef je op</h3>
-          <p>Je hebt geen groepje nodig. Zijn er genoeg aanmeldingen, dan stel ik een groepje samen en prikken we met elkaar een datum.</p>
-        </div>
-        <a class="button" href="{{ '/workshops/aanmelden/' | relative_url }}">Geef je op {% include icon.html name="pijl" %}</a>
-      </div>
-      <div class="ws-aanvraag ws-aanvraag--groep">
-        <div>
-          <h3>Kom met je eigen groepje</h3>
-          <p>Vraag een workshop aan voor je vriendinnen, team of school. In mijn atelier in De Wilp, of bij jullie in Groningen, Friesland en Drenthe.</p>
-        </div>
-        <a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
-      </div>
-    </div>
-    <h3 class="ws-stappen__kop">Zo vraag je een <em>workshop</em> aan voor je groep</h3>
-    <ol class="ws-stappen ws-stappen--aanvraag">
-      <li><span class="step__num" aria-hidden="true">1</span><div><h3>Kies een workshop</h3><p>En vertel met hoeveel personen je komt, en waar.</p></div></li>
-      <li><span class="step__num" aria-hidden="true">2</span><div><h3>Vul het formulier in</h3><p>Je hoort binnen 2 werkdagen van me. Je zit nog nergens aan vast.</p></div></li>
-      <li><span class="step__num" aria-hidden="true">3</span><div><h3>We kiezen samen een dag</h3><p>Pas als jij akkoord bent, maken we het definitief.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="section" id="waar">
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow">Alleen, privé of met een groep</p>
-      <h2>Waar en met <em>hoeveel personen?</em></h2>
-    </div>
-    <div class="online__grid ws-waar">
-      <div class="online__kaart">
-        <h3>In mijn atelier</h3>
-        <p><strong>Met 2 tot 4 personen</strong></p>
-        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Fijn met een vriendin of een klein groepje. Heb je geen groepje? Dan stel ik een groepje samen. Thee, koffie en iets lekkers staan klaar.</p>
-        <p>Er lopen katten rond, dus laat het me vooraf weten als je allergisch bent of ze liever niet tegenkomt. <a href="{{ '/eerste-sessie/#katten' | relative_url }}">Meer over katten en allergie</a>.</p>
-      </div>
-      <div class="online__kaart online__kaart--sage">
-        <h3>Op locatie met je eigen groep</h3>
-        <p><strong>Vanaf 5 personen, alleen in Groningen, Friesland en Drenthe</strong></p>
-        <p>Je kiest zelf welke plek het beste past:</p>
-        <ul class="ws-plekken">
-          <li><strong>Bij jou thuis:</strong> ik kom naar je toe en neem alle materialen mee.</li>
-          <li><strong>In een ruimte die jij huurt:</strong> bijvoorbeeld een dorpshuis.</li>
-          <li><strong>Samen zoeken:</strong> in overleg vinden we een fijne plek.</li>
-        </ul>
-      </div>
+    <div class="ws-mee">
       <div class="online__kaart" id="gepland">
         <h3>Geef je op</h3>
-        <p><strong>Ik stel het groepje samen</strong></p>
-        <p>Je hoeft geen groep te regelen. Zijn er genoeg aanmeldingen, dan stuur ik je een paar mogelijke data en prikken we samen een dag. Met meer dan 4 mensen zoek ik een grotere plek. Dat hoor je vooraf.</p>
-        <p>{% if ws.gepland.size > 0 %}<a href="#agenda">Bekijk de geplande workshops</a> of {% endif %}<a href="{{ '/workshops/aanmelden/' | relative_url }}">geef je op</a>.</p>
+        <p><strong>Je hebt geen groepje nodig</strong></p>
+        <p>Zijn er genoeg aanmeldingen, dan stel ik een groepje samen en prikken we met elkaar een datum. Met meer dan 4 mensen zoek ik een grotere plek dan mijn atelier. Dat hoor je vooraf.</p>
+        {% if ws.gepland.size > 0 %}<p><a href="#agenda">Bekijk de geplande workshops</a></p>{% endif %}
+        <p class="ws-mee__knop"><a class="button" href="{{ '/workshops/aanmelden/' | relative_url }}">Geef je op {% include icon.html name="pijl" %}</a></p>
       </div>
-      <div class="online__kaart online__kaart--sage" id="prive">
+      <div class="online__kaart online__kaart--sage">
+        <h3>Kom met je eigen groep</h3>
+        <p><strong>Met vriendinnen, je team of school</strong></p>
+        <ul class="ws-plekken">
+          <li><strong>2 tot 4 personen:</strong> in mijn atelier in De Wilp.</li>
+          <li><strong>Vanaf 5 personen:</strong> op locatie. Bij jou thuis, in een ruimte die jij huurt of op een plek die we samen zoeken.</li>
+        </ul>
+        <p class="ws-mee__knop"><a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}">Aanvragen met je groep {% include icon.html name="pijl" %}</a></p>
+      </div>
+      <div class="online__kaart" id="prive">
         <h3>Privé, alleen voor jou</h3>
-        <p><strong>Jij en ik</strong></p>
-        <p>Liever geen groep? Dan krijg je een workshop met alle aandacht en in jouw tempo. In mijn atelier, of bij jou thuis in Groningen, Friesland en Drenthe. Ik neem dan alle materialen mee.</p>
-        <p>De prijs hoor je vooraf. <a href="{{ '/workshops/aanvragen/' | relative_url }}?waar=prive">Vraag een privéworkshop aan</a>.</p>
+        <p><strong>In mijn atelier of bij jou thuis</strong></p>
+        <p>Je krijgt alle aandacht en we werken in jouw tempo. De prijs hoor je vooraf.</p>
+        <p class="ws-mee__knop"><a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}?waar=prive">Privé aanvragen {% include icon.html name="pijl" %}</a></p>
       </div>
     </div>
-    <p class="ws-extra">{% include icon.html name="pin" %}<span><strong>Op locatie zitten mijn reiskosten in de prijs.</strong> De prijs hangt af van de afstand en jullie groep. Je hoort vooraf het precieze bedrag. Hebben jullie zelf geen plek? Dan komt de huur van een zaal er nog bij. Koffie, thee en iets lekkers regelen jullie zelf.</span></p>
-    <p class="ws-ook">Lees voor je boekt de <a href="{{ '/workshops/voorwaarden/' | relative_url }}">voorwaarden voor workshops</a>.</p>
+    <div class="ws-weten" id="waar">
+      <div>
+        <h3>In mijn atelier</h3>
+        <p>Klein en rustig, met thee, koffie en iets lekkers. Er lopen katten rond. Ben je allergisch of zie je ze liever niet? Laat het me vooraf weten. <a href="{{ '/eerste-sessie/#katten' | relative_url }}">Meer over katten en allergie</a>.</p>
+      </div>
+      <div>
+        <h3>Op locatie of bij jou thuis</h3>
+        <p><strong>Alleen in Groningen, Friesland en Drenthe.</strong> Ik neem alle materialen mee. Mijn reiskosten zitten in de prijs, die afhangt van de afstand en de groep. Zaalhuur komt er nog bij. Koffie, thee en iets lekkers regelen jullie zelf.</p>
+      </div>
+    </div>
+    <p class="ws-mee__slot">Na je aanvraag hoor je binnen 2 werkdagen van me. Je zit nergens aan vast tot jij akkoord bent met de datum en de prijs. Lees voor je boekt de <a href="{{ '/workshops/voorwaarden/' | relative_url }}">voorwaarden voor workshops</a>.</p>
   </div>
 </section>
