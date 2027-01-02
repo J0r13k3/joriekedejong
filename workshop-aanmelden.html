@@ -1,18 +1,18 @@
 ---
 layout: default
 title: "Aanmelden voor een workshop"
-description: "Doe mee met een creatieve workshop in De Wilp, ook als je alleen komt. Meld je vrijblijvend aan. Bij genoeg aanmeldingen prikken we samen een datum."
+description: "Doe mee met een creatieve workshop in De Wilp, ook zonder groepje. Geef je vrijblijvend op. Bij genoeg aanmeldingen stel ik een groepje samen en prikken we een datum."
 permalink: /workshops/aanmelden/
 ---
 {% comment %} Voor losse deelnemers zonder vaste datum. Met een eigen groep: workshop-aanvragen.html {% endcomment %}
 {% assign ws = site.data.workshops %}
-{% include page-hero.html kicker="Workshops" title="Meld je aan voor een workshop" intro="Ook als je alleen komt. Zijn er genoeg aanmeldingen? Dan prikken we samen een datum." %}
+{% include page-hero.html kicker="Workshops" title="Geef je op voor een workshop" intro="Je kunt je alleen opgeven, je hebt geen groepje nodig. Zijn er genoeg aanmeldingen? Dan stel ik een groepje samen en prikken we een datum." %}
 
 <section class="section" style="padding-top:1rem">
   <div class="container">
     <ol class="ws-stappen ws-stappen--aanvraag am-stappen">
-      <li><span class="step__num" aria-hidden="true">1</span><div><h3>Meld je aan</h3><p>Kies één of meer workshops. Het is gratis en je zit nergens aan vast.</p></div></li>
-      <li><span class="step__num" aria-hidden="true">2</span><div><h3>Je krijgt een paar data</h3><p>Zodra er genoeg aanmeldingen zijn, mail ik je welke dagen kunnen.</p></div></li>
+      <li><span class="step__num" aria-hidden="true">1</span><div><h3>Geef je op</h3><p>Kies één of meer workshops. Het is gratis en je zit nergens aan vast.</p></div></li>
+      <li><span class="step__num" aria-hidden="true">2</span><div><h3>Ik stel een groepje samen</h3><p>Zodra er genoeg aanmeldingen zijn, mail ik jullie een paar mogelijke data.</p></div></li>
       <li><span class="step__num" aria-hidden="true">3</span><div><h3>We prikken samen een datum</h3><p>In overleg kiezen we de dag die het beste past. Pas daarna betaal je.</p></div></li>
     </ol>
   </div>
@@ -45,7 +45,7 @@ permalink: /workshops/aanmelden/
       <div class="wa__klaar" id="am-klaar" tabindex="-1" hidden>
         <span class="round-icon round-icon--sage">{% include icon.html name="check" %}</span>
         <h2>Dankjewel, je aanmelding is binnen</h2>
-        <p>Zodra er genoeg aanmeldingen zijn, mail ik je een paar mogelijke data. Dan prikken we samen een dag.</p>
+        <p>Zodra er genoeg aanmeldingen zijn, stel ik een groepje samen en mail ik je een paar mogelijke data. Dan prikken we met elkaar een dag.</p>
         <a class="link-more" href="{{ '/workshops/' | relative_url }}">Terug naar de workshops</a>
       </div>
     </div>
