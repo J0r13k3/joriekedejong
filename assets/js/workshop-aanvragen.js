@@ -48,7 +48,7 @@
     const n = veld('aantal').value.trim();
     if (!form.querySelector('input[name="workshop"]:checked')) return toonFout('Kies eerst een workshop.', form.querySelector('input[name="workshop"]'));
     if (!/^[1-9]\d*$/.test(n)) return toonFout('Vul in met hoeveel personen je komt. Een schatting is ook goed.', veld('aantal'));
-    if (waar() === 'atelier' && +n < 2) return toonFout('Dit formulier is voor groepjes vanaf 2 personen. Heb je geen groepje? Klik dan bovenaan op "Geef je dan alleen op".', veld('aantal'));
+    if (waar() === 'atelier' && +n < 2) return toonFout('Dit formulier is voor groepjes vanaf 2 personen. Heb je geen groepje? Klik dan bovenaan op "Geef je dan op".', veld('aantal'));
     if (waar() === 'atelier' && +n > 4) return toonFout('In het atelier passen 4 personen. Kies "Op locatie" voor een grotere groep.', veld('aantal'));
     if (waar() === 'locatie' && +n < 5) return toonFout('Op locatie kan vanaf 5 personen. Met minder ben je welkom in het atelier.', veld('aantal'));
     if (waar() === 'inhuren' && !veld('org').value.trim()) return toonFout('Vul de naam van je school of organisatie in.', veld('org'));
