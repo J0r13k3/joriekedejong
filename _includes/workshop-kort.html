@@ -3,7 +3,7 @@
 <div class="ws-kort">
   <ul class="ws-kort__prijzen">
     <li><span class="ws-kort__waar">In mijn atelier</span><strong>{{ w.prijs }}</strong><span>per persoon</span><span class="ws-kort__groep">2 tot 4 personen</span></li>
-    <li><span class="ws-kort__waar">Op locatie</span><strong>{{ prijs_loc }}</strong><span>per persoon</span><span class="ws-kort__groep">vanaf 5 personen</span></li>
+    <li><span class="ws-kort__waar">Op locatie</span><strong>{{ prijs_loc | replace: "vanaf ", "<small>vanaf</small> " }}</strong><span>per persoon</span><span class="ws-kort__groep">vanaf 5 personen, met reiskosten</span></li>
   </ul>
   <ul class="ws-kort__punten">
     <li>Duurt 2,5 uur, met pauze</li>

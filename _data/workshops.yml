@@ -10,9 +10,9 @@ prijzen:
     per: per persoon
     tekst: Met 2 tot 4 personen, 2,5 uur. Art journal is € 59 per persoon, met je eigen boek erbij.
   - titel: Op locatie met je eigen groep
-    prijs: "€ 45"
+    prijs: "vanaf € 59"
     per: per persoon
-    tekst: Vanaf 5 personen, 2,5 uur. Art journal is € 55 per persoon, met je eigen boek erbij.
+    tekst: Vanaf 5 personen, 2,5 uur, inclusief mijn reiskosten. Art journal is vanaf € 69 per persoon, met je eigen boek erbij.
 
 # Workshops op een vaste dag. Staat er iets in deze lijst, dan komt de datum vanzelf bovenaan de pagina.
 # 'workshop' is de id hieronder: art-journal, folklore, dreamboard of hoogsensitiviteit.
@@ -23,7 +23,7 @@ prijzen:
 #     datum: Zaterdag 14 maart
 #     tijd: 10.00 tot 12.30 uur
 #     plek: Dorpshuis in De Wilp
-#     prijs: "€ 45"
+#     prijs: "€ 59"
 #     plekken: Nog 6 plekken
 gepland: []
 
@@ -31,7 +31,7 @@ lijst:
   - id: art-journal
     leeftijd: volwassenen
     prijs: "€ 59"
-    prijs_locatie: "€ 55"
+    prijs_locatie: "vanaf € 69"
     titel: "Lekker kliederen: je eerste art journal"
     kort: Art journal
     kortom: "Je maakt de eerste bladzijden van je eigen dagboek vol verf, papier en woorden."

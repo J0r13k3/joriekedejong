@@ -1928,3 +1928,4 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .gevoelig__tekst .gevoelig__kop { margin: 1.4rem 0 .7rem; }
 .gevoelig__groep { display: inline-block; margin: .6rem 0 0 1rem; font-weight: 600; }
 .ws-aanvraag h3 { margin: 0 0 .3rem; font-size: 1.7rem; line-height: 1.2; color: inherit; }
+.ws-kort__prijzen strong small { font-family: var(--font-body); font-size: .9rem; font-weight: 600; }
