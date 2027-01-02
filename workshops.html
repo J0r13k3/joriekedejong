@@ -11,23 +11,32 @@ permalink: /workshops/
 <!-- Inhoud van deze pagina: _data/workshops.yml -->
 <section class="section">
   <div class="container">
-    <div class="ws-aanvraag">
-      <div>
-        <h2>Deze workshops kun je aanvragen</h2>
-        <p>Voor jezelf, met vriendinnen, je team of je school. In mijn atelier in De Wilp of bij jullie op locatie.</p>
+    <div class="ws-wegen">
+      <div class="ws-aanvraag">
+        <div>
+          <h2>Kom je alleen of samen?</h2>
+          <p>Meld je aan voor de workshop die je leuk vindt. Bij genoeg aanmeldingen krijg je een paar data en prikken we samen een dag.</p>
+        </div>
+        <a class="button" href="{{ '/workshops/aanmelden/' | relative_url }}">Meld je aan {% include icon.html name="pijl" %}</a>
       </div>
-      <a class="button" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
+      <div class="ws-aanvraag ws-aanvraag--groep">
+        <div>
+          <h2>Heb je al een groepje?</h2>
+          <p>Vraag een workshop aan voor je vriendinnen, team of school. In mijn atelier in De Wilp of bij jullie op locatie.</p>
+        </div>
+        <a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
+      </div>
     </div>
     <div class="section-head">
       <p class="eyebrow">Kies wat je aanspreekt</p>
       <h2>Drie <em>creatieve workshops</em></h2>
     </div>
     <ul class="ws-keuze ws-keuze--drie">
-      {% for w in creatief %}<li><a href="#{{ w.id }}"><span class="round-icon{% cycle 'k': '', ' round-icon--sage' %}">{% include icon.html name=w.icoon %}</span>{{ w.kort }}<span class="ws-keuze__meer">Bekijk en vraag aan</span></a></li>
+      {% for w in creatief %}<li><a href="#{{ w.id }}"><span class="round-icon{% cycle 'k': '', ' round-icon--sage' %}">{% include icon.html name=w.icoon %}</span>{{ w.kort }}<span class="ws-keuze__meer">Bekijk en doe mee</span></a></li>
       {% endfor %}
     </ul>
     <a class="ws-inhuur" href="{{ '/workshops/hoogsensitiviteit/' | relative_url }}"><span><strong>Meer weten over hoogsensitiviteit?</strong> Daar geef ik een aparte workshop over, voor middelbare scholieren, studenten, volwassenen en teams.</span>{% include icon.html name="pijl" %}</a>
-    <h2 class="ws-stappen__kop">Zo vraag je een <em>workshop</em> aan</h2>
+    <h2 class="ws-stappen__kop">Zo vraag je een <em>workshop</em> aan voor je groep</h2>
     <ol class="ws-stappen ws-stappen--aanvraag">
       <li><span class="step__num" aria-hidden="true">1</span><div><h3>Kies een workshop</h3><p>En vertel met hoeveel personen je komt, en waar.</p></div></li>
       <li><span class="step__num" aria-hidden="true">2</span><div><h3>Vul het formulier in</h3><p>Je hoort binnen 2 werkdagen van me. Je zit nog nergens aan vast.</p></div></li>
@@ -68,8 +77,8 @@ permalink: /workshops/
         {% for t in w.tekst %}<p>{{ t }}</p>{% endfor %}
         {% include workshop-kort.html w=w %}
         <div class="button-row">
-          <a class="button" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Workshop aanvragen {% include icon.html name="pijl" %}</a>
-          <a class="link-more" href="#praktisch">Alle prijzen {% include icon.html name="pijl" %}</a>
+          <a class="button" href="{{ '/workshops/aanmelden/' | relative_url }}?workshop={{ w.id }}">Meld je aan {% include icon.html name="pijl" %}</a>
+          <a class="link-more" href="{{ '/workshops/aanvragen/' | relative_url }}?workshop={{ w.id }}">Aanvragen met je eigen groep {% include icon.html name="pijl" %}</a>
         </div>
       </div>
     </div>
@@ -119,7 +128,7 @@ permalink: /workshops/
       <div class="online__kaart">
         <h3>In mijn atelier</h3>
         <p><strong>Samen met 2 tot 4 personen, of privé</strong></p>
-        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Fijn met een vriendin of een klein groepje. Kom je alleen? Dan kan het privé, of je sluit aan op een geplande dag.</p>
+        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Fijn met een vriendin of een klein groepje. Kom je alleen? Dan kan het privé, of je meldt je los aan.</p>
         <p>Er lopen katten rond, dus laat het me vooraf weten als je allergisch bent of ze liever niet tegenkomt. <a href="{{ '/eerste-sessie/#katten' | relative_url }}">Meer over katten en allergie</a>.</p>
       </div>
       <div class="online__kaart online__kaart--sage">
@@ -128,10 +137,10 @@ permalink: /workshops/
         <p>Zijn jullie met meer dan 4? Dan is mijn atelier te klein en kiezen we een andere plek. Ik kom naar jullie toe, of we zoeken samen iets geschikts. Bijvoorbeeld op school, op het werk, in de bibliotheek of in een dorpshuis.</p>
       </div>
       <div class="online__kaart" id="gepland">
-        <h3>Op een geplande dag</h3>
+        <h3>Los aanmelden</h3>
         <p><strong>Ook als je alleen komt</strong></p>
-        <p>Soms organiseer ik zelf een workshop op locatie, op een vaste dag. Dan meld je je los aan en hoef je geen groep te regelen.</p>
-        {% if ws.gepland.size > 0 %}<p><a href="#agenda">Bekijk de geplande workshops</a>.</p>{% else %}<p>Er staat nu nog geen datum. <a href="{{ '/workshops/aanvragen/' | relative_url }}?waar=gepland">Laat me weten</a> welke workshop je graag wilt doen, dan hoor je van me zodra er een dag gepland is.</p>{% endif %}
+        <p>Je hoeft geen groep te regelen. Zijn er genoeg aanmeldingen, dan stuur ik je een paar mogelijke data en prikken we samen een dag. Met meer dan 4 mensen zoek ik een grotere plek. Dat hoor je vooraf.</p>
+        <p>{% if ws.gepland.size > 0 %}<a href="#agenda">Bekijk de geplande workshops</a> of {% endif %}<a href="{{ '/workshops/aanmelden/' | relative_url }}">meld je aan</a>.</p>
       </div>
     </div>
   </div>

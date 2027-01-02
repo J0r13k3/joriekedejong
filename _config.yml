@@ -88,6 +88,8 @@ navigation:
         url: /workshops/
       - title: Workshop over HSP
         url: /workshops/hoogsensitiviteit/
+      - title: Aanmelden
+        url: /workshops/aanmelden/
   - title: Over mij
     url: /over-mij/
   - title: HSP-test

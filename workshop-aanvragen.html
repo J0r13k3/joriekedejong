@@ -11,6 +11,7 @@ permalink: /workshops/aanvragen/
   <div class="container wa">
     <div class="contact-card">
       <form class="contact-form" id="workshopformulier" method="POST" action="https://formspree.io/f/{{ site.formspree_id }}" data-email="{{ site.email }}" novalidate>
+        <p class="cf-hint wa__hint wa__los">Kom je alleen en heb je geen groepje? <a href="{{ '/workshops/aanmelden/' | relative_url }}">Meld je dan los aan</a>.</p>
         <fieldset class="cf-who">
           <legend>Welke workshop?</legend>
           <div class="cf-who__options">
@@ -25,7 +26,7 @@ permalink: /workshops/aanvragen/
           <div class="cf-who__options">
             <label class="cf-who__option"><input type="radio" name="waar" value="In het atelier" data-id="atelier" checked><span>{% include icon.html name="huis" %}In het atelier (2 tot 4, of privé)</span></label>
             <label class="cf-who__option"><input type="radio" name="waar" value="Op locatie met eigen groep" data-id="locatie"><span>{% include icon.html name="pin" %}Op locatie (vanaf 5)</span></label>
-            <label class="cf-who__option"><input type="radio" name="waar" value="Op een geplande dag" data-id="gepland"><span>{% include icon.html name="klok" %}Op een geplande dag</span></label>
+            {% if ws.gepland.size > 0 %}<label class="cf-who__option"><input type="radio" name="waar" value="Op een geplande dag" data-id="gepland"><span>{% include icon.html name="klok" %}Op een geplande dag</span></label>{% endif %}
             <label class="cf-who__option"><input type="radio" name="waar" value="Voor school of organisatie" data-id="inhuren"><span>{% include icon.html name="diploma" %}Voor school of organisatie</span></label>
           </div>
         </fieldset>

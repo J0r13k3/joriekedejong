@@ -1876,3 +1876,12 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .thuis-vak__meer summary { cursor: pointer; font-weight: 600; padding: .5rem 0; }
 .thuis-vak__meer p { margin: .5rem 0 0; }
 @media (max-width: 800px) { .thuis-praktisch__vakken { grid-template-columns: 1fr; } }
+
+/* Losse aanmelding voor workshops */
+.ws-wegen { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 2.6rem; }
+.ws-wegen .ws-aanvraag { flex-direction: column; align-items: flex-start; margin: 0; }
+.ws-aanvraag--groep { background: var(--sage); }
+.am-stappen { margin-bottom: 2.4rem; }
+.contact-form .wa__los { margin: 0 0 1.2rem; }
+.am-groep { margin: 1.4rem 0 0; text-align: center; }
+@media (max-width: 800px) { .ws-wegen { grid-template-columns: 1fr; } }
