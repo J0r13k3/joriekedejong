@@ -1,0 +1,25 @@
+{% comment %} Workshops voor sensitieve mensen. Teksten: _data/workshop_gevoelig.yml {% endcomment %}
+{% assign gv = site.data.workshop_gevoelig %}
+<section class="section gevoelig" id="sensitief">
+  <div class="container">
+    <div class="gevoelig__vak">
+      <div class="gevoelig__boven">
+        <img src="{{ '/assets/img/workshops/slapend-konijn.jpg' | relative_url }}" alt="Aquarel van Jorieke: een wit konijn slaapt opgerold tussen de varens in een zacht groen bos" loading="lazy" width="900" height="502">
+        <div class="gevoelig__tekst">
+          <p class="eyebrow">{{ gv.label }}</p>
+          <h2>{{ gv.titel }}</h2>
+          {% for x in gv.intro %}<p>{{ x }}</p>{% endfor %}
+          <h3 class="gevoelig__kop">Zo houd ik het rustig</h3>
+          <ul class="gevoelig__rust">{% for r in gv.rust %}<li>{{ r }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+      <h3 class="gevoelig__kop gevoelig__kop--midden">Herken jij jezelf?</h3>
+      <ul class="gevoelig__past">
+        {% for x in gv.past %}{% assign w = site.data.workshops.lijst | where: "id", x.workshop | first %}<li><strong>{{ x.jij }}</strong><span>{{ x.dan }}</span><a href="{% if w.apart %}{{ '/workshops/hoogsensitiviteit/' | relative_url }}{% else %}#{{ x.workshop }}{% endif %}">{{ w.kort }} <span aria-hidden="true">&rarr;</span></a></li>
+        {% endfor %}
+      </ul>
+      <p class="gevoelig__slot">{{ gv.slot }}</p>
+      <p class="gevoelig__knop"><a class="button" href="{{ '/workshops/aanmelden/' | relative_url }}">Geef je alleen op <span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+  </div>
+</section>

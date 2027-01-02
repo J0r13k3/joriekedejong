@@ -45,6 +45,8 @@ permalink: /workshops/
   </div>
 </section>
 
+{% include workshop-gevoelig.html %}
+
 {% if ws.gepland.size > 0 %}
 <section class="section section--sage" id="agenda">
   <div class="container">
@@ -109,6 +111,7 @@ permalink: /workshops/
         <h2>Voel jij dat ook? Hoogsensitiviteit begrijpen</h2>
         <p>Uitleg over hoogsensitiviteit in gewone taal, van iemand die het zelf ook is. Je hoort hoe overprikkeling ontstaat, wat helpt en hoe je rekening houdt met elkaar.</p>
         <a class="button" href="{{ '/workshops/hoogsensitiviteit/' | relative_url }}">Bekijk deze workshop {% include icon.html name="pijl" %}</a>
+        <p class="ws-apart__mee">Meedoen? <a href="{{ '/workshops/aanmelden/' | relative_url }}?workshop=hoogsensitiviteit">Geef je alleen op</a>, of <a href="{{ '/workshops/aanvragen/' | relative_url }}?workshop=hoogsensitiviteit">vraag hem aan met je eigen groepje</a>.</p>
       </div>
       <ul>
         {% for g in site.data.workshop_hsp.groepen %}<li>{% include icon.html name="check" %}<span>{{ g.titel }}</span></li>

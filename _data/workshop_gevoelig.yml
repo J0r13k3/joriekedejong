@@ -1,0 +1,27 @@
+# Stuk "Workshops voor sensitieve mensen" op /workshops/
+label: Voor zachte mensen met grote oren
+titel: Workshops voor sensitieve mensen
+intro:
+  - Hoor jij alles, voel je alles en ben je na een drukke dag helemaal op? Dan ben je hier op je plek. Ik ben zelf ook hoogsensitief, dus je hoeft me niets uit te leggen.
+  - Je kunt gewoon komen zoals je bent. Ook als je moe bent, stil bent of eerst even de kat uit de boom kijkt.
+# Welke workshop past bij wie
+past:
+  - jij: Je hoofd zit altijd vol
+    dan: Maak het leeg op papier, met verf en losse woorden.
+    workshop: art-journal
+  - jij: Je leeft graag in je eigen fantasiewereld
+    dan: Neem ons mee, en verzin een wezen met karakter.
+    workshop: folklore
+  - jij: Je denkt vaak eerst aan een ander
+    dan: Ontdek met beelden en kleuren wat jij zelf wilt.
+    workshop: dreamboard
+  - jij: Je vraagt je af waarom alles zo binnenkomt
+    dan: Leer wat er gebeurt bij te veel prikkels, en wat helpt.
+    workshop: hoogsensitiviteit
+rust:
+  - Een klein groepje
+  - Een rustige pauze
+  - Stil zijn mag
+  - Delen hoeft niet
+  - Stoppen of even weglopen mag altijd
+slot: Niet hoogsensitief, maar wel zin in een rustige middag? Dan ben je net zo welkom.
