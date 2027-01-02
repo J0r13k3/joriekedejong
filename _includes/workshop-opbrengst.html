@@ -1,0 +1,18 @@
+{% comment %} Wat je leert, wat het brengt en wat je meeneemt. Teksten: _data/workshops.yml {% endcomment %}
+<div class="ws-oogst">
+  <div class="ws-oogst__deel">
+    <span class="round-icon">{% include icon.html name="potlood" %}</span>
+    <h3>Dit leer je</h3>
+    <ul>{% for x in include.w.leert %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+  <div class="ws-oogst__deel">
+    <span class="round-icon">{% include icon.html name="hart" %}</span>
+    <h3>Dit brengt het je</h3>
+    <ul>{% for x in include.w.brengt %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+  <div class="ws-oogst__deel">
+    <span class="round-icon">{% include icon.html name="cadeau" %}</span>
+    <h3>Dit neem je mee naar huis</h3>
+    <ul>{% for x in include.w.mee %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+</div>

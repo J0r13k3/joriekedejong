@@ -88,14 +88,13 @@ permalink: /workshops/
         <ol>{% for d in w.doen %}<li>{{ d }}</li>{% endfor %}</ol>
       </div>
       <div class="ws__kaart">
-        <h3>Wat het je kan brengen</h3>
-        <p>{{ w.brengt }}</p>
-        <h3>Voor wie</h3>
+        <h3>Voor wie is het?</h3>
         <p>{{ w.voor }}</p>
-        <h3>Je neemt mee naar huis</h3>
-        <p>{{ w.mee }}</p>
+        <h3>Kom je alleen?</h3>
+        <p>Dat kan. <a href="{{ '/workshops/aanmelden/' | relative_url }}?workshop={{ w.id }}">Meld je los aan</a>, dan prikken we bij genoeg aanmeldingen samen een datum.</p>
       </div>
     </div>
+    {% include workshop-opbrengst.html w=w %}
   </div>
 </section>
 {% endfor %}
@@ -127,8 +126,8 @@ permalink: /workshops/
     <div class="online__grid ws-waar">
       <div class="online__kaart">
         <h3>In mijn atelier</h3>
-        <p><strong>Samen met 2 tot 4 personen, of privé</strong></p>
-        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Fijn met een vriendin of een klein groepje. Kom je alleen? Dan kan het privé, of je meldt je los aan.</p>
+        <p><strong>Met 2 tot 4 personen</strong></p>
+        <p>Atelier InnerSpark in De Wilp is klein en rustig. Je hebt er alle aandacht en ruimte om in je eigen tempo te werken. Fijn met een vriendin of een klein groepje. Kom je alleen? Dan meld je je los aan.</p>
         <p>Er lopen katten rond, dus laat het me vooraf weten als je allergisch bent of ze liever niet tegenkomt. <a href="{{ '/eerste-sessie/#katten' | relative_url }}">Meer over katten en allergie</a>.</p>
       </div>
       <div class="online__kaart online__kaart--sage">
@@ -152,7 +151,7 @@ permalink: /workshops/
       <p class="eyebrow">Goed om te weten</p>
       <h2>Prijzen en <em>praktisch</em></h2>
     </div>
-    {% include workshop-prijzen.html prijzen=ws.prijzen erbij=p.inbegrepen duur=p.duur leeftijd="volwassenen." klasse="ws-prijzen--vier" %}
+    {% include workshop-prijzen.html prijzen=ws.prijzen erbij=p.inbegrepen duur=p.duur leeftijd="volwassenen." %}
     <p class="ws-therapie">Een workshop is geen therapie. Komt er toch iets bij je los? Dan mag je altijd even pauzeren of stoppen.</p>
     <p class="ws__knop"><a class="button button--olive" href="{{ '/workshops/aanvragen/' | relative_url }}">Workshop aanvragen {% include icon.html name="pijl" %}</a></p>
     <p class="ws-ook">Lees voor je boekt de <a href="{{ '/workshops/voorwaarden/' | relative_url }}">voorwaarden voor workshops</a>, bijvoorbeeld over betalen en annuleren.</p>

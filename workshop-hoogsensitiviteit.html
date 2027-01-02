@@ -46,14 +46,11 @@ permalink: /workshops/hoogsensitiviteit/
         <ol>{% for d in w.doen %}<li>{{ d }}</li>{% endfor %}</ol>
       </div>
       <div class="ws__kaart">
-        <h3>Wat het je kan brengen</h3>
-        <p>{{ w.brengt }}</p>
-        <h3>Je neemt mee naar huis</h3>
-        <p>{{ w.mee }}</p>
         <h3>Wie geeft de workshop?</h3>
         <p>Ik ben Jorieke, creatief HSP-coach. Ik ben zelf hoogsensitief en heb ruim tien jaar ervaring in begeleiden. <a href="{{ '/over-mij/' | relative_url }}">Lees meer over mij</a>.</p>
       </div>
     </div>
+    {% include workshop-opbrengst.html w=w %}
   </div>
 </section>
 
@@ -92,7 +89,7 @@ permalink: /workshops/hoogsensitiviteit/
       <p class="eyebrow">Goed om te weten</p>
       <h2>Prijzen en <em>praktisch</em></h2>
     </div>
-    {% include workshop-prijzen.html prijzen=h.prijzen erbij="Alle materialen, je prikkelkaart en tips die je meteen kunt gebruiken." leeftijd="middelbare scholieren, studenten en volwassenen." %}
+    {% include workshop-prijzen.html prijzen=h.prijzen erbij="Alle materialen, je prikkelkaart en tips die je meteen kunt gebruiken." leeftijd="middelbare scholieren, studenten en volwassenen." klasse="ws-prijzen--vier" %}
     <p class="ws-therapie">Deze workshop geeft uitleg. Het is geen diagnose en geen behandeling. Heb je klachten waar je je zorgen over maakt? Praat dan met je huisarts.</p>
     <p class="ws__knop"><a class="button button--olive" href="{{ aanvraag }}">Workshop aanvragen {% include icon.html name="pijl" %}</a></p>
     <p class="ws-ook">Kom je alleen? <a href="{{ '/workshops/aanmelden/' | relative_url }}?workshop=hoogsensitiviteit">Meld je dan los aan</a>. Bij genoeg aanmeldingen prikken we samen een datum.</p>

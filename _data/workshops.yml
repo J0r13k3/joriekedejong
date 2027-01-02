@@ -4,20 +4,15 @@ praktisch:
   inbegrepen: Alle materialen. In mijn atelier ook thee, koffie en iets lekkers.
 
 # Prijzen (onderaan de pagina). De prijs per persoon bij elke workshop staat hieronder bij 'prijs'.
-# minimum = wat een groepje in het atelier minstens samen betaalt (3 x € 49)
-minimum: "€ 147"
 prijzen:
   - titel: Samen in mijn atelier
     prijs: "€ 49"
     per: per persoon
-    tekst: Met 2 tot 4 personen, 2,5 uur. Komen jullie met z'n tweeën? Dan betaal je samen € 147. Art journal is € 59 per persoon, met je eigen boek erbij.
+    tekst: Met 2 tot 4 personen, 2,5 uur. Art journal is € 59 per persoon, met je eigen boek erbij.
   - titel: Op locatie met je eigen groep
     prijs: "€ 45"
     per: per persoon
     tekst: Vanaf 5 personen, 2,5 uur. Art journal is € 55 per persoon, met je eigen boek erbij.
-  - titel: Privé in mijn atelier
-    contact: true
-    tekst: Een workshop met z'n tweeën, jij en ik. 2,5 uur, met alle aandacht voor jou.
 
 # Workshops op een vaste dag. Staat er iets in deze lijst, dan komt de datum vanzelf bovenaan de pagina.
 # 'workshop' is de id hieronder: art-journal, folklore, dreamboard of hoogsensitiviteit.
@@ -39,6 +34,7 @@ lijst:
     prijs_locatie: "€ 55"
     titel: "Lekker kliederen: je eerste art journal"
     kort: Art journal
+    kortom: "Je maakt de eerste bladzijden van je eigen dagboek vol verf, papier en woorden."
     icoon: boek
     extra: Inclusief je eigen art journal-boek, dat je mee naar huis neemt
     foto: /assets/img/werkvormen/art-journal.jpg
@@ -54,14 +50,25 @@ lijst:
       - "Je voegt laagjes toe: papier, stempels, tekeningen of patronen."
       - Je kiest een woord of zin die vandaag bij je past.
       - Je krijgt ideeën voor de volgende bladzijden.
-    brengt: Een plek om je hoofd leeg te maken en te merken wat er in je omgaat. Thuis ga je verder wanneer jij wilt. Elke dag, één keer per maand of alleen als het stormt in je hoofd.
+    leert:
+      - "Een achtergrond maken met verf en kleur"
+      - "Laagjes opbouwen met papier, stempels en tekeningen"
+      - "Beginnen, zonder bang te zijn voor de witte bladzijde"
+    brengt:
+      - "Een plek om je hoofd leeg te maken"
+      - "Meer zicht op wat er in je omgaat"
+      - "Iets waar je thuis mee verder kunt, wanneer jij wilt"
     voor: Beginners, dagboekschrijvers die vastlopen en iedereen met een vol hoofd.
-    mee: Je eigen boek, je eerste pagina's en opdrachten voor thuis.
+    mee:
+      - "Je eigen art journal-boek"
+      - "Je eerste bladzijden"
+      - "Opdrachten voor thuis"
   - id: folklore
     leeftijd: volwassenen
     prijs: "€ 49"
-    titel: "Er was eens een eigenwijs wezen: schrijf je eigen folklore"
-    kort: Verzin je eigen volksverhaal
+    titel: "Er was eens een eigenwijs wezen: schrijf je eigen volksverhaal (folklore)"
+    kort: Volksverhaal (folklore)
+    kortom: "Je bedenkt een eigen wezen met karakter en schrijft er een kort verhaal bij."
     icoon: potlood
     foto: /assets/img/workshops/folklore-vos.jpg
     alt: Illustratie van Jorieke met een witte vos met negen staarten onder een roze kersenboom
@@ -77,14 +84,25 @@ lijst:
       - Je schrijft een kort verhaal, stap voor stap en met hulpvragen.
       - Je maakt je personage met het materiaal dat bij je past, zoals potlood, verf, inkt of knipsels. Hoe eigenwijzer, hoe beter.
       - Wie wil, leest zijn verhaal voor. Luisteren mag ook.
-    brengt: Een verhaal verzinnen is vaak makkelijker dan over jezelf praten. Soms zegt je personage precies wat jij niet hardop durft te zeggen. En het is gewoon heel leuk.
+    leert:
+      - "Hoe een oud volksverhaal in elkaar zit"
+      - "Een personage met karakter bedenken"
+      - "Stap voor stap een kort verhaal schrijven"
+    brengt:
+      - "Een speelse manier om iets over jezelf te vertellen"
+      - "Ruimte voor je fantasie"
+      - "Gewoon heel veel plezier"
     voor: Volwassenen die van verhalen, natuur en een beetje magie houden, met of zonder ervaring. Ook leuk met vriendinnen, collega's of een groep in de bibliotheek.
-    mee: Je eigen volksverhaal, je zelfgemaakte personage en een schrijfoefening voor thuis.
+    mee:
+      - "Je eigen volksverhaal"
+      - "Je zelfgemaakte personage"
+      - "Een schrijfoefening voor thuis"
   - id: dreamboard
     leeftijd: volwassenen
     prijs: "€ 49"
     titel: "Knippen, plakken, dromen: maak je eigen dreamboard"
     kort: Dreamboard
+    kortom: "Je maakt met beelden, kleuren en woorden zichtbaar wat jij graag wilt."
     icoon: kompas
     foto: /assets/img/werkvormen/mindset-moodboard.jpg
     alt: Creatieve bladzijde met verf, vlinders en losse woorden
@@ -99,15 +117,25 @@ lijst:
       - Je kijkt wat vaak terugkomt en wat eigenlijk weg mag.
       - Je maakt er één geheel van, op jouw manier.
       - Je kiest een kleine eerste stap die echt bij je leven past.
-    brengt: Meer zicht op wat jij wilt, los van wat anderen van je verwachten. Je droom hoeft niet groot te zijn. Een vrije avond per week mag ook in het midden hangen.
+    leert:
+      - "Kiezen op gevoel, in plaats van met je hoofd"
+      - "Zien wat steeds terugkomt en wat weg mag"
+      - "Van een grote droom één kleine stap maken"
+    brengt:
+      - "Meer zicht op wat jij wilt"
+      - "Minder bezig zijn met wat anderen verwachten"
+      - "Een droom die haalbaar voelt"
     voor: Particulieren, vriendinnen, teams en iedereen die aan iets nieuws begint. Tekenen hoeft niet.
-    mee: Je dreamboard en één haalbare stap.
+    mee:
+      - "Je eigen dreamboard"
+      - "Eén haalbare stap"
   - id: hoogsensitiviteit
     apart: true # heeft een eigen pagina: workshop-hoogsensitiviteit.html en _data/workshop_hsp.yml
     leeftijd: middelbare scholieren, studenten en volwassenen
     prijs: "€ 49"
     titel: "Voel jij dat ook? Hoogsensitiviteit begrijpen"
     kort: Hoogsensitiviteit
+    kortom: "Je leert in gewone taal wat hoogsensitiviteit is en wat helpt bij te veel prikkels."
     icoon: hart
     foto: /assets/img/werkvormen/mindful-tekenen.jpg
     alt: Illustratie van een meisje dat met gesloten ogen rustig tussen de bomen zit
@@ -122,6 +150,15 @@ lijst:
       - "Iedereen maakt een prikkelkaart: wat geeft energie, wat kost energie en wat helpt?"
       - Wie wil, deelt iets van zijn kaart.
       - We bedenken kleine aanpassingen voor thuis, in de klas of op het werk.
-    brengt: Meer begrip voor jezelf en voor elkaar, en woorden voor iets wat vaak lastig uit te leggen is.
+    leert:
+      - "Wat hoogsensitiviteit is, en wat het niet is"
+      - "Hoe overprikkeling ontstaat"
+      - "Waaraan je merkt dat het te veel wordt"
+    brengt:
+      - "Meer begrip voor jezelf"
+      - "Meer begrip voor elkaar"
+      - "Woorden voor iets wat lastig uit te leggen is"
     voor: Scholen, zorginstellingen, bedrijven en oudergroepen. Ook fijn als je zelf niet hoogsensitief bent. Vooraf bespreken we wat er bij jullie speelt.
-    mee: Je prikkelkaart en tips die je meteen kunt gebruiken.
+    mee:
+      - "Je eigen prikkelkaart"
+      - "Tips die je meteen kunt gebruiken"

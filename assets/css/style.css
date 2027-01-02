@@ -1885,3 +1885,20 @@ a.pricetable__row:hover .pricetable__go { transform: translateX(4px); }
 .contact-form .wa__los { margin: 0 0 1.2rem; }
 .am-groep { margin: 1.4rem 0 0; text-align: center; }
 @media (max-width: 800px) { .ws-wegen { grid-template-columns: 1fr; } }
+
+/* Workshops: wat je leert, wat het brengt, wat je meeneemt */
+.ws-oogst { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 1.4rem; border-radius: var(--radius-lg); background: var(--white); overflow: hidden; }
+.ws-oogst__deel { padding: 1.8rem 1.7rem; }
+.ws-oogst__deel + .ws-oogst__deel { border-left: 1px solid var(--blush-2); }
+.ws-oogst .round-icon { margin: 0 0 .9rem; }
+.ws-oogst h3 { margin: 0 0 .7rem; font-size: 1.5rem; line-height: 1.2; }
+.ws-oogst ul { list-style: none; margin: 0; padding: 0; }
+.ws-oogst li { position: relative; margin: 0 0 .55rem; padding-left: 1.6rem; line-height: 1.5; }
+.ws-oogst li::before { content: "\2713"; position: absolute; left: 0; font-weight: 700; color: var(--terra); }
+@media (max-width: 800px) { .ws-oogst { grid-template-columns: 1fr; } .ws-oogst__deel { padding: 1.4rem 1.3rem; } .ws-oogst__deel + .ws-oogst__deel { border-left: 0; border-top: 1px solid var(--blush-2); } }
+
+/* Quotes die opvallen */
+.quote--photo .quote__card { border-left: 6px solid var(--terra); }
+.quote blockquote::before, .prose blockquote::before { content: "\201C"; display: block; height: .5em; font-family: var(--font-display); font-style: normal; font-size: 2.6em; line-height: 1; color: var(--terra); }
+.quote--photo blockquote { font-size: clamp(1.9rem, 3.4vw, 2.7rem); line-height: 1.2; text-wrap: balance; }
+.prose blockquote { margin: 2.6rem 0; padding: 2rem 2rem 2.2rem; border-radius: var(--radius-lg); font-size: clamp(1.6rem, 3vw, 2.05rem); line-height: 1.3; text-align: center; text-wrap: balance; color: var(--terra-dark); }
